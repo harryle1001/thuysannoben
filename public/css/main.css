@@ -2229,3 +2229,4 @@ html.has-sunrise body { background: transparent; }
 .prose .art-fig figcaption { margin-top: 10px; font-size: 0.9rem; line-height: 1.618; color: var(--muted, #5b6670); }
 .prose .art-fig__credit { display: block; font-size: 0.8rem; opacity: 0.85; }
 .prose .art-fig__credit a { color: inherit; }
+.lp-doc { margin-top: var(--space-5, 26px); }
