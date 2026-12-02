@@ -68,6 +68,7 @@ const NAMES = {
   'vi-sinh-3-trong-1-chuyen-lam-sach-day-nuoc-cat-tao-sach-nhot-bat': '3-in-1 PROBIOTIC (bottom, water, algae and liner slime)',
   'premix-khoang-khoang-kich-lot': 'PREMIX MINERAL',
   'vita-c-tat': 'VITA C (pond application)',
+  'kia-c-tat': 'KIA C (pond application)',
 };
 const products = c.products.map((p) => {
   const cat = catByVi[p.category];

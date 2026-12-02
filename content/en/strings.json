@@ -709,5 +709,22 @@
   "250ml, 500ml, 1 lít, 2 lít, 5 lít; 10 lít; 20 lít": "250 ml, 500 ml, 1 litre, 2 litres, 5 litres; 10 litres; 20 litres",
   "250ml, 500ml, 1 lít, 2 lít, 5 lít; 20 lít; 30 lít; 200 lít": "250 ml, 500 ml, 1 litre, 2 litres, 5 litres; 20 litres; 30 litres; 200 litres",
   "500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít": "500 ml, 1 litre, 2 litres, 5 litres, 10 litres, 20 litres, 25 litres, 200 litres",
-  "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít": "250 ml, 500 ml, 1 litre, 2 litres, 5 litres, 10 litres, 20 litres, 25 litres, 200 litres"
+  "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít": "250 ml, 500 ml, 1 litre, 2 litres, 5 litres, 10 litres, 20 litres, 25 litres, 200 litres",
+  "Hỗ trợ tôm, cá lột xác và cứng vỏ nhanh, giúp tôm, cá chắc thịt, nặng ký, vỏ bóng đẹp tự nhiên": "Supports moulting and fast shell hardening in shrimp and fish, for firm flesh, good weight and a naturally glossy shell",
+  "Trường hợp tôm, cá mềm vỏ khó lột, chậm cứng vỏ, cong thân đục cơ...: Trộn liều gấp đôi": "Soft shell, difficult moulting, slow shell hardening, bent body, white muscle and similar problems in shrimp and fish: mix at double the dose",
+  "Hỗ trợ tăng cường sức đề kháng giúp tôm, cá khỏe mạnh, phát triển tốt": "Supports resistance so shrimp and fish stay healthy and grow well",
+  "Trường hợp tôm, cá bị bệnh, bắt mồi kém, chậm lớn: Trộn tăng liều gấp đôi, cho ăn 3-5 ngày sau đó cho ăn với liều lượng bình thường.": "Sick shrimp or fish, poor feeding, slow growth: mix at double the dose for 3–5 days, then return to the normal dose.",
+  "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn": "Adds beneficial bacteria to the feed, helping shrimp and fish digest and absorb feed well",
+  "Liều dùng gấp đôi đối với tôm, cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm, cá đứt khúc. Trộn cho ăn đến khi đường ruột tôm, cá trở lại bình thường.": "Double the dose for shrimp and fish with diarrhoea, white faeces, broken gut or broken faecal strings. Keep feeding until the gut returns to normal.",
+  "Có thể tạt xuống ao để hỗ trợ giảm stress cho tôm, cá, khi sang tôm, cá: Dùng 1kg/1.000m³": "Can also be spread over the pond to help reduce stress in shrimp and fish, for example when transferring stock: 1 kg per 1,000 m³",
+  "Hỗ trợ hoạt hóa hệ miễn dịch tự nhiên của tôm, cá, giúp tôm, cá khỏe mạnh, nhanh lớn": "Helps activate the natural immune system of shrimp and fish, keeping them healthy and fast-growing",
+  "Trường hợp tôm, cá ăn yếu, thời tiết giao mùa thay đổi đột ngột, hoạt động kém: Tăng liều gấp đôi": "Weak feeding, sudden seasonal weather changes, low activity in shrimp and fish: double the dose",
+  "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.": "Adds sorbitol, methionine, lysine and more to the daily feed for shrimp and fish. Tones the liver and helps shrimp and fish digest well and absorb feed quickly.",
+  "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm, cá": "Helps tone and detoxify the liver (hepatopancreas) and restore its function in shrimp and fish",
+  "Trường hợp tôm, cá bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.": "Shrimp or fish with liver (hepatopancreas) problems or an abnormal-looking liver: mix 10 ml per kg of feed.",
+  "Trường hợp tôm, cá biếng ăn, chậm lớn, còi cọc: Trộn 10-15ml/kg thức ăn, cho ăn 2-3/ ngày và liên tục 5 ngày, sau đó cho ăn với liều lượng bình thường.": "Poor appetite, slow growth or stunting in shrimp and fish: mix 10–15 ml per kg of feed, 2–3 times a day for 5 consecutive days, then return to the normal rate.",
+  "Bổ sung sorbitol vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.": "Adds sorbitol to the daily feed for shrimp and fish. Tones the liver and helps shrimp and fish digest well and absorb feed quickly.",
+  "Sử dụng khi gan tôm, cá yếu, ăn kém, gan mờ, đỏ gan...": "For a weak, pale or reddened liver (hepatopancreas) and poor feeding in shrimp and fish",
+  "Nên trộn cho tôm, cá ăn liên tục từ khi thả nuôi đến thu hoạch để hỗ trợ tôm, cá sinh trưởng và phát triển tốt, lớn nhanh": "Best mixed into the feed continuously from stocking to harvest to support good, fast growth of shrimp and fish",
+  "Định kỳ 5-7 ngày tạt xuống ao 1 lần để hỗ trợ tăng miễn dịch cho tôm, cá.": "Spread over the pond once every 5–7 days to support the immunity of shrimp and fish."
 }
