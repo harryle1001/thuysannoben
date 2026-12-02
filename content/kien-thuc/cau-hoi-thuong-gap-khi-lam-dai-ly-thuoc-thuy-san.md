@@ -19,7 +19,7 @@ Không. Noben không đặt mức vốn cố định cho đại lý. Số tiền
 
 ### Đơn hàng đầu tiên nên nhập những gì?
 
-Nên bắt đầu với nhóm bán chạy, hợp với mô hình nuôi chiếm đa số quanh cửa hàng, rồi mở rộng khi đã có khách quen. Danh mục Noben có 72 sản phẩm thuộc bốn nhóm: chế phẩm sinh học và hóa chất xử lý môi trường (31), khoáng chất (10), thức ăn bổ sung (29), nhóm hỗ trợ xử lý bệnh, gây màu nước và diệt ốc (2). Các mã đại lý mới hay hỏi gồm [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs), [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac), [SORBEST](/san-pham/sorbest) và [HEPALIVER FS](/san-pham/hepaliver-fs). Xem toàn bộ tại trang [sản phẩm](/san-pham).
+Nên bắt đầu với nhóm bán chạy, hợp với mô hình nuôi chiếm đa số quanh cửa hàng, rồi mở rộng khi đã có khách quen. Danh mục Noben có 73 sản phẩm thuộc bốn nhóm: chế phẩm sinh học và hóa chất xử lý môi trường (32), khoáng chất (10), thức ăn bổ sung (29), nhóm hỗ trợ xử lý bệnh, gây màu nước và diệt ốc (2). Các mã đại lý mới hay hỏi gồm [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs), [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac), [SORBEST](/san-pham/sorbest) và [HEPALIVER FS](/san-pham/hepaliver-fs). Xem toàn bộ tại trang [sản phẩm](/san-pham).
 
 ## Giá và chiết khấu
 

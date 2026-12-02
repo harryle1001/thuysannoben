@@ -68,7 +68,7 @@ Hàng đi thẳng từ kho nhà máy thì không phải nằm chờ thêm ở kh
 - Muốn tên cửa hàng có trên [bản đồ đại lý](/dai-ly) của Noben.
 - Bản thân đang là đại lý cấp 1, cần nguồn hàng gốc để phân phối lại cho tuyến dưới.
 
-Nhiều cửa hàng kết hợp cả hai: các mã chủ lực nhập trực tiếp theo đợt, phần lẻ và phần gấp lấy từ trung gian gần nhà. Với Noben, các mã đại lý hay nhập theo đợt có thể kể [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs), [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac) và [CLEAR 12H](/san-pham/clear-12h); toàn bộ danh mục 72 sản phẩm ở trang [sản phẩm](/san-pham).
+Nhiều cửa hàng kết hợp cả hai: các mã chủ lực nhập trực tiếp theo đợt, phần lẻ và phần gấp lấy từ trung gian gần nhà. Với Noben, các mã đại lý hay nhập theo đợt có thể kể [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs), [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac) và [CLEAR 12H](/san-pham/clear-12h); toàn bộ danh mục 73 sản phẩm ở trang [sản phẩm](/san-pham).
 
 ## Câu hỏi thường gặp
 

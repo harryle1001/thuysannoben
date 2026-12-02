@@ -15,11 +15,11 @@ CÔNG TY TNHH NOBEN đang **tuyển đại lý thuốc thủy sản** trên toà
 
 Noben sản xuất thuốc thủy sản từ năm 2002. Nhà máy đặt tại 228/9 Nguyễn Thị Lắng, Xã Củ Chi, TP.HCM. Hệ thống quản lý chất lượng theo ISO 9001:2015, sản phẩm được chứng nhận hợp quy bởi VinaCert. Anh chị xem giấy tờ tại trang [chứng nhận](/chung-nhan) trước khi quyết định.
 
-Hiện có 72 sản phẩm đang đăng trên web, chia bốn nhóm:
+Hiện có 73 sản phẩm đang đăng trên web, chia bốn nhóm:
 
 | Nhóm sản phẩm | Số sản phẩm |
 | --- | --- |
-| Chế phẩm sinh học và hóa chất xử lý môi trường | 31 |
+| Chế phẩm sinh học và hóa chất xử lý môi trường | 32 |
 | Khoáng chất | 10 |
 | Thức ăn bổ sung | 29 |
 | Hỗ trợ xử lý bệnh, gây màu nước và diệt ốc | 2 |

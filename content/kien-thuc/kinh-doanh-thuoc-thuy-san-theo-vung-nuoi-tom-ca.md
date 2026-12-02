@@ -15,7 +15,7 @@ updated: 2026-11-20
 
 Nhu cầu của bà con đi theo ba thứ: mật độ thả, mức đầu tư cho một vụ và nguồn nước. Ao mật độ cao cho ăn nhiều, chất thải nhiều, nên dùng đều sản phẩm xử lý môi trường và thức ăn bổ sung suốt vụ. Ao quảng canh thả thưa nên bà con mua ít lần hơn, tập trung vào đầu vụ.
 
-Noben có 72 sản phẩm thuộc bốn nhóm, việc của người bán là chọn đúng phần hợp với vùng mình trong [danh mục sản phẩm](/san-pham).
+Noben có 73 sản phẩm thuộc bốn nhóm, việc của người bán là chọn đúng phần hợp với vùng mình trong [danh mục sản phẩm](/san-pham).
 
 ## Tôm thẻ ao bạt mật độ cao
 

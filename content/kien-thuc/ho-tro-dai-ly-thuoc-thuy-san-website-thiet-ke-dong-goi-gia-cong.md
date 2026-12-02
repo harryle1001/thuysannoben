@@ -35,7 +35,7 @@ Chính sách dành cho đại lý thuốc thủy sản gồm:
 - Kỹ thuật viên hướng dẫn sản phẩm, phác đồ và hỗ trợ ca khó.
 - Tên cửa hàng được ghi trên bản đồ ở trang [hệ thống đại lý](/dai-ly).
 
-Danh mục trên web hiện có 72 [sản phẩm](/san-pham) chia 4 nhóm: chế phẩm sinh học và hóa chất xử lý môi trường (31), khoáng chất (10), thức ăn bổ sung (29), nhóm hỗ trợ xử lý bệnh, gây màu nước và diệt ốc (2). Cửa hàng mới không cần ôm hết. Một danh mục gọn có vài mã thức ăn bổ sung như [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs) và vài mã xử lý môi trường như [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac) là đủ để bắt đầu. Điều kiện và cách đăng ký nằm ở trang [tuyển đại lý](/tuyen-dai-ly).
+Danh mục trên web hiện có 73 [sản phẩm](/san-pham) chia 4 nhóm: chế phẩm sinh học và hóa chất xử lý môi trường (32), khoáng chất (10), thức ăn bổ sung (29), nhóm hỗ trợ xử lý bệnh, gây màu nước và diệt ốc (2). Cửa hàng mới không cần ôm hết. Một danh mục gọn có vài mã thức ăn bổ sung như [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs) và vài mã xử lý môi trường như [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac) là đủ để bắt đầu. Điều kiện và cách đăng ký nằm ở trang [tuyển đại lý](/tuyen-dai-ly).
 
 ## Quản trị website
 

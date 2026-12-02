@@ -55,7 +55,7 @@ Sai lầm hay gặp là nhập dàn trải mỗi thứ một ít cho đủ kệ.
 | Tôm sú quảng canh, tôm lúa | Gây màu nước, khoáng, vi sinh, sản phẩm xử lý nước đầu vụ |
 | Cá tra, cá nước ngọt | Thức ăn bổ sung, men tiêu hóa, xử lý nước và đáy ao |
 
-Danh mục Noben có 72 sản phẩm thuộc bốn nhóm, xem tại trang [sản phẩm](/san-pham). Một số mã đại lý mới hay hỏi gồm [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs), [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac), [OXY 99](/san-pham/oxy-99) và [MIX 79](/san-pham/mix-79). Mã nào hợp với vùng của anh chị thì nên hỏi kỹ thuật viên chứ đừng chọn theo tên.
+Danh mục Noben có 73 sản phẩm thuộc bốn nhóm, xem tại trang [sản phẩm](/san-pham). Một số mã đại lý mới hay hỏi gồm [CAPHOTE](/san-pham/caphote), [AQUALAC FS](/san-pham/aqualac-fs), [SUPER YUCCA](/san-pham/super-yucca), [AQUA BAC](/san-pham/aqua-bac), [OXY 99](/san-pham/oxy-99) và [MIX 79](/san-pham/mix-79). Mã nào hợp với vùng của anh chị thì nên hỏi kỹ thuật viên chứ đừng chọn theo tên.
 
 Noben không quy định mức vốn cố định. Danh mục nhập ban đầu được tư vấn theo quy mô cửa hàng và vùng nuôi, có thể bắt đầu với nhóm bán chạy rồi mở rộng.
 
