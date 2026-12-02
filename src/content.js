@@ -26,6 +26,8 @@ const MERGED = {
   'benh-mem-vo-rot-cuc-thit': 'tom-mem-vo-cham-lot-nguyen-nhan-cach-xu-ly',
   'ky-thuat-chon-tom-giong-tot-ngay-tai-trai-tom-giong': 'cach-chon-tom-giong-the-tot-kiem-tra-pcr',
   'nuoi-tom-mua-mua-va-cach-khac-phuc': 'nuoi-tom-mua-mua-phong-soc-ph-do-kiem-tao-tan',
+  // Bài cũ ghi CAPHOTE "nhập khẩu từ Thailand" và cách tạt ao không có trong hồ sơ TCCS 56:2020/NOBEN.
+  'khoang-tang-trong-luong-khi-thu-hoach': 'caphote-khoang-tron-cung-vo-tom',
   // Posts promoting products no longer listed on the site.
   'su-dung-prazi-s-de-phong-va-tri-benh-teo-gan-tuy-phan-trang-trong-duong-ruot-tren-tom': 'benh-phan-trang-tren-tom-the',
   'diet-oc-dinh-oc-buou-vang-hen-trong-ao-nuoi-tom': 'quy-trinh-cai-tao-ao-chuan-bi-tha-tom-giong',

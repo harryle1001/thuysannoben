@@ -85,7 +85,7 @@ Tôm cứng vỏ, chắc thịt lúc thu được giá hơn. Trong những tuầ
 
 - [CAPHOTE](/san-pham/caphote): bổ sung khoáng chất vào thức ăn, giúp tôm hấp thụ khoáng nhanh, hỗ trợ lột xác và cứng vỏ.
 
-Xem thêm bài [khoáng giúp cứng vỏ khi thu hoạch](/bai-viet/khoang-tang-trong-luong-khi-thu-hoach). Cần tư vấn kế hoạch cuối vụ, bà con gọi/Zalo 0934 246 420 để kỹ thuật viên Noben hỗ trợ.
+Xem thêm bài [CAPHOTE khoáng trộn cứng vỏ tôm](/bai-viet/caphote-khoang-tron-cung-vo-tom). Cần tư vấn kế hoạch cuối vụ, bà con gọi/Zalo 0934 246 420 để kỹ thuật viên Noben hỗ trợ.
 
 ## Câu hỏi thường gặp
 
