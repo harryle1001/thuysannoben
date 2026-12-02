@@ -294,7 +294,8 @@
     Array.prototype.slice.call(v.querySelectorAll('source')).forEach(function (s) {
       if (fits ? s !== alt : s.hasAttribute('media')) s.remove();
     });
-    if (fits) v.poster = alt.getAttribute('src').replace(/\.mp4$/, '-poster.webp');
+    // Lazy films (data-poster) get their 9:16 poster from data-poster-m when they near the viewport.
+    if (fits && !v.hasAttribute('data-poster')) v.poster = alt.getAttribute('src').replace(/\.mp4$/, '-poster.webp');
     if (v.preload !== 'none' || v.currentSrc) v.load();
   });
   videos.forEach(function (v) {
