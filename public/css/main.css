@@ -2241,3 +2241,21 @@ html.has-sunrise body { background: transparent; }
 .prose .art-fig__credit { display: block; font-size: 0.8rem; opacity: 0.85; }
 .prose .art-fig__credit a { color: inherit; }
 .lp-doc { margin-top: var(--space-5, 26px); }
+
+/* ---------- 12/2026: ảnh sản phẩm cũ có phông nền — hiện đủ cả hình, không cắt, không lệch ---------- */
+.pcard .pcard__media:has(.pcard__img:not(.is-cutout)),
+.pgrid--fit .pcard .pcard__media:has(.pcard__img:not(.is-cutout)) { aspect-ratio: 1 / 1.618; }
+.pcard .pcard__media:has(.pcard__img:not(.is-cutout)) .pcard__floor,
+.pcard .pcard__media:has(.pcard__img:not(.is-cutout))::after { display: none; }
+.pcard .pcard__media .pcard__img:not(.is-cutout),
+.pcard .pcard__link:hover .pcard__media .pcard__img:not(.is-cutout),
+.pgrid--fit .pcard .pcard__media .pcard__img:not(.is-cutout) {
+  inset: 4%; left: 4%; bottom: 4%; width: 92%; height: 92%; max-width: none; max-height: none;
+  object-fit: contain; object-position: center; transform: none; filter: drop-shadow(0 10px 16px rgba(11, 35, 71, 0.18)); border-radius: 6px;
+}
+/* Nhóm sản phẩm: một hàng ngang, vuốt qua (không xuống dòng) */
+@media (max-width: 760px) {
+  .prodtabs__tabs, .filters__radios, .filters__chips, .finder__chips { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; gap: 6px; padding-bottom: 4px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+  .prodtabs__tabs::-webkit-scrollbar, .filters__radios::-webkit-scrollbar, .filters__chips::-webkit-scrollbar, .finder__chips::-webkit-scrollbar { display: none; }
+  .prodtabs__tab, .filters__radios .radio, .filters__chips .chip, .finder__chips .chip { flex: none; white-space: nowrap; scroll-snap-align: start; }
+}
