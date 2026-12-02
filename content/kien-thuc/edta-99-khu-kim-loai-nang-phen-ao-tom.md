@@ -1,7 +1,7 @@
 ---
 title: EDTA xử lý ao tôm hoạt động thế nào? Giải thích dễ hiểu và cách dùng EDTA 99 đúng liều
 seo_title: EDTA 99: EDTA xử lý ao tôm hoạt động thế nào?
-description: EDTA xử lý ao tôm bằng cách "kẹp" ion kim loại nặng, phèn. Giải thích dễ hiểu cơ chế, khi nào cần dùng và liều EDTA 99 của NOBEN theo TCCS cho từng trường hợp.
+description: EDTA xử lý ao tôm bằng cách "kẹp" ion kim loại nặng, phèn. Giải thích dễ hiểu cơ chế, khi nào cần dùng và liều EDTA 99 của NOBEN theo TCCS.
 category: san-pham
 keywords: EDTA 99 NOBEN, EDTA xử lý ao tôm, EDTA là gì, khử kim loại nặng ao tôm, khử phèn đáy ao tôm, EDTA cấp cứu tôm nổi đầu, tôm khó lột vỏ do kim loại nặng, phân hủy dư lượng thuốc trừ sâu ao tôm, giảm keo nhầy tảo tàn, EDTA xử lý ao tôm Cà Mau, EDTA xử lý ao tôm Bạc Liêu, EDTA xử lý ao tôm Sóc Trăng
 products: edta-99, ben-iq, aqua-bac, oxy-99

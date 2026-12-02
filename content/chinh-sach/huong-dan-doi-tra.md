@@ -1,6 +1,6 @@
 ---
 title: Hướng dẫn đổi trả hàng
-description: Các bước gửi yêu cầu đổi trả, đóng gói gửi lại hàng và nhận hoàn tiền khi mua sản phẩm của {{TEN}}.
+description: Các bước gửi yêu cầu đổi trả, đóng gói gửi lại hàng và nhận hoàn tiền khi mua thuốc thủy sản, chế phẩm sinh học của {{TEN}}.
 order: 5
 updated: 2026-11-10
 ---

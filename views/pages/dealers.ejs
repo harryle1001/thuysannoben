@@ -2,7 +2,7 @@
 <section class="khead">
   <div class="wrap">
     <%- include('../partials/crumbs', { items: province ? [['Đại lý', '/dai-ly'], [province.name]] : [['Đại lý']] }) %>
-    <h1 class="khead__title"><%= province ? 'Đại lý Noben tại ' + province.name : 'Hệ thống đại lý Noben toàn quốc' %></h1>
+    <h1 class="khead__title"><%= province ? 'Đại lý thuốc thủy sản Noben tại ' + province.name : 'Hệ thống đại lý thuốc thủy sản Noben toàn quốc' %></h1>
     <p class="khead__lead"><%- province ? `${province.count} đại lý phân phối thuốc thủy sản Noben tại ${province.name}. Mua đúng hàng chính hãng, giá nhà máy và được kỹ thuật viên Noben hỗ trợ tận ao.` : tx('dealers-lead', 'Tìm đại lý gần ao nuôi để mua sản phẩm Noben chính hãng. Chọn tỉnh, thành hoặc gõ tên đại lý, huyện, xã.') %></p>
 
     <form class="dsearch" action="/dai-ly" method="get" role="search">

@@ -248,18 +248,61 @@ router.get('/', (req, res) => {
   });
 });
 
+// Từ khóa chính cho từng nhóm sản phẩm (nghiên cứu 02/12/2026): trang nhóm nhắm từ khóa mua hàng
+// ("men vi sinh cho tôm", "khoáng cho tôm"...), trang /giai-phap nhắm từ khóa theo vấn đề ao để không giành nhau.
+const CAT_SEO = {
+  'sinh-hoc': {
+    title: 'Men vi sinh, chế phẩm sinh học xử lý đáy ao tôm – Noben',
+    h1: 'Men vi sinh, chế phẩm sinh học & hóa chất cho ao tôm, cá',
+    description: 'Men vi sinh xử lý đáy, chế phẩm sinh học khử khí độc NH3, NO2, H2S, diệt khuẩn nguồn nước, cắt tảo cho ao tôm, cá. Hàng nhà máy Noben ISO 9001:2015, giao toàn quốc.',
+    keywords: 'men vi sinh cho tôm, vi sinh xử lý đáy ao, chế phẩm sinh học thủy sản, xử lý khí độc ao tôm, diệt khuẩn ao tôm, Noben',
+    h2: 'Chọn men vi sinh và chế phẩm sinh học cho ao tôm',
+    intro: 'Men vi sinh và chế phẩm sinh học giúp phân hủy mùn bã hữu cơ, thức ăn thừa, giữ đáy ao sạch và hạn chế khí độc. Hóa chất trong nhóm dùng để diệt khuẩn nguồn nước, cắt tảo, khử kim loại nặng trước và trong vụ nuôi. Liều dùng ghi trên từng trang sản phẩm theo hồ sơ tiêu chuẩn cơ sở.',
+    links: [['/giai-phap/khi-doc-day-ao-nhot-bat', 'Xử lý khí độc, đáy ao, nhớt bạt'], ['/giai-phap/gay-mau-nuoc-xu-ly-tao', 'Gây màu nước, xử lý tảo'], ['/giai-phap/sat-trung-diet-oc-ky-sinh', 'Diệt khuẩn, sát trùng ao tôm'], ['/ky-thuat-nuoi/moi-truong', 'Kiến thức môi trường ao']],
+  },
+  'khoang-chat': {
+    title: 'Khoáng cho tôm: khoáng tạt ao, khoáng cứng vỏ – Noben',
+    h1: 'Khoáng chất cho tôm, cá: khoáng tạt ao và khoáng trộn',
+    description: 'Khoáng cho tôm Noben: khoáng tạt ao bạt, ao đất và khoáng trộn thức ăn giúp tôm lột xác đều, cứng vỏ nhanh, hạn chế cong thân, đục cơ. Hàng nhà máy, giao toàn quốc.',
+    keywords: 'khoáng cho tôm, khoáng tạt, khoáng tạt cho tôm thẻ, khoáng cứng vỏ, khoáng trộn thức ăn, Noben',
+    h2: 'Khoáng tạt và khoáng trộn: dùng khi nào?',
+    intro: 'Khoáng tạt bổ sung khoáng trực tiếp vào nước ao, hợp với ao bạt, ao độ mặn thấp và lúc tôm lột xác. Khoáng trộn đi vào thức ăn, giúp tôm hấp thu đều mỗi ngày. Hai cách thường dùng phối hợp; xem liều trên từng sản phẩm hoặc gọi kỹ thuật viên để tính theo ao.',
+    links: [['/giai-phap/mem-vo-cong-than-cham-lon', 'Tôm mềm vỏ, cong thân, đục cơ'], ['/san-pham/nhom/thuc-an-bo-sung', 'Khoáng trộn và thức ăn bổ sung'], ['/tinh-lieu', 'Tính liều khoáng theo ao'], ['/ky-thuat-nuoi/dinh-duong', 'Kiến thức dinh dưỡng cho tôm']],
+  },
+  'thuc-an-bo-sung': {
+    title: 'Thức ăn bổ sung cho tôm: men tiêu hóa, vitamin, bổ gan – Noben',
+    h1: 'Thức ăn bổ sung cho tôm, cá: men tiêu hóa, vitamin, bổ gan',
+    description: 'Men tiêu hóa, men vi sinh đường ruột, vitamin C, bổ gan sorbitol, acid amin, khoáng trộn thức ăn cho tôm, cá. Nhà máy Noben ISO 9001:2015, giao toàn quốc, tư vấn miễn phí.',
+    keywords: 'thức ăn bổ sung cho tôm, men tiêu hóa cho tôm, men vi sinh đường ruột, vitamin C cho tôm, bổ gan cho tôm, Noben',
+    h2: 'Trộn gì vào thức ăn cho tôm?',
+    intro: 'Men tiêu hóa và lợi khuẩn giúp đường ruột khỏe, tôm ăn tốt; vitamin C giúp tôm chống sốc khi thời tiết thay đổi; sorbitol, acid amin hỗ trợ gan tụy; khoáng trộn giúp tôm cứng vỏ. Mỗi sản phẩm có liều trộn theo kg thức ăn ghi trên trang sản phẩm.',
+    links: [['/giai-phap/men-tieu-hoa-tang-de-khang', 'Tăng đề kháng cho tôm'], ['/giai-phap/phan-trang-gan-tuy', 'Phân trắng, gan tụy, đường ruột'], ['/san-pham/nhom/khoang-chat', 'Khoáng tạt cho tôm'], ['/ky-thuat-nuoi/dinh-duong', 'Kiến thức dinh dưỡng cho tôm']],
+  },
+  'tri-benh': {
+    title: 'Sản phẩm bổ gan, hỗ trợ phòng bệnh gan tụy cho tôm – Noben',
+    h1: 'Sản phẩm hỗ trợ phòng bệnh gan tụy cho tôm',
+    description: 'Sản phẩm Noben trộn thức ăn bổ sung sorbitol, thảo dược hỗ trợ gan tụy tôm, hỗ trợ phòng bệnh gan, chết sớm. Hàng nhà máy ISO 9001:2015, kỹ thuật tư vấn miễn phí.',
+    keywords: 'bổ gan cho tôm, bệnh gan tụy tôm, sorbitol cho tôm, thảo dược cho tôm, Noben',
+    h2: 'Giữ gan tụy tôm khỏe trong vụ nuôi',
+    intro: 'Gan tụy là nơi tôm tiêu hóa và dự trữ dinh dưỡng; gan yếu làm tôm chậm lớn, dễ mắc bệnh. Các sản phẩm trong nhóm trộn vào thức ăn để hỗ trợ gan tụy, dùng định kỳ hoặc khi tôm có dấu hiệu gan nhạt màu, teo gan. Liều dùng theo nhãn trên từng sản phẩm.',
+    links: [['/giai-phap/phan-trang-gan-tuy', 'Phân trắng, gan tụy, đường ruột'], ['/san-pham/nhom/thuc-an-bo-sung', 'Men tiêu hóa, vitamin'], ['/ky-thuat-nuoi/benh-tom', 'Kiến thức bệnh tôm']],
+  },
+};
+
 function renderCatalog(req, res, category) {
   const symptom = c.symptomBySlug[req.query['van-de']] ? req.query['van-de'] : '';
   const q = String(req.query.q || '').slice(0, 60);
   const cat = category || (c.categoryBySlug[req.query.nhom] ? req.query.nhom : '');
   const catInfo = c.categoryBySlug[cat];
   const list = c.filterProducts({ category: cat, symptom, q });
-  const title = catInfo ? `${catInfo.name} cho ao tôm, cá` : 'Sản phẩm thuốc và chế phẩm thủy sản';
+  const cs = catInfo && CAT_SEO[cat];
+  const title = cs ? cs.h1 : catInfo ? `${catInfo.name} cho ao tôm, cá` : 'Sản phẩm thuốc thủy sản, thuốc nuôi tôm';
   res.render('pages/catalog', {
+    catSeo: cs || null,
     meta: {
-      title: catInfo ? `${catInfo.name} cho tôm, cá – Thuốc thủy sản Noben` : 'Sản phẩm thuốc thủy sản, thuốc nuôi tôm – Noben',
-      description: catInfo ? `${catInfo.blurb} Hàng chính hãng nhà máy Noben, ISO 9001:2015, giao toàn quốc, kỹ thuật tư vấn miễn phí.` : `${c.products.length} sản phẩm thuốc thủy sản Noben: chế phẩm sinh học, khoáng chất, thức ăn bổ sung, hỗ trợ xử lý bệnh tôm cá. Hàng nhà máy, giao toàn quốc.`,
-      keywords: catInfo ? `${catInfo.name.toLowerCase()}, thuốc thủy sản, thuốc nuôi tôm, Noben` : 'thuốc thủy sản, thuốc nuôi tôm, chế phẩm sinh học, khoáng chất cho tôm, thức ăn bổ sung, Noben',
+      title: cs ? cs.title : catInfo ? `${catInfo.name} cho tôm, cá – Thuốc thủy sản Noben` : 'Thuốc thủy sản, thuốc nuôi tôm chính hãng nhà máy – Noben',
+      description: cs ? cs.description : catInfo ? `${catInfo.blurb} Hàng chính hãng nhà máy Noben, ISO 9001:2015, giao toàn quốc, kỹ thuật tư vấn miễn phí.` : `${c.products.length} sản phẩm thuốc thủy sản Noben: men vi sinh, khoáng cho tôm, men tiêu hóa, vitamin, sản phẩm hỗ trợ phòng bệnh tôm cá. Hàng nhà máy, giao toàn quốc.`,
+      keywords: cs ? cs.keywords : catInfo ? `${catInfo.name.toLowerCase()}, thuốc thủy sản, thuốc nuôi tôm, Noben` : 'thuốc thủy sản, thuốc nuôi tôm, men vi sinh cho tôm, khoáng cho tôm, men tiêu hóa cho tôm, Noben',
       noindex: Boolean(symptom || q),
     },
     heading: title,
@@ -281,15 +324,26 @@ router.get('/san-pham/nhom/:cat', (req, res, next) => (c.categoryBySlug[req.para
 // and a short FAQ answering what buyers search for (what it does, how to use, price, where to buy),
 // built only from the label data on file.
 const KIND = {
-  'sinh-hoc': 'chế phẩm sinh học cho ao tôm',
-  'khoang-chat': 'khoáng chất cho tôm',
-  'thuc-an-bo-sung': 'thức ăn bổ sung cho tôm',
-  'tri-benh': 'thuốc thủy sản cho tôm',
+  'sinh-hoc': 'chế phẩm sinh học xử lý ao tôm',
+  'khoang-chat': 'khoáng chất cho tôm, cá',
+  'thuc-an-bo-sung': 'thức ăn bổ sung cho tôm, cá',
+  'tri-benh': 'sản phẩm hỗ trợ gan tụy cho tôm',
 };
 const plain = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+// Cắt theo dấu phẩy nếu giữ được >= 60% chỗ, không thì theo từ; bỏ các từ nối treo ở cuối ("vào", "cho", "giảm"...).
+const DANGLING = /\s+(vào|cho|giúp|cong|thuốc|các|của|trong|và|với|ở|tại|giảm|môi|nuôi|ao|thủy|tôm,|giúp|bổ|sung|tạt|xuống|cần|thiết|trừ|chất|nước|đáy|hữu|thức|nhanh|tự|phòng|tăng|sức|đề|acid|amin|thiết yếu)$/i;
 function cutWords(str, n) {
   if (str.length <= n) return str;
-  return str.slice(0, n).replace(/[\s,;:–-]+\S*$/, '');
+  const head = str.slice(0, n + 1);
+  const comma = head.lastIndexOf(',');
+  if (comma >= 15) {
+    const parts = head.slice(0, comma).split(',');
+    if (parts.length > 1 && parts[parts.length - 1].trim().length < 10) parts.pop(); // bỏ vế cụt như "giúp tôm"
+    return parts.join(',').trim();
+  }
+  let out = head.replace(/\s+\S*$/, '').replace(/[\s,;:–-]+$/, '');
+  for (let i = 0; i < 4 && DANGLING.test(out); i++) out = out.replace(DANGLING, '').replace(/[\s,;:–-]+$/, '');
+  return out;
 }
 function productTitle(p) {
   const tail = ' | Noben';
@@ -423,6 +477,16 @@ function renderCombo(lp, res) {
   });
 }
 
+// Title chủ đề kiến thức nhắm từ khóa bà con hay tìm (bệnh tôm, khí độc, kỹ thuật nuôi tôm thẻ...).
+const TOPIC_TITLE = {
+  'benh-tom': 'Bệnh tôm thường gặp: dấu hiệu, cách phòng và xử lý – Noben',
+  'moi-truong': 'Quản lý môi trường ao tôm: khí độc, pH, kiềm, tảo – Noben',
+  'ky-thuat': 'Kỹ thuật nuôi tôm thẻ chân trắng, tôm sú, ao bạt – Noben',
+  'dinh-duong': 'Dinh dưỡng cho tôm: thức ăn, khoáng, vitamin, men – Noben',
+  'san-pham': 'Cách dùng thuốc thủy sản, men vi sinh, khoáng Noben',
+  'tin-tuc': 'Tin tức thủy sản: giá tôm, xuất khẩu, vụ nuôi – Noben',
+  'dai-ly': 'Mở đại lý thuốc thủy sản, gia công nhãn riêng – Noben',
+};
 function renderPostList(res, { title, intro, list, path, description }) {
   res.render('pages/posts', {
     meta: { title: `${title} – Thủy sản Noben`, description },
@@ -438,7 +502,7 @@ function renderKnowledge(req, res, topic) {
   const title = topic ? `${topic.name} – Kiến thức nuôi tôm` : 'Kiến thức nuôi tôm';
   res.render('pages/knowledge', {
     meta: {
-      title: topic ? `${topic.name}: kiến thức nuôi tôm thẻ, tôm sú – Noben` : 'Kiến thức nuôi tôm: bệnh tôm, môi trường ao, kỹ thuật nuôi – Noben',
+      title: topic ? TOPIC_TITLE[topic.slug] || `${topic.name}: kiến thức nuôi tôm thẻ, tôm sú – Noben` : 'Kiến thức nuôi tôm: bệnh tôm, môi trường ao, kỹ thuật nuôi – Noben',
       keywords: topic ? `${topic.name.toLowerCase()}, kiến thức nuôi tôm, nuôi tôm thẻ, tôm sú, Noben` : 'kiến thức nuôi tôm, bệnh tôm, môi trường ao nuôi, kỹ thuật nuôi tôm thẻ, Noben',
       description: topic ? `${topic.blurb} Bài viết do đội kỹ thuật Noben biên soạn, cập nhật thường xuyên cho bà con.` : 'Cẩm nang nuôi tôm thẻ chân trắng, tôm sú: nhận biết và xử lý bệnh tôm, quản lý môi trường ao, kỹ thuật nuôi và dinh dưỡng do đội kỹ thuật Noben biên soạn.',
     },
@@ -459,7 +523,7 @@ router.get('/tin-tuc', (req, res) =>
   renderPostList(res, {
     title: 'Tin tức',
     intro: 'Hoạt động của Công ty TNHH Noben, nhà máy và đội ngũ.',
-    description: 'Tin tức, hình ảnh nhà máy và hoạt động của đội ngũ Công ty TNHH Noben, nhà sản xuất thuốc thủy sản tại Củ Chi, TP.HCM.',
+    description: 'Tin tức, hình ảnh nhà máy và hoạt động của đội ngũ Công ty TNHH Noben, nhà sản xuất thuốc thủy sản, men vi sinh, khoáng cho tôm tại Củ Chi, TP.HCM.',
     list: c.posts.filter((p) => p.category === 'cong-ty' || p.category === 'tin-tuc'),
     path: '/tin-tuc',
   })
@@ -584,7 +648,7 @@ router.get('/tuyen-dung', (req, res) =>
 );
 router.get('/gia-cong', (req, res) =>
   res.render('pages/oem', {
-    meta: { title: 'Gia công thuốc thủy sản, chế phẩm sinh học – Noben', description: 'Noben nhận gia công thành phẩm, bán thành phẩm thuốc thủy sản, tư vấn thành lập công ty và đăng ký lưu hành sản phẩm.' },
+    meta: { title: 'Gia công thuốc thủy sản, chế phẩm sinh học trọn gói – Noben', description: 'Noben nhận gia công thuốc thủy sản, men vi sinh, khoáng, thức ăn bổ sung: thành phẩm, bán thành phẩm, tư vấn thành lập công ty và đăng ký lưu hành sản phẩm.' },
     jsonld: [crumbs([['Trang chủ', '/'], ['Gia công', '/gia-cong']]), seo.processVideo()],
   })
 );
