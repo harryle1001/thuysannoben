@@ -1,6 +1,6 @@
 <article class="acard<%= locals.big ? ' acard--big' : '' %>">
   <a class="acard__media" href="<%= post.url %>" tabindex="-1" aria-hidden="true">
-    <%- img(post.cover, { alt: '', sizes: locals.big ? '(min-width: 1000px) 640px, 100vw' : '(min-width: 1000px) 380px, 100vw', loading: locals.eager ? 'eager' : 'lazy' }) %>
+    <%- img(post.cover, { alt: post.title, sizes: locals.big ? '(min-width: 1000px) 640px, 100vw' : '(min-width: 1000px) 380px, 100vw', loading: locals.eager ? 'eager' : 'lazy' }) %>
   </a>
   <div class="acard__body">
     <p class="acard__meta">

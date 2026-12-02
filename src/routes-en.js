@@ -23,14 +23,23 @@ const crumbs = (items) => seo.crumbs([['Home', '/en'], ...items]);
 const org = () => ({ ...seo.organization(), url: SITE_URL + '/en', description: 'NOBEN CO., LTD manufactures aquaculture health products, probiotics, minerals and feed supplements for shrimp and fish farms in Vietnam.' });
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
 const plain = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-const cut = (s, n) => (s.length <= n ? s : s.slice(0, n).replace(/[\s,;:–-]+\S*$/, ''));
+// Cut at a comma when one leaves a usable phrase, else at a word, then drop dangling words ("in", "for", "and"...).
+const cut = (s, n) => {
+  if (s.length <= n) return s;
+  const head = s.slice(0, n + 1);
+  const comma = head.lastIndexOf(',');
+  if (comma >= 15) return head.slice(0, comma).trim();
+  let out = head.replace(/\s+\S*$/, '').replace(/[\s,;:–-]+$/, '');
+  for (let i = 0; i < 3 && /\s(in|for|and|of|the|to|with|at|into|a|an|aid|uneaten|source)$/i.test(out); i++) out = out.replace(/\s\S+$/, '');
+  return out;
+};
 
 router.get('/en', (req, res) => {
   const featured = c.showcase.map((p) => en.productBySlug[p.slug]).filter(Boolean);
   res.render('en/home', {
     meta: {
       preloadImage: '/media/noben-hero-poster.webp',
-      title: 'Noben Aquaculture – Shrimp health products, probiotics and minerals made in Vietnam',
+      title: 'Noben – Aquaculture probiotics & minerals manufacturer in Vietnam',
       description: `NOBEN CO., LTD manufactures ${en.products.length} aquaculture products for shrimp and fish ponds: probiotics, pond conditioners, minerals and feed supplements. ISO 9001:2015 factory in Ho Chi Minh City, 22+ years of experience, OEM manufacturing available.`,
       image: '/images/brand/banner-1.webp',
     },
@@ -51,7 +60,7 @@ function catalog(req, res, cat) {
   const title = cat ? `${cat.name} for shrimp and fish ponds` : 'Aquaculture products for shrimp and fish ponds';
   res.render('en/catalog', {
     meta: {
-      title: cat ? `${cat.name} for shrimp ponds – Noben Aquaculture` : 'Products – Shrimp health, probiotics, minerals | Noben',
+      title: cat ? `${cat.name} for shrimp ponds – Noben Aquaculture` : 'Shrimp probiotics, minerals & feed additives – Noben products',
       description: cat ? `${cat.blurb} Made by NOBEN CO., LTD in Vietnam, ISO 9001:2015. Specifications and export quotations on request.` : `${en.products.length} Noben aquaculture products: probiotics and pond care, minerals, feed supplements, liver and gut health support for shrimp and fish.`,
       noindex: Boolean(symptom || q),
     },
