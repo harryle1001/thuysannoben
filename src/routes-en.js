@@ -22,7 +22,7 @@ router.use('/en', (req, res, next) => {
 const crumbs = (items) => seo.crumbs([['Home', '/en'], ...items]);
 const org = () => ({ ...seo.organization(), url: SITE_URL + '/en', description: 'NOBEN CO., LTD manufactures aquaculture health products, probiotics, minerals and feed supplements for shrimp and fish farms in Vietnam.' });
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch]);
-const plain = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const plain = (h) => String(h || '').replace(/<sup>3<\/sup>/g, '³').replace(/<sup>2<\/sup>/g, '²').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 // Cut at a comma when one leaves a usable phrase, else at a word, then drop dangling words ("in", "for", "and"...).
 const cut = (s, n) => {
   if (s.length <= n) return s;

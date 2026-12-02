@@ -329,7 +329,7 @@ const KIND = {
   'thuc-an-bo-sung': 'thức ăn bổ sung cho tôm, cá',
   'tri-benh': 'sản phẩm hỗ trợ gan tụy cho tôm',
 };
-const plain = (h) => String(h || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const plain = (h) => String(h || '').replace(/<sup>3<\/sup>/g, '³').replace(/<sup>2<\/sup>/g, '²').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 // Cắt theo dấu phẩy nếu giữ được >= 60% chỗ, không thì theo từ; bỏ các từ nối treo ở cuối ("vào", "cho", "giảm"...).
 const DANGLING = /\s+(vào|cho|giúp|cong|thuốc|các|của|trong|và|với|ở|tại|giảm|môi|nuôi|ao|thủy|tôm,|giúp|bổ|sung|tạt|xuống|cần|thiết|trừ|chất|nước|đáy|hữu|thức|nhanh|tự|phòng|tăng|sức|đề|acid|amin|thiết yếu)$/i;
 function cutWords(str, n) {

@@ -74,7 +74,7 @@
   <div class="wrap site-footer__legal">
     <div class="legal-info">
       <p><strong><%= company.legal %></strong></p>
-      <p>Mã số doanh nghiệp: <%- ef('company.tax_id', company.tax_id || 'Đang cập nhật') %>, cấp ngày <%- ef('company.reg_date', company.reg_date || 'Đang cập nhật') %> tại <%- ef('company.reg_place', company.reg_place || 'Đang cập nhật') %></p>
+      <p>Mã số doanh nghiệp: <%- ef('company.tax_id', company.tax_id || 'Đang cập nhật') %><% if (company.reg_date || locals.isAdmin) { %>, cấp ngày <%- ef('company.reg_date', company.reg_date || 'Đang cập nhật') %><% } %><% if (company.reg_place || locals.isAdmin) { %> tại <%- ef('company.reg_place', company.reg_place || 'Đang cập nhật') %><% } %></p>
       <p>Người đại diện theo pháp luật: <%- ef('company.representative', company.representative || 'Đang cập nhật') %></p>
       <p>Địa chỉ: <%= company.address %>. Điện thoại: <%= company.hotline %>. Email: <%= company.email %></p>
       <% if (locals.isAdmin) { %><p class="legal-info__admin">Link thông báo Bộ Công Thương (dán link online.gov.vn): <%- ef('company.bct_url', company.bct_url || 'Chưa có') %></p><% } %>
