@@ -85,10 +85,19 @@ function webpSize(file) {
 const cutoutDir = path.join(__dirname, '..', 'public', 'images', 'products-cutout');
 // Đổi khi thay bộ ảnh bao bì (ảnh được cache 30 ngày trong public/.htaccess), để khách không thấy ảnh cũ.
 const CUTOUT_V = '3d1';
+// 02/12/2026: theo yêu cầu, web dùng lại ảnh sản phẩm cũ có phông nền (bản 15/11/2026, public/images/products/).
+// Tắt ảnh tách nền, ảnh bao bì 3D và nhãn vẽ lại; đổi OLD_PHOTOS thành false để bật lại.
+const OLD_PHOTOS = true;
+const PHOTO_V = 'cu1'; // đổi khi thay ảnh để trình duyệt không dùng ảnh 4K đã lưu
 
 function refreshProduct(p) {
   p.url = `/san-pham/${p.slug}`;
   p.categoryInfo = categoryBySlug[p.category];
+  if (OLD_PHOTOS && !p._photoV) {
+    p.images = p.images.map((i) => (/^\/images\/products\/[^?]+$/.test(i.src) ? { ...i, src: `${i.src}?v=${PHOTO_V}` } : i));
+    p._photoV = true;
+    p.cutout = null;
+  }
   p.image = p.images[0] || null;
   // Package photo without the poster background (scripts/cutout-products.py); falls back to the poster.
   if (p.cutout === undefined) {
@@ -96,10 +105,10 @@ function refreshProduct(p) {
     p.cutout = size ? { src: `/images/products-cutout/${p.slug}.webp?v=${CUTOUT_V}`, ...size } : null;
   }
   p.shot = p.cutout || p.image;
-  p.model3d = models3d[p.slug] || null;
+  p.model3d = OLD_PHOTOS ? null : models3d[p.slug] || null;
   // Nhãn phẳng vẽ lại nét (scripts/xuat-anh-web.py) cho nút xem nhãn; không có thì dùng ảnh chính.
   const lbl = webpSize(path.join(__dirname, '..', 'public', 'images', 'products-label', `${p.slug}.webp`));
-  p.labelImg = lbl ? { src: `/images/products-label/${p.slug}.webp`, ...lbl } : null;
+  p.labelImg = lbl && !OLD_PHOTOS ? { src: `/images/products-label/${p.slug}.webp`, ...lbl } : null;
   p.video = productVideos[p.slug] || null;
   p.search = fold([p.name, p.tagline, ...p.uses].join(' ').replace(/<[^>]+>/g, ' '));
 }

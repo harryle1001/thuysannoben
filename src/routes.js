@@ -341,7 +341,7 @@ router.get('/san-pham/:slug', (req, res, next) => {
   const productLd = withRatings(seo.product(p), productReviews);
   const spin = SPIN360.find((x) => x.web === p.slug);
   res.render('pages/product', {
-    spin360: spin ? spin.slug : null,
+    spin360: null, // 02/12/2026: tạm ẩn nút bao bì mẫu mới (web dùng lại ảnh cũ)
     meta: { title: productTitle(p), description: clip(desc, 300), image: p.image && p.image.src, type: 'product', keywords: [p.name, `${p.name} Noben`, `${p.name} cho tôm`, p.categoryInfo && p.categoryInfo.name.toLowerCase(), 'thuốc thủy sản', 'thuốc nuôi tôm'].filter(Boolean).join(', ') },
     p,
     kind: KIND[p.category] || 'thuốc thủy sản',
@@ -973,7 +973,7 @@ router.get('/sitemap.xml', (req, res) => {
     { loc: '/tuyen-dai-ly', priority: '0.7', changefreq: 'monthly' },
     ...LANDINGS.filter((x) => x.index).map((x) => ({ loc: `/lp/${x.slug}`, priority: '0.7', changefreq: 'monthly', images: x.hero_image ? [x.hero_image.src] : [] })),
     { loc: '/video', priority: '0.7', changefreq: 'monthly', videos: c.videos },
-    ...(SPIN360.length ? [{ loc: '/xoay-360', priority: '0.6', changefreq: 'monthly' }] : []),
+    // /xoay-360 (bao bì mẫu mới) tạm bỏ khỏi sitemap từ 02/12/2026
     { loc: '/tinh-lieu', priority: '0.7', changefreq: 'monthly' },
     { loc: '/lich-cham-soc', priority: '0.7', changefreq: 'monthly' },
     { loc: '/danh-gia', priority: '0.6', changefreq: 'weekly' },
