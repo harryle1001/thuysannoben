@@ -2,6 +2,11 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-03 — NGÀY
+- 20 commit: +6 bài kiến thức (sản phẩm gợi ý không dính HIDDEN), 62 bài bỏ SP ẩn, SORBEST sửa theo TCCS (web+EN+nhãn), EN bỏ "treat" cho bệnh, chlorine 30 ppm/7 ngày theo Cục TS&KN, tốc độ/CLS, nút gọi nổi → ĐẠT. Không thấy khóa bí mật.
+- Web chạy 1,2 s (01/12: 4,3 s).
+- Còn tồn: ảnh bìa tên `su-dung-prazi-s-...` ở `content/kien-thuc/benh-hoai-tu-gan-tuy-nhp-tren-tom.md:9`, `gan-tuy-tom-cau-tao-chuc-nang-cach-kiem-tra.md:9`; lệch năm TCCS 2020/2021 chờ anh.
+
 ## 2026-12-01 — THÁNG 1
 - Commit dad2f6c: PDF tuyển đại lý 6 trang; lấy `c.products` (đã lọc HIDDEN), không ghi giá/chiết khấu → ĐẠT. Web chạy 4,3 s (chậm hơn 3,2 s).
 - Còn tồn: ảnh bìa tên prazi ở 2 bài kiến thức; lệch năm TCCS 2020/2021 chưa giải.
