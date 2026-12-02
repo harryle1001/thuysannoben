@@ -60,7 +60,7 @@ router.get('/en/knowledge/:slug', (req, res, next) => {
 
 router.get('/en/solutions', (req, res) =>
   res.render('en/solutions', {
-    meta: { title: 'Shrimp pond health solutions by problem – Noben Aquaculture', description: 'Pick the problem in your shrimp pond: white feces, hepatopancreas, black gill, soft shell, toxic gas, algae, low oxygen. Signs, treatment steps and matching Noben products.' },
+    meta: { title: 'Shrimp pond health solutions by problem – Noben Aquaculture', description: 'Pick the problem in your shrimp pond: white feces, hepatopancreas, black gill, soft shell, toxic gas, algae, low oxygen. Signs, management steps and matching Noben products.' },
     solutions: k.solutions,
     jsonld: [crumbs([['Solutions', '/en/solutions']]), seo.itemList('Shrimp pond health solutions', k.solutions.map((s) => ({ url: s.url, name: s.h1 })))],
   })

@@ -7,11 +7,11 @@
     "description": "Products for white feces disease, atrophied or swollen hepatopancreas and empty gut in whiteleg and black tiger shrimp: deworming, liver and gut support.",
     "intro": "White feces, an atrophied or swollen hepatopancreas and a discontinuous gut are the group of diseases causing the greatest losses in whiteleg shrimp ponds from 10 to 70 days of culture. White feces is a multifactorial syndrome (Vibrio bacteria, gregarines, the microsporidian EHP, toxic algae), so effective management combines three approaches: cleaning up the pond environment, controlling the causative agents and restoring the hepatopancreas and gut. EHP has no in-pond cure and must be prevented with PCR-negative postlarvae and thorough pond preparation.",
     "signs": ["White feces floating on the pond surface, white feces on the feeding trays", "Pale, atrophied or swollen hepatopancreas", "Discontinuous gut, empty gut, shrimp eating less", "Early mortality 10–35 days after stocking"],
-    "steps": ["Check DO, pH and toxic gases; cut feed by 30–50% and skim off white feces every day", "Treat the bottom with probiotics and reduce bacterial density in the water", "Deworm the gut if microscopy shows gregarines", "Mix products supporting white feces treatment and liver support into the feed as per label", "Restore the gut with probiotics after the treatment course"],
+    "steps": ["Check DO, pH and toxic gases; cut feed by 30–50% and skim off white feces every day", "Treat the bottom with probiotics and reduce bacterial density in the water", "Deworm the gut if microscopy shows gregarines", "Mix products supporting recovery from white feces and liver support into the feed as per label", "Restore the gut with probiotics after the treatment course"],
     "articles": ["tom-bi-teo-gan-gan-trang-cach-xu-ly", "tom-bi-trong-ruot-dut-khuc-ruot-cach-xu-ly", "benh-phan-trang-tren-tom-the", "benh-hoai-tu-gan-tuy-cap-ems-tren-tom", "benh-vi-bao-tu-trung-ehp-tren-tom"],
     "faq": [
-      { "q": "Which product treats white feces disease in shrimp effectively?", "a": "No single product works for every pond. If the cause is parasites, the shrimp need deworming; if it is bacterial, they need a product supporting treatment of intestinal bacterial infection (antibiotics only on a veterinary diagnosis, using permitted compounds and observing withdrawal periods); if it is EHP, there is no specific treatment, only environmental and feed management. Always combine this with liver support and bottom treatment. Contact a Noben technician for advice matched to the actual cause." },
-      { "q": "How long does it take for shrimp to recover from white feces?", "a": "With early detection and correct treatment, shrimp usually resume feeding after 3–5 days, and feces return to normal after about 7 days." }
+      { "q": "Which products support shrimp with white feces disease?", "a": "No single product works for every pond. If the cause is parasites, the shrimp need deworming; if it is bacterial, they need a product supporting recovery from intestinal bacterial infection (antibiotics only on a veterinary diagnosis, using permitted compounds and observing withdrawal periods); if it is EHP, there is no specific treatment, only environmental and feed management. Always combine this with liver support and bottom treatment. Contact a Noben technician for advice matched to the actual cause." },
+      { "q": "How long does it take for shrimp to recover from white feces?", "a": "With early detection and correct management, shrimp usually resume feeding after 3–5 days, and feces return to normal after about 7 days." }
     ]
   },
   {
@@ -19,13 +19,13 @@
     "symptom": "mang-dom-den",
     "h1": "Shrimp black gill, black spot and fouling disease: prevention and support",
     "seo_title": "Shrimp black gill, black spot & fouling control – Noben",
-    "description": "Products to kill bacteria, fungi and gill-attached parasites, treating black spot, black gill, yellow gill, fouling and broken antennae in shrimp. Technical support.",
-    "intro": "Black gill, yellow gill, black spot and fouling usually originate from a dirty pond bottom and high toxic gases combined with bacteria, fungi and protozoa attached to the gills and shell of the shrimp. Treatment must first clean up the environment, then kill the attached agents, and then help the shrimp moult to replace the shell.",
+    "description": "Products to kill bacteria, fungi and gill-attached parasites, helping control black spot, black gill, yellow gill, fouling and broken antennae in shrimp. Technical support.",
+    "intro": "Black gill, yellow gill, black spot and fouling usually originate from a dirty pond bottom and high toxic gases combined with bacteria, fungi and protozoa attached to the gills and shell of the shrimp. Management must first clean up the environment, then kill the attached agents, and then help the shrimp moult to replace the shell.",
     "signs": ["Gills turning black, brown or yellow", "Black spots and lesions on the shell, broken antennae, tail rot", "Fouled shrimp with dirty shells and delayed moulting", "Shrimp surfacing in the early morning"],
-    "steps": ["Increase aeration, treat the bottom and toxic gases", "Kill bacteria, fungi and gill-attached parasites at treatment doses", "Re-inoculate probiotics after 2–3 days", "Add minerals and vitamin C to help shrimp moult"],
+    "steps": ["Increase aeration, treat the bottom and toxic gases", "Kill bacteria, fungi and gill-attached parasites at the doses on the label for affected ponds", "Re-inoculate probiotics after 2–3 days", "Add minerals and vitamin C to help shrimp moult"],
     "articles": ["tom-bi-nam-nam-dong-tien-ao-bat", "ao-tom-bi-phen-dau-hieu-cach-xu-ly", "benh-den-mang-vang-mang-tren-tom", "benh-dom-den-tren-tom-the", "benh-dong-rong-sinh-vat-bam-tren-tom"],
     "faq": [
-      { "q": "Are shrimp with black spots safe to eat?", "a": "Black spots on the shell are not harmful to consumers but lower the value of the shrimp. Treat early so the shrimp moult and their shells become clean again." },
+      { "q": "Are shrimp with black spots safe to eat?", "a": "Black spots on the shell are not harmful to consumers but lower the value of the shrimp. Act early so the shrimp moult and their shells become clean again." },
       { "q": "Can fouling kill shrimp?", "a": "Heavy fouling makes it hard for shrimp to breathe, delays moulting and makes them prone to dying when oxygen is low. The attached protozoa need to be killed and the shrimp stimulated to moult." }
     ]
   },
@@ -85,7 +85,7 @@
     "steps": ["Switch on all paddlewheel aerators and aeration", "Skip the next meal and do not apply disinfectants or algicides while shrimp are surfacing", "Spread oxygen granules where most shrimp are surfacing", "Absorb toxic gases and add vitamin C to reduce stress"],
     "articles": ["vitamin-c-cho-tom-chong-soc-tang-de-khang", "tom-bi-do-than-nguyen-nhan-cach-xu-ly", "ao-tom-bi-sup-tao-rot-tao-cach-xu-ly", "tom-noi-dau-thieu-oxy-cach-xu-ly", "nuoi-tom-mua-mua-va-cach-khac-phuc"],
     "faq": [
-      { "q": "What level of dissolved oxygen is safe?", "a": "Keep it above 5 mg/L and never below 4 mg/L (measured at dawn). Below 3 mg/L shrimp start surfacing and need emergency treatment immediately." },
+      { "q": "What level of dissolved oxygen is safe?", "a": "Keep it above 5 mg/L and never below 4 mg/L (measured at dawn). Below 3 mg/L shrimp start surfacing and need emergency action immediately." },
       { "q": "When should pond-applied vitamin C be used?", "a": "During prolonged rain or hot weather, after water exchange, after chemical treatment, or during mass moulting." }
     ]
   },
@@ -94,7 +94,7 @@
     "symptom": "sat-trung",
     "h1": "Water disinfection, snail control and parasite control for shrimp ponds",
     "seo_title": "Shrimp pond disinfection, snail & parasite control – Noben",
-    "description": "BKC, iodine and products against bacteria, fungi and protozoa; snail, clam and mussel control before stocking; internal and external parasite treatment for shrimp.",
+    "description": "BKC, iodine and products against bacteria, fungi and protozoa; snail, clam and mussel control before stocking; internal and external parasite control for shrimp.",
     "intro": "Disinfecting the water source and killing intermediate hosts such as snails and clams before stocking is an important step in breaking the disease cycle. During the culture cycle, periodic disinfection helps control Vibrio and protozoa when the pond is high in organic matter.",
     "signs": ["Snails, clams or mussels in the pond", "Water high in bacteria, blue-green bacteria or fungi", "Shrimp with internal or external parasites", "Disease outbreaks in neighbouring ponds"],
     "steps": ["Kill snails and clams 7 days before stocking", "Disinfect the water source and wait 3–5 days for residues to clear", "Disinfect periodically when the pond is high in organic matter", "Re-inoculate probiotics 2–3 days after disinfection"],
