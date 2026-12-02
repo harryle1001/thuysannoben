@@ -5,7 +5,7 @@ description: Cách chài và cân mẫu tôm, tính trọng lượng trung bình
 category: ky-thuat
 keywords: ước lượng sinh khối tôm, tính tỷ lệ sống tôm, chài tôm kiểm tra, cân mẫu tôm, trọng lượng trung bình tôm, tính lượng thức ăn cho tôm, số con trên kg
 symptoms:
-products:
+products: 
 photo: /images/posts/benh-dong-rong-hay-mang-bam-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

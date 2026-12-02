@@ -5,7 +5,7 @@ description: Tôm chết sớm 10 đến 35 ngày sau thả, gan tụy teo, nh�
 category: benh-tom
 keywords: bệnh gan tụy tôm, EMS tôm, AHPND, tôm chết sớm, hoại tử gan tụy cấp, teo gan tôm
 symptoms: gan-ruot
-products: sorbest, antiliv, g7-phong-va-tri-benh-gan-chet-som, liver-max, hepaliver-fs, aqua-bac
+products: sorbest, g7-phong-va-tri-benh-gan-chet-som, liver-max, hepaliver-fs, aqua-bac
 photo: /images/posts/su-dung-thao-duoc-tu-nhien-an-toan-sinh-hoc-de-phong-va-tri--cover.webp
 date: 2026-10-05
 updated: 2026-12-02

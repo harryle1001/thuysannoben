@@ -5,7 +5,7 @@ description: Mineral guide for whiteleg and black tiger shrimp: macro and trace 
 category: dinh-duong
 keywords: how to apply minerals for shrimp, pond-applied minerals for shrimp, minerals for whiteleg shrimp, shrimp pond mineral formula, mineral supplementation for shrimp, macro and trace minerals for shrimp
 symptoms: mem-vo
-products: mix-79, miral-n8, kalimix, rimix, premix-khoang-khoang-kich-lot, calcipho, caphote
+products: mix-79, miral-n8, rimix, premix-khoang-khoang-kich-lot, calcipho, caphote
 date: 2026-11-11
 updated: 2026-11-16
 ---

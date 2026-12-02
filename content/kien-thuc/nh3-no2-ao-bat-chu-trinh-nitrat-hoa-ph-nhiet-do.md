@@ -5,7 +5,7 @@ description: Cùng lượng amoni nhưng NH3 độc gấp nhiều lần khi pH, 
 category: moi-truong
 keywords: NH3 ao bạt, NO2 ao bạt, chu trình nitrat hóa ao tôm, tỷ lệ NH3 theo pH nhiệt độ, nitrit độ mặn thấp, amoni tổng TAN ao tôm
 symptoms: khi-doc
-products: proticbest, clear-12h, aqua-yucca, super-oxy-02
+products: clear-12h, aqua-yucca, super-oxy-02
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

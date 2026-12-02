@@ -5,7 +5,7 @@ description: Lined-pond whiteleg shrimp costs: feed, PL, power, chemicals, labou
 category: ky-thuat
 keywords: whiteleg shrimp lined pond farming costs, whiteleg shrimp production cost, whiteleg shrimp farming profit, how to calculate cost per kg of shrimp, shrimp farming break-even point, whiteleg shrimp FCR, shrimp farming cost structure
 symptoms: tieu-hoa
-products: biozyme, prozyme, proticbest, clear-12h
+products: biozyme, prozyme, clear-12h
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

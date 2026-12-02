@@ -5,7 +5,7 @@ description: Bệnh đầu vàng (YHV) làm tôm sú chết rất nhanh sau vài
 category: benh-tom
 keywords: bệnh đầu vàng tôm, bệnh đầu vàng YHV, tôm sú bị vàng đầu, yellow head virus, tôm ăn mạnh rồi bỏ ăn, phòng bệnh đầu vàng tôm, xét nghiệm YHV
 symptoms: sat-trung
-products: iodine-99, vita-c-tat, beta-13-16-glucan, proticbest
+products: iodine-99, vita-c-tat, beta-13-16-glucan
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

@@ -5,7 +5,7 @@ description: Lab-lab, benthic and slimy algae grow when shrimp pond water is too
 category: moi-truong
 keywords: lab-lab in shrimp ponds, benthic algae shrimp pond, slimy algae shrimp pond, floating lab-lab shrimp pond, killing filamentous algae shrimp pond, filamentous algae shrimp pond, treating bottom algae after stocking
 symptoms: mau-nuoc, khi-doc
-products: super-cut-algae, nb-brown-gay-mau-nuoc-mau-tra, proticbest, aqua-yucca, super-oxy-02
+products: super-cut-algae, aqua-yucca, super-oxy-02
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

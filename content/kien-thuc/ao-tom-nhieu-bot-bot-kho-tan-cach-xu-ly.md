@@ -5,7 +5,7 @@ description: Bọt trắng dày, bọt vàng nâu khó tan trong ao tôm là d�
 category: moi-truong
 keywords: ao tôm bị bọt nhiều, bọt khó tan ao tôm, nhớt nước ao tôm, váng bọt ao nuôi tôm, xử lý bọt ao tôm
 symptoms: khi-doc, mau-nuoc
-products: toxic-algae, clear-12h, amylac, aqua-yucca, super-yucca
+products: clear-12h, aqua-yucca, super-yucca
 date: 2026-11-11
 updated: 2026-11-16
 ---

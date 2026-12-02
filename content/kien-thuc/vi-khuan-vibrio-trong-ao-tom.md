@@ -5,7 +5,7 @@ description: Vibrio trong ao tôm chỉ gây hại khi tôm stress và mật đ�
 category: benh-tom
 keywords: vibrio trong ao tôm, vibrio khuẩn lạc xanh vàng, mật độ vibrio bao nhiêu là cao, kiểm soát vibrio ao tôm, vibrio parahaemolyticus, cấy khuẩn TCBS
 symptoms: gan-ruot, sat-trung
-products: iodine-99, ben-iq, aqualac-fs, proticbest
+products: iodine-99, ben-iq, aqualac-fs
 photo: /images/posts/benh-ruot-do-tren-tom-va-cach-phong-ngua-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

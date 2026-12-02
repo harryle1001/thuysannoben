@@ -5,7 +5,7 @@ description: Nhật ký ao nuôi tôm cần ghi gì mỗi ngày, mỗi tuần; m
 category: ky-thuat
 keywords: nhật ký ao nuôi tôm, sổ nhật ký nuôi tôm, mẫu nhật ký nuôi tôm, ghi chép nuôi tôm VietGAP, hồ sơ truy xuất nguồn gốc tôm, theo dõi ao tôm hằng ngày
 symptoms:
-products:
+products: 
 photo: /images/posts/chung-nhan-san-pham-thuc-an-thuy-san-thuc-an-bo-sung-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

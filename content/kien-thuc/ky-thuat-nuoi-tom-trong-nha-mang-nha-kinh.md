@@ -5,7 +5,7 @@ description: Nuôi tôm thẻ trong nhà màng, nhà kính có lợi gì, rủi 
 category: ky-thuat
 keywords: nuôi tôm nhà màng, nuôi tôm nhà kính, ao tôm có mái che, nuôi tôm vụ đông, nhiệt độ ao tôm nhà màng, nuôi tôm trong nhà
 symptoms: oxy-stress, mau-nuoc
-products: super-oxy-02, nb-algae, proticbest
+products: super-oxy-02, nb-algae
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

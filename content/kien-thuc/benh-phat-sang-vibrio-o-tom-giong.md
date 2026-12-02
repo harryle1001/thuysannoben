@@ -5,7 +5,7 @@ description: Bệnh phát sáng do Vibrio harveyi có thể làm chết đến 1
 category: benh-tom
 keywords: bệnh phát sáng tôm, Vibrio harveyi, bệnh phát sáng ấu trùng tôm, tôm giống phát sáng ban đêm, phòng bệnh phát sáng trại giống, vi khuẩn phát sáng ao tôm
 symptoms: sat-trung
-products: iodine-99, proticbest, aqualac-fs, cmax-25
+products: iodine-99, aqualac-fs, cmax-25
 photo: /images/posts/benh-ruot-do-tren-tom-va-cach-phong-ngua-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

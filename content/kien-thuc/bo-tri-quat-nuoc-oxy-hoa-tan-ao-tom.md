@@ -5,7 +5,7 @@ description: Bố trí quạt nước ao tôm đúng giúp giữ oxy hòa tan, g
 category: moi-truong
 keywords: bố trí quạt nước ao tôm, oxy hòa tan ao tôm, DO ao tôm, công suất quạt nước ao tôm, sục khí đáy ao bạt, lịch chạy quạt ao tôm, gom chất thải hố xi phông
 symptoms: oxy-stress
-products: super-oxy-02, oxy-99, proticbest, nb-biopond
+products: super-oxy-02, oxy-99
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

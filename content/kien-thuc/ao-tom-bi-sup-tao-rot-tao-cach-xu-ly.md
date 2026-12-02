@@ -5,7 +5,7 @@ description: Nước ao đổi màu đột ngột, xác tảo nổi, bọt nhi�
 category: moi-truong
 keywords: ao tôm bị sụp tảo, rớt tảo ao tôm, tảo tàn ao nuôi tôm, xử lý xác tảo, mất màu nước ao tôm
 symptoms: mau-nuoc, khi-doc, oxy-stress
-products: toxic-algae, aqua-yucca, oxy-99, super-oxy-02, kia-c-tat
+products: aqua-yucca, oxy-99, super-oxy-02, kia-c-tat
 date: 2026-11-11
 updated: 2026-11-16
 ---

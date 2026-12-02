@@ -5,7 +5,7 @@ description: Vi sinh cho ao tôm: Bacillus phân hủy hữu cơ, Lactobacillus 
 category: moi-truong
 keywords: vi sinh cho ao tôm, Bacillus cho tôm, Lactobacillus cho tôm, Nitrosomonas Nitrobacter, vi khuẩn quang hợp ao tôm, chọn chế phẩm vi sinh, vi sinh xử lý khí độc
 symptoms: khi-doc, tieu-hoa
-products: proticbest, nb-biopond, bio-book, aqualac-fs, us-lacto
+products: aqualac-fs
 photo: /images/posts/su-dung-thao-duoc-tu-nhien-an-toan-sinh-hoc-de-phong-va-tri--cover.webp
 date: 2026-11-19
 updated: 2026-11-19

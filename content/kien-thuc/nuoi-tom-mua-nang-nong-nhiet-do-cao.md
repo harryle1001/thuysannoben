@@ -5,7 +5,7 @@ description: Nuôi tôm mùa nắng nóng: nhiệt độ trên 32°C làm oxy gi
 category: moi-truong
 keywords: nuôi tôm mùa nắng nóng, nhiệt độ nước ao tôm cao, tôm sốc nhiệt, thiếu oxy khi trời nóng, tảo phát triển mạnh mùa nắng, che lưới ao tôm, giờ cho tôm ăn khi trời nóng
 symptoms: oxy-stress, mau-nuoc
-products: super-oxy-02, nb-algae, proticbest, nb-c-sormin, aqua-yucca
+products: super-oxy-02, nb-algae, nb-c-sormin, aqua-yucca
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

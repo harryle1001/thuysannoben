@@ -5,7 +5,7 @@ description: Tôm cong thân, thịt đục trắng ở đốt đuôi, chết r�
 category: benh-tom
 keywords: tôm cong thân, đục cơ tôm, tôm thẻ bị đục cơ, cong thân đục cơ, trắng lưng tôm
 symptoms: mem-vo, oxy-stress
-products: nb-mix-5000-ho-tro-phong-cong-than-duc-co-mem-vo, mix-79, caphote, aqua-c30, cmax-25, kia-c-tat
+products: mix-79, caphote, aqua-c30, cmax-25, kia-c-tat
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-10-20
 ---

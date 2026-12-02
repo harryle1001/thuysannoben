@@ -5,7 +5,7 @@ description: Tỏi, gừng, nghệ, xuyên tâm liên cho tôm có hiệu quả 
 category: dinh-duong
 keywords: thảo dược cho tôm, tỏi cho tôm ăn, gừng cho tôm, nghệ cho tôm, xuyên tâm liên nuôi tôm, thảo dược phòng bệnh tôm, trộn tỏi vào thức ăn tôm
 symptoms: gan-ruot
-products: antiliv, nb-sorbitol-b12, beta-13-16-glucan
+products: beta-13-16-glucan
 photo: /images/posts/su-dung-thao-duoc-tu-nhien-an-toan-sinh-hoc-de-phong-va-tri--cover.webp
 date: 2026-11-19
 updated: 2026-11-19

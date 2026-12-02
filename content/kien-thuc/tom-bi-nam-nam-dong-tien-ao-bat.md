@@ -5,7 +5,7 @@ description: Ao bạt xuất hiện nấm đồng tiền, nấm chân chó, nấ
 category: benh-tom
 keywords: tôm bị nấm, nấm đồng tiền ao bạt, nấm chân chó ao tôm, tôm bị nấm mang, hỗ trợ xử lý nấm cho tôm, diệt nấm ao bạt
 symptoms: sat-trung, mang-dom-den
-products: ben-iq, iodine-99, clear-12h, amylac
+products: ben-iq, iodine-99, clear-12h
 date: 2026-11-11
 updated: 2026-11-16
 ---

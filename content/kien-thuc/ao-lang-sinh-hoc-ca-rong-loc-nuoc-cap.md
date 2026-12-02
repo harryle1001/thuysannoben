@@ -5,7 +5,7 @@ description: Ao lắng sinh học dùng cá rô phi, cá đối, rong câu, sò,
 category: moi-truong
 keywords: ao lắng sinh học, ao lắng nuôi tôm, lọc nước cấp ao tôm, rong câu xử lý nước, cá rô phi ao lắng, nuôi sò hàu lọc nước, xử lý nước thải ao tôm
 symptoms: mau-nuoc
-products: bio-edta, nb-biopond, iodine-99
+products: bio-edta, iodine-99
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

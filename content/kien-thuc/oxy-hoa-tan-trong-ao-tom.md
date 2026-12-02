@@ -5,7 +5,7 @@ description: Oxy hòa tan trong ao tôm đến từ đâu, vì sao thấp nhất
 category: moi-truong
 keywords: oxy hòa tan trong ao tôm, DO ao tôm bao nhiêu là đủ, oxy thấp lúc sáng sớm, cách đo oxy ao tôm, tôm thiếu oxy, oxy hòa tan và nhiệt độ
 symptoms: oxy-stress
-products: super-oxy-02, oxy-99, nb-biopond, proticbest
+products: super-oxy-02, oxy-99
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

@@ -5,7 +5,7 @@ description: Vòng đời tôm thẻ chân trắng từ trứng, ấu trùng, po
 category: ky-thuat
 keywords: vòng đời tôm thẻ chân trắng, đặc điểm sinh học tôm thẻ, tôm thẻ chân trắng sống ở đâu, giai đoạn ấu trùng tôm, postlarvae PL là gì, tôm thẻ ăn gì
 symptoms:
-products: nb-c-sormin, top-weigh
+products: nb-c-sormin
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

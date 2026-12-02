@@ -5,7 +5,7 @@ description: Nuôi tôm tuần hoàn RAS tái sử dụng nước nhờ bể l�
 category: moi-truong
 keywords: nuôi tôm tuần hoàn, hệ thống RAS nuôi tôm, lọc sinh học ao tôm, bán tuần hoàn ao tôm, CTU-RAS, giảm thay nước ao tôm, vi khuẩn nitrat hóa
 symptoms: khi-doc
-products: proticbest, bzt, miral-n8, super-oxy-02
+products: bzt, miral-n8, super-oxy-02
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

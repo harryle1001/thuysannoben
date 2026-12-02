@@ -5,7 +5,7 @@ description: Hướng dẫn xi phông đáy ao bạt nuôi tôm: thiết kế h�
 category: ky-thuat
 keywords: xi phông ao tôm, xi phông đáy ao bạt, hố xi phông ao tôm, cách xi phông ao tôm, bao lâu xi phông một lần, bùn đáy ao bạt, rốn ao tôm
 symptoms: khi-doc
-products: amylac, proticbest, super-yucca, vita-c-tat
+products: super-yucca, vita-c-tat
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

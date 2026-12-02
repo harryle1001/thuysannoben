@@ -5,7 +5,7 @@ description: Ruột tôm trống, đứt khúc, phân lỏng hoặc ruột màu 
 category: benh-tom
 keywords: tôm bị trống ruột, tôm bị đứt khúc ruột, tôm bị lỏng ruột, tôm bị phân lỏng, tôm trống đường ruột, bệnh đường ruột tôm
 symptoms: gan-ruot, tieu-hoa
-products: ap-79, bio-mos, davi-cid-liquid, aqualac-fs, prozyme, sorbest
+products: ap-79, davi-cid-liquid, aqualac-fs, prozyme, sorbest
 date: 2026-11-13
 updated: 2026-11-16
 ---

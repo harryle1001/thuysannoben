@@ -5,7 +5,7 @@ description: Lined ponds control the bottom and disease better than earthen pond
 category: ky-thuat
 keywords: lined pond shrimp farming, HDPE-lined pond, high-density whiteleg shrimp farming, liner slime shrimp pond, siphoning shrimp pond, high-tech shrimp farming
 symptoms: khi-doc, mem-vo
-products: amylac, clear-12h, kalimix, rimix, super-oxy-02, aqua-bac
+products: clear-12h, rimix, super-oxy-02, aqua-bac
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-07
 updated: 2026-11-16

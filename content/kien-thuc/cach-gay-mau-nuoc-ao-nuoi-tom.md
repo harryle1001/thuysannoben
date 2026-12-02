@@ -5,7 +5,7 @@ description: Gây màu nước đúng cách giúp ổn định pH, hạn chế t
 category: moi-truong
 keywords: gây màu nước ao tôm, cách gây màu nước, màu nước ao tôm đẹp, gây màu trà, nước ao tôm bị trong
 symptoms: mau-nuoc
-products: sun-blue, proticbest, bio-book, miral-n8
+products: miral-n8
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-10-28
 ---

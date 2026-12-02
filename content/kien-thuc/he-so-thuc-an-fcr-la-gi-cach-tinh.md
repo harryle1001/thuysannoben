@@ -5,7 +5,7 @@ description: FCR là số kg thức ăn tạo ra 1 kg tôm. Cách tính hệ s�
 category: dinh-duong
 keywords: FCR là gì, hệ số thức ăn tôm thẻ, cách tính FCR tôm, FCR bao nhiêu là tốt, giảm FCR ao tôm, hệ số chuyển đổi thức ăn
 symptoms: tieu-hoa
-products: aqualac-fs, biozyme, beta-13-16-glucan, top-weigh
+products: aqualac-fs, biozyme, beta-13-16-glucan
 photo: /images/posts/khoang-tang-trong-luong-khi-thu-hoach-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

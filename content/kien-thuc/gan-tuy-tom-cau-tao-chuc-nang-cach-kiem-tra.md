@@ -5,7 +5,7 @@ description: Gan tụy tôm làm gì, nằm ở đâu, gan khỏe trông thế n
 category: benh-tom
 keywords: gan tụy tôm, chức năng gan tụy tôm, cách kiểm tra gan tôm, gan tôm khỏe màu gì, soi gan tôm, ống gan tụy, giọt dầu gan tôm
 symptoms: gan-ruot
-products: sorbest, hepaliver-fs, antiliv, aqualac-fs
+products: sorbest, hepaliver-fs, aqualac-fs
 photo: /images/posts/su-dung-prazi-s-de-phong-va-tri-benh-teo-gan-tuy-phan-trang--cover.webp
 date: 2026-11-19
 updated: 2026-11-19

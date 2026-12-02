@@ -5,7 +5,7 @@ description: Cách đo chỉ tiêu nước ao tôm đúng giờ, lấy mẫu đ�
 category: moi-truong
 keywords: cách đo chỉ tiêu nước ao tôm, cách đo pH ao tôm, cách đo độ kiềm ao tôm, đo oxy hòa tan ao tôm, test NH3 NO2 ao tôm, đo độ trong đĩa Secchi, chỉ tiêu môi trường nước nuôi tôm QCVN
 symptoms: khi-doc, oxy-stress, mau-nuoc
-products: super-oxy-02, aqua-yucca, proticbest
+products: super-oxy-02, aqua-yucca
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

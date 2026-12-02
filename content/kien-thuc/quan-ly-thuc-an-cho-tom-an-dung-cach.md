@@ -5,7 +5,7 @@ description: Thức ăn chiếm 60 đến 70% chi phí nuôi tôm. Hướng dẫ
 category: dinh-duong
 keywords: cho tôm ăn, cách cho tôm thẻ ăn, kiểm tra nhá tôm, FCR tôm, giảm hệ số thức ăn, thức ăn tôm thẻ
 symptoms: tieu-hoa
-products: prozyme, biozyme, top-weigh, aminovit, aqua-c30, hepaliver-fs
+products: prozyme, biozyme, aminovit, aqua-c30, hepaliver-fs
 photo: /images/posts/khoang-tang-trong-luong-khi-thu-hoach-cover.webp
 date: 2026-11-03
 ---

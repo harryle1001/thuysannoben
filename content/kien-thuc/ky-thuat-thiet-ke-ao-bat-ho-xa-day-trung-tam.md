@@ -5,7 +5,7 @@ description: Thiết kế ao bạt nuôi tôm thẻ: chọn ao tròn hay vuông,
 category: ky-thuat
 keywords: thiết kế ao bạt nuôi tôm, ao tròn nuôi tôm, hố xả đáy ao tôm, rốn ao tôm, độ dốc đáy ao bạt, bạt HDPE ao tôm, thiết kế ao nổi nuôi tôm
 symptoms: khi-doc
-products: amylac, aqua-bac
+products: aqua-bac
 photo: /images/posts/benh-ruot-do-tren-tom-va-cach-phong-ngua-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

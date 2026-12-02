@@ -5,7 +5,7 @@ description: Chi phí nuôi tôm thẻ ao bạt: thức ăn, giống, điện, t
 category: ky-thuat
 keywords: chi phí nuôi tôm thẻ ao bạt, giá thành nuôi tôm thẻ, lợi nhuận nuôi tôm thẻ, cách tính giá thành 1 kg tôm, điểm hòa vốn nuôi tôm, FCR tôm thẻ, cơ cấu chi phí nuôi tôm
 symptoms: tieu-hoa
-products: biozyme, prozyme, proticbest, clear-12h
+products: biozyme, prozyme, clear-12h
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

@@ -5,7 +5,7 @@ description: Phơi ao giữa vụ giúp phân hủy chất hữu cơ, giảm m�
 category: moi-truong
 keywords: phơi ao tôm, phơi đáy ao bao lâu, cho ao nghỉ giữa vụ, luân canh ao tôm, cắt mầm bệnh ao tôm, cày xới đáy ao, bón vôi đáy ao
 symptoms: khi-doc
-products: bio-edta, nb-biopond, down-max-ha-phen
+products: bio-edta, down-max-ha-phen
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

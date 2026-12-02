@@ -5,7 +5,7 @@ description: Ao lót bạt giúp kiểm soát đáy và dịch bệnh tốt hơn
 category: ky-thuat
 keywords: nuôi tôm ao bạt, ao lót bạt, nuôi tôm thẻ mật độ cao, nhớt bạt ao tôm, xi phông ao tôm, nuôi tôm công nghệ cao
 symptoms: khi-doc, mem-vo
-products: amylac, clear-12h, rimix, super-oxy-02, aqua-bac
+products: clear-12h, rimix, super-oxy-02, aqua-bac
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-07
 updated: 2026-11-16

@@ -5,7 +5,7 @@ description: Bệnh NHP do vi khuẩn nội bào làm gan tụy tôm thẻ teo, 
 category: benh-tom
 keywords: bệnh NHP tôm, hoại tử gan tụy nhiễm khuẩn, Hepatobacter penaei, tôm thẻ teo gan mềm vỏ, bệnh gan tụy tôm độ mặn cao, phòng bệnh NHP
 symptoms: gan-ruot
-products: antiliv, hepaliver-fs, mega-cid, aqua-bac
+products: hepaliver-fs, mega-cid, aqua-bac
 photo: /images/posts/su-dung-prazi-s-de-phong-va-tri-benh-teo-gan-tuy-phan-trang--cover.webp
 date: 2026-11-19
 updated: 2026-11-19

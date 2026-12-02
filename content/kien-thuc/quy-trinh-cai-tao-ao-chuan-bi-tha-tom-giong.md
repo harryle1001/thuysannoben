@@ -5,7 +5,7 @@ description: Ao chuẩn bị kỹ là một nửa thành công của vụ nuôi.
 category: ky-thuat
 keywords: cải tạo ao nuôi tôm, chuẩn bị ao nuôi tôm, xử lý nước trước khi thả tôm, diệt tạp ao tôm, chuẩn bị ao bạt
 symptoms: sat-trung, mau-nuoc
-products: edta-99, proticbest, miral-n8
+products: edta-99, miral-n8
 photo: /images/posts/khoang-tang-trong-luong-khi-thu-hoach-cover.webp
 date: 2026-09-20
 updated: 2026-11-16

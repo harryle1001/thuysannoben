@@ -5,7 +5,7 @@ description: Nuôi tôm quảng canh cải tiến mật độ thấp, dựa vào
 category: ky-thuat
 keywords: nuôi tôm quảng canh cải tiến, quảng canh cải tiến hai giai đoạn, mật độ thả tôm quảng canh, thức ăn tự nhiên cho tôm, nuôi tôm sú quảng canh, ương tôm giống trước khi thả
 symptoms: mau-nuoc
-products: aqua-bac, sun-blue, down-max-ha-phen
+products: aqua-bac, down-max-ha-phen
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

@@ -5,7 +5,7 @@ description: Vi sinh chỉ phát huy tác dụng khi dùng đúng cách. Hướn
 category: ky-thuat
 keywords: ủ vi sinh ao tôm, cách ủ vi sinh, men vi sinh cho tôm, vi sinh xử lý đáy, probiotic tôm, cách dùng vi sinh
 symptoms: khi-doc, tieu-hoa
-products: aqua-bac, amylac, proticbest, bacpower, biozyme, aqualac-fs
+products: aqua-bac, bacpower, biozyme, aqualac-fs
 photo: /images/posts/cach-su-dung-de-zoo-de-tieu-diet-cac-loai-nam-noi-ngoai-ky-s-cover.webp
 date: 2026-11-01
 updated: 2026-11-16

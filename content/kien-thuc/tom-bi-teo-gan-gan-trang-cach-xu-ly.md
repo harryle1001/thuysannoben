@@ -5,7 +5,7 @@ description: Gan tụy tôm teo nhỏ, nhạt màu, trắng gan hoặc sưng ứ
 category: benh-tom
 keywords: tôm bị teo gan, tôm bị gan trắng, gan tôm nhạt màu, tôm bị sưng gan, bổ gan cho tôm, giải độc gan tôm
 symptoms: gan-ruot
-products: sorbest, g7-phong-va-tri-benh-gan-chet-som, hepaliver-fs, liver-max, antiliv, aqualac-fs
+products: sorbest, g7-phong-va-tri-benh-gan-chet-som, hepaliver-fs, liver-max, aqualac-fs
 date: 2026-11-13
 updated: 2026-11-16
 ---

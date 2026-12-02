@@ -5,7 +5,7 @@ description: Cách đặt và đọc nhá (sàng ăn) ao tôm thẻ mỗi ngày:
 category: ky-thuat
 keywords: kiểm tra nhá tôm, sàng ăn tôm, cách đọc nhá tôm, canh nhá tôm thẻ, tôm dư thức ăn trong nhá, xem ruột gan tôm, chỉnh lượng thức ăn tôm
 symptoms: gan-ruot, tieu-hoa
-products: aqualac-fs, sorbest, prolac, amin-care
+products: aqualac-fs, sorbest, amin-care
 photo: /images/posts/benh-ruot-do-tren-tom-va-cach-phong-ngua-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

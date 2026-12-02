@@ -5,7 +5,7 @@ description: Phân biệt men vi sinh đường ruột trộn thức ăn và vi 
 category: dinh-duong
 keywords: men vi sinh cho tôm, men vi sinh đường ruột cho tôm, men tiêu hóa cho tôm, men vi sinh cho ao tôm, cách dùng men vi sinh
 symptoms: tieu-hoa, gan-ruot
-products: aqualac-fs, prozyme, biozyme, ap-79, us-lacto, aqua-bac
+products: aqualac-fs, prozyme, biozyme, ap-79, aqua-bac
 date: 2026-11-13
 updated: 2026-11-16
 ---

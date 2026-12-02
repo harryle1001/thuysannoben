@@ -5,7 +5,7 @@ description: Tôm nuôi lâu không lớn, lệch cỡ nhiều, FCR cao làm gi�
 category: dinh-duong
 keywords: tôm chậm lớn, tôm bị còi, tôm lệch cỡ, tôm không lớn, tăng trọng cho tôm, tôm thẻ chậm lớn
 symptoms: mem-vo, tieu-hoa
-products: top-weigh, hi-weigh, nb-biobest, caphote, aqualac-fs, sorbest
+products: hi-weigh, nb-biobest, caphote, aqualac-fs, sorbest
 date: 2026-11-13
 updated: 2026-11-16
 ---

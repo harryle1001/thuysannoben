@@ -5,7 +5,7 @@ description: The same ammonia level becomes many times more toxic as NH3 at high
 category: moi-truong
 keywords: NH3 lined pond, NO2 lined pond, nitrification shrimp pond, NH3 fraction by pH and temperature, nitrite low salinity, total ammonia nitrogen TAN shrimp pond
 symptoms: khi-doc
-products: proticbest, clear-12h, aqua-yucca, super-oxy-02
+products: clear-12h, aqua-yucca, super-oxy-02
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

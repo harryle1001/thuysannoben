@@ -5,7 +5,7 @@ description: Shrimp farming in hot weather: water above 32°C lowers oxygen, alg
 category: moi-truong
 keywords: hot weather shrimp farming, high pond water temperature, shrimp heat stress, low oxygen in hot weather, algae bloom in the dry season, pond shade netting, shrimp feeding times in hot weather
 symptoms: oxy-stress, mau-nuoc
-products: super-oxy-02, nb-algae, proticbest, nb-c-sormin, aqua-yucca
+products: super-oxy-02, nb-algae, nb-c-sormin, aqua-yucca
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

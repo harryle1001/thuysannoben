@@ -5,7 +5,7 @@ description: Tôm cụt râu, mòn đuôi, phụ bộ đen cháy thường do vi
 category: benh-tom
 keywords: tôm cụt râu, tôm mòn đuôi, hoại tử phụ bộ, tôm bị cháy đuôi, ăn mòn vỏ tôm, đốm nâu đốm đen trên vỏ tôm, tôm sâu đuôi
 symptoms: mang-dom-den
-products: ben-iq, super-aqua-80, bio-book, cmax-25
+products: ben-iq, super-aqua-80, cmax-25
 photo: /images/posts/benh-dom-den-tren-tom-the-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

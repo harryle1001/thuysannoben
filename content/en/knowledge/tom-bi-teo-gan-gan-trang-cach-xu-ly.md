@@ -5,7 +5,7 @@ description: A shrunken, pale, white or swollen waterlogged hepatopancreas makes
 category: benh-tom
 keywords: atrophied hepatopancreas shrimp, white hepatopancreas shrimp, pale shrimp hepatopancreas, swollen hepatopancreas shrimp, shrimp liver tonic, shrimp liver detox
 symptoms: gan-ruot
-products: sorbest, g7-phong-va-tri-benh-gan-chet-som, hepaliver-fs, liver-max, antiliv, aqualac-fs
+products: sorbest, g7-phong-va-tri-benh-gan-chet-som, hepaliver-fs, liver-max, aqualac-fs
 date: 2026-11-13
 updated: 2026-11-16
 ---

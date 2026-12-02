@@ -5,7 +5,7 @@ description: Nước ao xanh đậm, có váng, tôm chậm lớn và ăn kém c
 category: moi-truong
 keywords: tảo độc ao tôm, tảo lam, diệt tảo ao tôm, cắt tảo vi sinh, nước ao tôm xanh đậm, tảo tàn
 symptoms: mau-nuoc, khi-doc
-products: pro-algae, rovabio-ap, nb-algae, rovazyme, ben-copper-500, toxic-algae
+products: pro-algae, rovabio-ap, nb-algae, rovazyme, ben-copper-500
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-10-30
 updated: 2026-11-16

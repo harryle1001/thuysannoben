@@ -5,7 +5,7 @@ description: Nuôi ghép tôm với cá rô phi, cá đối giúp ổn định t
 category: ky-thuat
 keywords: nuôi ghép tôm cá rô phi, nuôi tôm kết hợp cá đối, nuôi tôm nước xanh, cá rô phi làm sạch nước ao tôm, nuôi xen ghép tôm cá, mô hình tôm cá
 symptoms: mau-nuoc
-products: nb-biopond, aqua-bac, super-yucca
+products: aqua-bac, super-yucca
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

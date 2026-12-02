@@ -5,7 +5,7 @@ description: Tôm chết rải rác ở đáy ao mỗi ngày vài con là tín h
 category: benh-tom
 keywords: tôm chết rải rác, tôm chết đáy ao, tôm chết lai rai, nguyên nhân tôm chết, tôm chết do khí độc, tôm chết do thiếu oxy, xử lý tôm chết rải rác
 symptoms: khi-doc
-products: super-oxy-02, aqua-yucca, nb-biopond, antiliv
+products: super-oxy-02, aqua-yucca
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

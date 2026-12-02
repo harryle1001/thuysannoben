@@ -5,7 +5,7 @@ description: Khí độc NH3, NO2, H2S là kẻ thù thầm lặng của ao tôm
 category: moi-truong
 keywords: xử lý khí độc ao tôm, NH3 ao tôm, NO2 ao tôm, H2S ao tôm, khí độc đáy ao, yucca xử lý khí độc
 symptoms: khi-doc
-products: aqua-bac, bzt, nb-biopond, super-yucca, yucca-vs-zeo, grand-zeolite-zeo-hat-nhap-khau
+products: aqua-bac, bzt, super-yucca, yucca-vs-zeo, grand-zeolite-zeo-hat-nhap-khau
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-10-24
 updated: 2026-11-16

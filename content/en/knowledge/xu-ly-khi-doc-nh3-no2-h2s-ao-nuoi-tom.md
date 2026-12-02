@@ -5,7 +5,7 @@ description: Toxic NH3, NO2 and H2S silently harm shrimp. Safe thresholds, warni
 category: moi-truong
 keywords: toxic gas treatment shrimp pond, NH3 shrimp pond, NO2 shrimp pond, H2S shrimp pond, pond bottom toxic gases, yucca for toxic gas treatment
 symptoms: khi-doc
-products: aqua-bac, bzt, nb-biopond, super-yucca, yucca-vs-zeo, grand-zeolite-zeo-hat-nhap-khau
+products: aqua-bac, bzt, super-yucca, yucca-vs-zeo, grand-zeolite-zeo-hat-nhap-khau
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-10-24
 updated: 2026-11-16

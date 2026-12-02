@@ -5,7 +5,7 @@ description: Phân biệt tảo có lợi (tảo khuê, tảo lục) và tảo c
 category: moi-truong
 keywords: tảo có lợi trong ao tôm, tảo có hại ao tôm, màu nước ao tôm, tảo khuê, tảo lục, tảo lam, giữ màu nước ổn định
 symptoms: mau-nuoc
-products: sun-blue, ben-copper-500, toxic-algae, proticbest
+products: ben-copper-500
 photo: /images/posts/benh-dong-rong-hay-mang-bam-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

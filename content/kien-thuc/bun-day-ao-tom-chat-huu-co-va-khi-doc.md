@@ -5,7 +5,7 @@ description: Bùn đáy ao tôm hình thành từ thức ăn dư, phân, xác t�
 category: moi-truong
 keywords: bùn đáy ao tôm, chất hữu cơ đáy ao, đáy ao đen hôi, khí độc H2S đáy ao, xi phông đáy ao tôm, quản lý đáy ao, cải tạo đáy ao
 symptoms: khi-doc
-products: bio-book, nb-biopond, aqua-bac, yucca-vs-zeo
+products: aqua-bac, yucca-vs-zeo
 photo: /images/posts/benh-dom-den-tren-tom-the-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

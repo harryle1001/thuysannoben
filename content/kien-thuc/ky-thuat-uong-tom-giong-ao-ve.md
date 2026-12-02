@@ -5,7 +5,7 @@ description: Cách ương tôm thẻ giống trong ao vèo, bể ương: kích t
 category: ky-thuat
 keywords: ương tôm giống, ao vèo tôm thẻ, ương vèo tôm, bể ương tôm, mật độ ương tôm thẻ, ương tôm bao nhiêu ngày, chuyển tôm từ ao ương
 symptoms: oxy-stress, gan-ruot
-products: nb-c-sormin, aqualac-fs, sorbest, proticbest
+products: nb-c-sormin, aqualac-fs, sorbest
 photo: /images/posts/benh-dong-rong-hay-mang-bam-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

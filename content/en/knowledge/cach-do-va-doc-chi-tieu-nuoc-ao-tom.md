@@ -5,7 +5,7 @@ description: Measure shrimp pond water at the right time and place, then read pH
 category: moi-truong
 keywords: how to measure shrimp pond water quality, measuring pH in shrimp ponds, measuring alkalinity in shrimp ponds, dissolved oxygen shrimp pond, NH3 NO2 test shrimp pond, Secchi disk transparency, shrimp pond water quality standards QCVN
 symptoms: khi-doc, oxy-stress, mau-nuoc
-products: super-oxy-02, aqua-yucca, nb-brown-gay-mau-nuoc-mau-tra, proticbest
+products: super-oxy-02, aqua-yucca
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

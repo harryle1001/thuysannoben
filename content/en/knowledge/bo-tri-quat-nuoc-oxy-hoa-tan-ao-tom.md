@@ -5,7 +5,7 @@ description: Correct aerator layout keeps dissolved oxygen up and gathers waste 
 category: moi-truong
 keywords: shrimp pond aerator layout, dissolved oxygen shrimp pond, DO shrimp pond, paddlewheel aerator capacity shrimp pond, bottom aeration lined pond, aerator running schedule shrimp pond, waste collection siphon pit
 symptoms: oxy-stress
-products: super-oxy-02, oxy-99, proticbest, nb-biopond
+products: super-oxy-02, oxy-99
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

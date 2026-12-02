@@ -5,7 +5,7 @@ description: Lab lab, tảo đáy, rong nhớt mọc khi nước ao tôm quá tr
 category: moi-truong
 keywords: lab lab trong ao tôm, tảo đáy ao tôm, rong nhớt ao tôm, ao tôm nổi lab lab, diệt rong rêu ao tôm, tảo sợi ao tôm, xử lý rong đáy khi mới thả tôm
 symptoms: mau-nuoc, khi-doc
-products: super-cut-algae, proticbest, aqua-yucca, super-oxy-02
+products: super-cut-algae, aqua-yucca, super-oxy-02
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-11-15
 updated: 2026-11-16

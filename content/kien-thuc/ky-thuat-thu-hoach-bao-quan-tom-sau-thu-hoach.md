@@ -5,7 +5,7 @@ description: Các bước thu hoạch tôm thẻ giữ giá: kiểm tra trước
 category: ky-thuat
 keywords: thu hoạch tôm thẻ, bảo quản tôm sau thu hoạch, ướp đá tôm, tôm đỏ đầu, tôm biến đen, ngưng thuốc trước thu hoạch, làm lạnh tôm sau thu hoạch
 symptoms: mem-vo
-products: bio-max, caphote
+products: caphote
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

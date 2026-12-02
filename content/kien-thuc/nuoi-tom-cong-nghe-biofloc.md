@@ -5,7 +5,7 @@ description: Nuôi tôm biofloc dựa trên tỷ lệ C/N để vi khuẩn biế
 category: ky-thuat
 keywords: nuôi tôm biofloc, công nghệ biofloc, tỷ lệ C/N biofloc, cách tạo biofloc, mật đường nuôi tôm, thể tích floc, biofloc ao bạt
 symptoms: khi-doc
-products: proticbest, amylac, miral-n8, super-oxy-02
+products: miral-n8, super-oxy-02
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-19
 updated: 2026-11-19

@@ -5,7 +5,7 @@ description: Low-salinity shrimp ponds often lack potassium and magnesium even w
 category: moi-truong
 keywords: minerals for low-salinity shrimp, Mg Ca ratio shrimp pond, potassium supplementation shrimp pond, ionic imbalance shrimp pond, low-salinity brackish shrimp farming, calculating minerals by salinity
 symptoms: mem-vo
-products: kalimix, miral-n8, mix-79, caphote
+products: miral-n8, mix-79, caphote
 photo: /images/posts/benh-mem-vo-rot-cuc-thit-cover.webp
 date: 2026-11-15
 updated: 2026-11-16
