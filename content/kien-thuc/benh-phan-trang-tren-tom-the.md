@@ -71,7 +71,7 @@ Không dùng kháng sinh để phòng bệnh. Chỉ dùng kháng sinh khi đã x
 
 ### Xử lý nước thải khi ao có bệnh
 
-Nước thải từ ao bệnh cần đưa vào ao chứa, xử lý chlorine khoảng 30 ppm và giữ ít nhất 4 ngày (đến khi hết chlorine dư) rồi mới thải ra ngoài, tránh lây bệnh sang ao khác và ao của hộ lân cận. Tôm chết phải vớt ra khỏi ao ngay để tôm khỏe không ăn tôm bệnh.
+Nước thải từ ao bệnh cần đưa vào ao chứa, khử trùng bằng chlorine từ 30 ppm trở lên và giữ ít nhất 7 ngày (Cục Thủy sản và Kiểm ngư, 2026), đo thấy hết chlorine dư rồi mới thải ra ngoài, tránh lây bệnh sang ao khác và ao của hộ lân cận. Tôm chết phải vớt ra khỏi ao ngay để tôm khỏe không ăn tôm bệnh.
 
 **Bài liên quan:** bài này hướng dẫn xử lý tại ao. Muốn biết phân trắng do Vibrio, EHP hay trùng hai tế bào và nên xét nghiệm gì, xem bài [phân biệt nguyên nhân hội chứng phân trắng (WFS)](/bai-viet/phan-biet-nguyen-nhan-hoi-chung-phan-trang-wfs-va-xet-nghiem).
 
@@ -97,3 +97,4 @@ Phân lỏng thường do thức ăn hoặc môi trường, tôm vẫn ăn khá.
 
 - [Bệnh phân trắng trên tôm và cách phòng ngừa – Cổng thông tin điện tử tỉnh Cà Mau, 2018](https://camau.gov.vn/khoa-hoc-ky-thuat/benh-phan-trang-tren-tom-va-cach-phong-ngua-242643)
 - [Microsporidian impacts shrimp production – Global Seafood Alliance, 2015](https://www.globalseafood.org/advocate/microsporidian-impacts-shrimp-production/)
+- [Hướng dẫn biện pháp phòng, chống một số bệnh nguy hiểm trên tôm nước lợ – Cục Thủy sản và Kiểm ngư, 2026](https://tanhoi.angiang.gov.vn/sites/default/files/2026/05/van-ban/123-qd-tskn-kem-pl-tom-nuoc-lo.pdf)

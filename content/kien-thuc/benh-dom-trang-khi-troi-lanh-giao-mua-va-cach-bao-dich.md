@@ -8,7 +8,7 @@ symptoms: sat-trung, oxy-stress
 products: super-vidal, vita-c-tat, nb-c-sormin, beta-13-16-glucan
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-3.webp
 date: 2026-11-15
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Cứ vào cuối năm, khi gió bấc về, đêm lạnh và mưa trái mùa, nhiều vùng nuôi lại ghi nhận ao tôm bị đốm trắng. Bài [bệnh đốm trắng WSSV](/bai-viet/benh-dom-trang-wssv-tren-tom) đã nêu dấu hiệu và cách phòng chung. Bài này trả lời ba câu hỏi cụ thể: **vì sao trời lạnh tôm dễ bùng đốm trắng**, **mầm bệnh vào ao từ đâu**, và **khi ao bị bệnh phải khai báo, xử lý thế nào cho đúng quy định**.
@@ -70,7 +70,7 @@ Hướng dẫn Quảng Nam nêu các việc cần làm:
 1. **Khai báo** cho cơ quan quản lý thú y thủy sản gần nhất và làm theo hướng dẫn chuyên môn.
 2. **Báo cho các hộ nuôi xung quanh** để cùng phòng, tránh lây lan diện rộng.
 3. Tôm đạt cỡ thương phẩm có thể thu hoạch theo quy định. Tôm chưa đạt cỡ thì **không vứt tôm bệnh, tôm chết ra môi trường**, tiêu hủy theo quy định.
-4. **Nước ao bệnh** phải xử lý bằng chlorine 30 ppm hoặc hóa chất tương đương được phép lưu hành, **sau 5 ngày** mới được xả ra ngoài.
+4. **Nước ao bệnh** phải khử trùng bằng chlorine **từ 30 ppm trở lên**, giữ **ít nhất 7 ngày** mới được xả ra ngoài (hướng dẫn của Cục Thủy sản và Kiểm ngư, 2026; hướng dẫn cũ tại Quảng Nam năm 2025 ghi 5 ngày).
 5. Bùn đáy, bờ ao, dụng cụ, phương tiện chứa tôm bệnh phải được xử lý, tiêu độc khử trùng.
 6. Có biện pháp ngăn chim và động vật trung gian mang mầm bệnh từ ao bệnh sang ao khác.
 
@@ -103,7 +103,7 @@ Có. Đốm trắng thuộc danh mục bệnh phải công bố dịch. Khi tôm
 
 ### Nước ao bị đốm trắng xử lý thế nào trước khi xả?
 
-Theo hướng dẫn tại Quảng Nam, xử lý bằng chlorine 30 ppm hoặc hóa chất tương đương được phép, sau 5 ngày mới xả ra môi trường.
+Theo hướng dẫn mới của Cục Thủy sản và Kiểm ngư (2026), khử trùng bằng chlorine từ 30 ppm trở lên và giữ ít nhất 7 ngày mới xả ra môi trường.
 
 ## Nguồn tham khảo
 
@@ -111,3 +111,4 @@ Theo hướng dẫn tại Quảng Nam, xử lý bằng chlorine 30 ppm hoặc h�
 - [Hướng dẫn biện pháp phòng, chống bệnh trên một số đối tượng thủy sản nuôi (Biểu số 01: bệnh đốm trắng) – Sở Nông nghiệp và Môi trường Quảng Nam, 2025](https://khuyennong.danang.gov.vn/Portals/1/Luong/hd%20thuy%20san/Ph%E1%BB%A5_l%E1%BB%A5c_k%C3%A8m_theo.signed.pdf)
 - [Văn bản hợp nhất 30/VBHN-BNNPTNT hợp nhất Thông tư quy định về phòng, chống dịch bệnh động vật thủy sản – Bộ Nông nghiệp và Phát triển nông thôn, 2024](https://caselaw.vn/van-ban-phap-luat/461647-van-ban-hop-nhat-so-30-vbhn-bnnptnt-ngay-18-11-2024-cua-bo-truong-bo-nong-nghiep-va-phat-trien-nong-thon-hop-nhat-thong-tu-quy-dinh-ve-phong-chong-dich-benh-dong-vat-thuy-san)
 - [Cà Mau: Bệnh đốm trắng trên tôm có thể tái bùng phát thành dịch – Trung tâm Khuyến nông Quốc gia, 2015](https://khuyennongvn.gov.vn/thien-tai-dich-hai/ca-mau-benh-dom-trang-tren-tom-co-the-tai-bung-phat-thanh-dich-13127.html)
+- [Hướng dẫn biện pháp phòng, chống một số bệnh nguy hiểm trên tôm nước lợ – Cục Thủy sản và Kiểm ngư, 2026](https://tanhoi.angiang.gov.vn/sites/default/files/2026/05/van-ban/123-qd-tskn-kem-pl-tom-nuoc-lo.pdf)
