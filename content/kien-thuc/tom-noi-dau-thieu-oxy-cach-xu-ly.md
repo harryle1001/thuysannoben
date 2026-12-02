@@ -46,6 +46,8 @@ Không dùng hóa chất diệt khuẩn hoặc diệt tảo trong lúc tôm đan
 - Xử lý đáy định kỳ bằng vi sinh để giảm chất hữu cơ.
 - Giảm thức ăn vào những ngày trời âm u, mưa kéo dài.
 
+**Bài liên quan:** vì sao oxy dao động ngày đêm và ngưỡng an toàn xem bài [oxy hòa tan trong ao tôm](/bai-viet/oxy-hoa-tan-trong-ao-tom); chuẩn bị máy phát, việc cần làm khi cúp điện xem bài [mất điện ở ao tôm](/bai-viet/mat-dien-ao-tom-du-phong-oxy-may-phat).
+
 ## Câu hỏi thường gặp
 
 ### Oxy trong ao tôm bao nhiêu là đủ?

@@ -8,7 +8,7 @@ symptoms: mau-nuoc, khi-doc
 products: pro-algae, rovabio-ap, nb-algae, rovazyme, ben-copper-500
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-10-30
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Tảo là một phần quan trọng của hệ sinh thái ao tôm, nhưng khi một số loại tảo có hại phát triển quá mức, chúng gây biến động pH, thiếu oxy ban đêm và tiết độc tố làm tôm chậm lớn, gan tụy yếu.
@@ -43,6 +43,8 @@ Vi sinh cạnh tranh dinh dưỡng với tảo, giúp giảm mật độ tảo t
 - Cho ăn đúng lượng, không dư thừa.
 - Xi phông, xử lý đáy định kỳ.
 - Thay một phần nước bằng nguồn nước đã xử lý.
+
+**Bài liên quan:** nhận biết tảo có lợi, tảo có hại qua màu nước và cách giữ tảo ổn định xem bài [tảo có lợi và tảo có hại trong ao tôm](/bai-viet/tao-co-loi-tao-co-hai-trong-ao-tom).
 
 ## Câu hỏi thường gặp
 

@@ -8,7 +8,7 @@ symptoms: khi-doc
 products: aqua-bac, bzt, super-yucca, yucca-vs-zeo, grand-zeolite-zeo-hat-nhap-khau
 photo: /images/posts/nuoi-tom-mua-mua-va-cach-khac-phuc-cover.webp
 date: 2026-10-24
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Khí độc trong ao tôm sinh ra từ thức ăn dư, phân tôm, xác tảo và bùn đáy phân hủy. Ngay cả khi tôm chưa chết, khí độc vẫn làm tôm giảm ăn, chậm lớn, đen mang và dễ mắc bệnh. Từ tháng thứ hai trở đi, lượng chất thải tăng nhanh nên bà con cần kiểm tra khí độc thường xuyên.
@@ -61,6 +61,8 @@ Bà con nên dùng bộ test nhanh để kiểm tra 2 đến 3 lần mỗi tuầ
 3. **Xi phông đáy** với ao bạt mỗi ngày hoặc cách ngày.
 4. **Quạt nước đủ**, gom chất thải vào giữa ao để dễ xử lý.
 5. **Theo dõi pH, độ kiềm** để vi sinh hoạt động hiệu quả.
+
+**Bài liên quan:** muốn hiểu vì sao NH₃ độc hơn khi pH, nhiệt độ cao và vi khuẩn nitrat hóa chuyển hóa khí độc thế nào, xem bài [NH3, NO2 trong ao bạt và chu trình nitrat hóa](/bai-viet/nh3-no2-ao-bat-chu-trinh-nitrat-hoa-ph-nhiet-do).
 
 ## Câu hỏi thường gặp
 

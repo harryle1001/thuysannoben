@@ -51,6 +51,8 @@ Chỉ thả tôm giống có kết quả PCR âm tính với EHP từ trại uy 
 
 Hiện chưa có thuốc hỗ trợ xử lý EHP. Bà con nên tập trung giữ tôm ăn khỏe, môi trường ổn định, tối ưu thức ăn để giảm thiệt hại và thu hoạch khi tôm đạt cỡ có lời. Sau vụ, cần cải tạo ao thật kỹ để cắt đứt nguồn bào tử cho vụ sau.
 
+**Bài liên quan:** cách lấy mẫu, đọc kết quả PCR EHP và quy trình làm sạch bào tử khi cải tạo ao có ở bài [xét nghiệm PCR EHP và diệt bào tử khi cải tạo ao](/bai-viet/xet-nghiem-pcr-ehp-diet-bao-tu-khi-cai-tao-ao).
+
 ## Câu hỏi thường gặp
 
 ### Tôm nhiễm EHP có chết không?

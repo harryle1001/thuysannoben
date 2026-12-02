@@ -73,6 +73,8 @@ Không dùng kháng sinh để phòng bệnh. Chỉ dùng kháng sinh khi đã x
 
 Nước thải từ ao bệnh cần đưa vào ao chứa, xử lý chlorine khoảng 30 ppm và giữ ít nhất 4 ngày (đến khi hết chlorine dư) rồi mới thải ra ngoài, tránh lây bệnh sang ao khác và ao của hộ lân cận. Tôm chết phải vớt ra khỏi ao ngay để tôm khỏe không ăn tôm bệnh.
 
+**Bài liên quan:** bài này hướng dẫn xử lý tại ao. Muốn biết phân trắng do Vibrio, EHP hay trùng hai tế bào và nên xét nghiệm gì, xem bài [phân biệt nguyên nhân hội chứng phân trắng (WFS)](/bai-viet/phan-biet-nguyen-nhan-hoi-chung-phan-trang-wfs-va-xet-nghiem).
+
 ## Câu hỏi thường gặp
 
 ### Tôm bị phân trắng có ăn được không?

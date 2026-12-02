@@ -59,6 +59,8 @@ Bà con có thể gửi mẫu tôm đến phòng xét nghiệm để làm PCR x�
 
 Không dùng kháng sinh để phòng bệnh và tuyệt đối không dùng kháng sinh cấm. Việc dùng kháng sinh phải có chẩn đoán của cán bộ thú y, dùng đúng danh mục được phép và đảm bảo thời gian ngừng thuốc trước thu hoạch.
 
+**Phân biệt:** AHPND/EMS khác với bệnh hoại tử gan tụy nhiễm khuẩn NHP (do vi khuẩn nội bào, thường gây chết giữa vụ khi nước nóng và mặn kéo dài), xem bài [bệnh hoại tử gan tụy NHP](/bai-viet/benh-hoai-tu-gan-tuy-nhp-tren-tom).
+
 ## Câu hỏi thường gặp
 
 ### Bệnh gan tụy cấp có lây giữa các ao không?

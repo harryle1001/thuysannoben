@@ -7,7 +7,7 @@ keywords: men vi sinh cho tôm, men vi sinh đường ruột cho tôm, men tiêu
 symptoms: tieu-hoa, gan-ruot
 products: aqualac-fs, prozyme, biozyme, ap-79, aqua-bac
 date: 2026-11-13
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 "Men vi sinh" là cụm từ bà con dùng cho hai nhóm sản phẩm khác nhau: **men vi sinh đường ruột** trộn vào thức ăn và **vi sinh xử lý nước, đáy ao** tạt xuống ao. Dùng đúng loại, đúng lúc giúp tôm tiêu hóa tốt, ít bệnh đường ruột, đáy sạch và giảm chi phí thuốc. Dùng sai thì tốn tiền mà không thấy hiệu quả.
@@ -53,6 +53,8 @@ Hòa men với một ít nước sạch, trộn đều lên thức ăn, để y�
 - Ruột đầy liên tục, không đứt khúc.
 - Tôm ăn đều, lượng ăn tăng theo tuổi, ít thức ăn dư trong nhá.
 - Đáy ao ít mùn bã hơn.
+
+**Bài liên quan:** đặc điểm từng nhóm vi sinh (Bacillus, Lactobacillus, vi khuẩn nitrat hóa, vi khuẩn quang hợp) có ở bài [vi sinh nào cho ao tôm](/bai-viet/bacillus-lactobacillus-vi-sinh-nao-cho-ao-tom).
 
 ## Câu hỏi thường gặp
 
