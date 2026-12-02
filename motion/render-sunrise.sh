@@ -7,14 +7,14 @@ B=${REMOTION_BROWSER:-/opt/pw-browsers/chromium_headless_shell-1243/chrome-headl
 OUT=../public/media/sunrise; mkdir -p "$OUT" out
 if [ "${SKIP_RENDER:-}" != 1 ]; then
   for id in LogoSunrise LogoSunriseLoop LogoSunriseVertical LogoSunriseLoopVertical; do
-    npx remotion render src/index.ts "$id" "out/$id-master.mp4" --codec h264 --crf 10 --pixel-format yuv444p --browser-executable="$B" --overwrite --concurrency=${CONC:-4}
+    npx remotion render src/index.ts "$id" "out/$id-master.mp4" --codec h264 --cq 10 -b:v 0 --pixel-format yuv444p --browser-executable="$B" --overwrite --concurrency=${CONC:-4}
   done
 fi
 # H.264 High, yuv420p, 30 fps, keyframe every 2 s, no audio, faststart.
-X264="-c:v libx264 -profile:v high -preset veryslow -tune animation -pix_fmt yuv420p -r 30 -g 60 -keyint_min 60 -sc_threshold 0 -an -movflags +faststart"
+X264="-c:v h264_nvenc -profile:v high -preset p7 -pix_fmt yuv420p -r 30 -g 60 -keyint_min 60 -sc_threshold 0 -an -movflags +faststart"
 VP9="-c:v libvpx-vp9 -pix_fmt yuv420p -r 30 -g 60 -row-mt 1 -deadline good -cpu-used 1 -an"
 enc() { # master name crf maxrate vp9crf
-  ffmpeg -v error -y -i "out/$1-master.mp4" $X264 -crf "$3" -maxrate "$4" -bufsize 2M "$OUT/$2.mp4"
+  ffmpeg -v error -y -i "out/$1-master.mp4" $X264 -cq "$3" -b:v 0 -maxrate "$4" -bufsize 2M "$OUT/$2.mp4"
   ffmpeg -v error -y -i "out/$1-master.mp4" $VP9 -crf "$5" -b:v "$4" "$OUT/$2.webm"
 }
 enc LogoSunrise             sunrise-rise        ${CRF:-23} 900k 36

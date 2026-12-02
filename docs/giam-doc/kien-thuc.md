@@ -1,0 +1,16 @@
+# Sổ kiến thức — Noben
+
+## Bài học
+- 2026-11-30: Nội dung sản phẩm theo hồ sơ TCCS (từ 20/11/2026); sản phẩm kháng sinh/trị ký sinh trùng ẩn khỏi web.
+
+- 2026-11-30: CSDL Cục Thủy sản và hồ sơ TCCS có thể lệch nhau (năm số TCCS) — luôn đối chiếu tờ TCCS gốc trước khi sửa web/nhãn. Tên file ảnh cũng là nội dung công khai: không để tên sản phẩm ẩn.
+
+- 2026-12-01: Tài liệu bán hàng sinh từ `c.products` của content.js thì tự lọc sản phẩm ẩn — tài liệu mới nên luôn lấy từ đó, không chép tay danh mục. Không có mục tiêu số thì không chấm được tháng → đặt mục tiêu đo được ngay.
+
+## Thị trường
+- Xuất khẩu tôm 9T/2026 ~3,7 tỷ USD, +11% (VASEP qua VOV); VN chịu áp lực giá (Vietnam Seafood Summit 11/11/2026, Tiền Phong). Giá tôm thẻ tháng 11/2026 theo size: vẫn chưa có số.
+- Miền Nam 11–3 là mùa bệnh tôm (dự thảo KH PCDB 2026, Cục Thủy sản/Cà Mau, 3/2026) — giả thuyết nguồn, chưa mở bản gốc.
+- Giá tôm thẻ miền Tây giảm sâu, nhà nuôi lỗ (Tuổi Trẻ, 4/8/2026). Chưa có bảng giá theo size tháng 11/2026.
+- Mỹ ra kết luận cuối POR20 thuế chống bán phá giá tôm VN ngày 3/11/2026 (vnbusiness.vn); mức chung 25,76% (VCCI, 15/5/2026).
+- QCVN 97:2025/BNNMT về hóa chất, chế phẩm xử lý môi trường hiệu lực 25/5/2026 (thuvienphapluat.vn) — cần soát nhãn theo QCVN này.
+- Giá/khuyến mãi chế phẩm vi sinh đối thủ: chưa tìm được trên web.
