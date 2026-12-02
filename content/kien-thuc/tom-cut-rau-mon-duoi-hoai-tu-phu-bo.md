@@ -51,7 +51,7 @@ Về vitamin C, tổng quan của Hunter (Global Seafood Alliance, 2000) cho bi�
 
 - **Hội chứng Taura giai đoạn chuyển tiếp:** đốm sẹo đen rải rác trên vỏ, kèm vỏ mềm, tôm từng đỏ thân; xem bài [hội chứng Taura](/bai-viet/benh-taura-tsv-tren-tom).
 - **Bệnh NHP:** tôm mềm vỏ, nhiều sinh vật bám, mang đen, kèm teo gan tụy; xem bài [hoại tử gan tụy nhiễm khuẩn NHP](/bai-viet/benh-hoai-tu-gan-tuy-nhp-tren-tom).
-- **Đen mang, đóng rong, nấm:** xem bài [đen mang, vàng mang](/bai-viet/benh-den-mang-vang-mang-tren-tom), [đóng rong, mảng bám](/bai-viet/benh-dong-rong-hay-mang-bam) và [tôm bị nấm](/bai-viet/tom-bi-nam-nam-dong-tien-ao-bat).
+- **Đen mang, đóng rong, nấm:** xem bài [đen mang, vàng mang](/bai-viet/benh-den-mang-vang-mang-tren-tom), [đóng rong, mảng bám](/bai-viet/benh-dong-rong-sinh-vat-bam-tren-tom) và [tôm bị nấm](/bai-viet/tom-bi-nam-nam-dong-tien-ao-bat).
 
 Nếu tôm cụt râu kèm **chết nhiều, gan tụy bất thường, mềm vỏ kéo dài** thì cần lấy mẫu xét nghiệm, không chỉ xử lý vỏ.
 

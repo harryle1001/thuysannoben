@@ -1126,6 +1126,30 @@
   "tom-giam-an-bo-an-dot-ngot-nguyen-nhan": [
    "tom-the-tren-tay",
    "tom-the-gan-ruot"
+  ],
+  "benh-dong-rong-sinh-vat-bam-tren-tom": [
+   "kinh-hien-vi-man-hinh",
+   "tom-the-dau-nguc"
+  ],
+  "benh-tom-giong-duc-thuy-tinh-tpd": [
+   "trai-giong-be-uong",
+   "tom-bo-me"
+  ],
+  "cach-lay-mau-tom-gui-xet-nghiem-pcr": [
+   "dia-petri-vi-sinh",
+   "tom-the-gan-ruot"
+  ],
+  "dung-chlorine-sat-trung-nuoc-ao-tom": [
+   "may-do-ph-coc",
+   "ao-tom-nhieu-quat"
+  ],
+  "diet-ca-tap-giap-xac-khi-cai-tao-ao-tom": [
+   "may-xuc-ao",
+   "ao-nuoi-tom-dat"
+  ],
+  "ky-thuat-nuoi-tom-the-ao-dat": [
+   "ao-nuoi-co-quat",
+   "thau-tom-the"
   ]
  }
 }

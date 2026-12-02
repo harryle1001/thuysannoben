@@ -28,7 +28,7 @@ Bùn đáy, thức ăn dư và xác tảo phân hủy tạo khí độc NH₃, H
 
 ### Vi khuẩn, nấm và ký sinh trùng
 
-Vi khuẩn dạng sợi, nấm và nguyên sinh động vật như Zoothamnium bám trên mang và vỏ làm mang bẩn, tôm đóng rong. Xem thêm bài [bệnh đóng rong hay mảng bám](/bai-viet/benh-dong-rong-hay-mang-bam).
+Vi khuẩn dạng sợi, nấm và nguyên sinh động vật như Zoothamnium bám trên mang và vỏ làm mang bẩn, tôm đóng rong. Xem thêm bài [bệnh đóng rong hay mảng bám](/bai-viet/benh-dong-rong-sinh-vat-bam-tren-tom).
 
 ### Thiếu khoáng và vitamin
 

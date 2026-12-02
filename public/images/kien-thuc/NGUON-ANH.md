@@ -116,3 +116,16 @@ Mọi ảnh đều đã được chỉnh sửa so với bản gốc: cắt theo 
 | duong-ong-cap-nuoc-man | Nghiem DangVi | [Đường ống bơm nước mặn và nước ngọt vùng nuôi tôm trên cát xã Đức Minh-Mộ Đức-Quảng Ngãi - panoramio.jpg](https://commons.wikimedia.org/wiki/File:%C4%90%C6%B0%E1%BB%9Dng_%E1%BB%91ng_b%C6%A1m_n%C6%B0%E1%BB%9Bc_m%E1%BA%B7n_v%C3%A0_n%C6%B0%E1%BB%9Bc_ng%E1%BB%8Dt_v%C3%B9ng_nu%C3%B4i_t%C3%B4m_tr%C3%AAn_c%C3%A1t_x%C3%A3_%C4%90%E1%BB%A9c_Minh-M%E1%BB%99_%C4%90%E1%BB%A9c-Qu%E1%BA%A3ng_Ng%C3%A3i_-_panoramio.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
 | container-song-sai-gon | Diego Delso | [Río Saigón, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 28.JPG](https://commons.wikimedia.org/wiki/File:R%C3%ADo_Saig%C3%B3n%2C_Ciudad_Ho_Chi_Minh%2C_Vietnam%2C_2013-08-14%2C_DD_28.JPG) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | tom-thu-hoach-thau | Officialben48 | [Tray of freshly harvested prawns.jpg](https://commons.wikimedia.org/wiki/File:Tray_of_freshly_harvested_prawns.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+## Ảnh bìa 6 bài mới ngày 02/12/2026
+
+Cắt 1200×630 từ ảnh minh họa đã có trong `public/images/minh-hoa/` (cùng nguồn Wikimedia Commons, cùng giấy phép, ghi ở `content/anh-minh-hoa.json`). Cột cuối là kích thước bản lưu trong thư mục minh họa.
+
+| Slug | Tác giả | Nguồn (trang ảnh) | Giấy phép | Kích thước bản lưu (px) |
+|---|---|---|---|---|
+| benh-dong-rong-sinh-vat-bam-tren-tom | Aliva Sahoo | [Person with Microscope in Research.jpg](https://commons.wikimedia.org/wiki/File:Person_with_Microscope_in_Research.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 3840×2880 |
+| benh-tom-giong-duc-thuy-tinh-tpd | IAEA Imagebank | [Shrimp Larvae Growth (08010637) (46940310182).jpg](https://commons.wikimedia.org/wiki/File:Shrimp_Larvae_Growth_%2808010637%29_%2846940310182%29.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | 3840×2559 |
+| cach-lay-mau-tom-gui-xet-nghiem-pcr | Judgefloro | [2884Whiteleg shrimp in the Philippines textures 07.jpg](https://commons.wikimedia.org/wiki/File:2884Whiteleg_shrimp_in_the_Philippines_textures_07.jpg) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | 3840×2880 |
+| dung-chlorine-sat-trung-nuoc-ao-tom | Nghiem DangVi | [Nuôi tôm trên cát-Huyện Đông Hòa-Phú Yên - panoramio (3).jpg](https://commons.wikimedia.org/wiki/File:Nu%C3%B4i_t%C3%B4m_tr%C3%AAn_c%C3%A1t-Huy%E1%BB%87n_%C4%90%C3%B4ng_H%C3%B2a-Ph%C3%BA_Y%C3%AAn_-_panoramio_%283%29.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | 3840×2560 |
+| diet-ca-tap-giap-xac-khi-cai-tao-ao-tom | Stephen Kennedy | [Construction of Freshwater Shrimp Farm, Pekalongan.jpg](https://commons.wikimedia.org/wiki/File:Construction_of_Freshwater_Shrimp_Farm%2C_Pekalongan.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | 3840×2163 |
+| ky-thuat-nuoi-tom-the-ao-dat | Nghiem DangVi | [Nuôi tôm, cá nước lợ hạ lưu sông Bàn Thạch-Huyện Đông Hòa-Phú Yên - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Nu%C3%B4i_t%C3%B4m%2C_c%C3%A1_n%C6%B0%E1%BB%9Bc_l%E1%BB%A3_h%E1%BA%A1_l%C6%B0u_s%C3%B4ng_B%C3%A0n_Th%E1%BA%A1ch-Huy%E1%BB%87n_%C4%90%C3%B4ng_H%C3%B2a-Ph%C3%BA_Y%C3%AAn_-_panoramio.jpg) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | 3840×2560 |

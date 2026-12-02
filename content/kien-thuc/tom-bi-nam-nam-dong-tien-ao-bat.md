@@ -28,7 +28,7 @@ Lớp nhớt trắng đục, dạng thạch phủ trên bạt và dây quạt, l
 
 ### Tôm bị nấm mang, nấm vỏ
 
-Mang tôm có màu nâu đen, bám bẩn; vỏ có đốm nâu, tôm đóng rong, chậm lột. Ở giai đoạn ấu trùng, nấm có thể gây chết hàng loạt trong trại giống. Xem thêm bài [bệnh đen mang, vàng mang](/bai-viet/benh-den-mang-vang-mang-tren-tom) và [bệnh đóng rong](/bai-viet/benh-dong-rong-hay-mang-bam).
+Mang tôm có màu nâu đen, bám bẩn; vỏ có đốm nâu, tôm đóng rong, chậm lột. Ở giai đoạn ấu trùng, nấm có thể gây chết hàng loạt trong trại giống. Xem thêm bài [bệnh đen mang, vàng mang](/bai-viet/benh-den-mang-vang-mang-tren-tom) và [bệnh đóng rong](/bai-viet/benh-dong-rong-sinh-vat-bam-tren-tom).
 
 ## Nguyên nhân ao tôm bị nấm
 
