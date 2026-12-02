@@ -15,6 +15,12 @@ const router = express.Router();
 const SITE_URL = (process.env.SITE_URL || 'https://thuysannoben.com').replace(/\/$/, '');
 
 const smallCache = new Map();
+// Certificate pages have a 480px copy in images/posts/cert/ for the carousel (scripts/make-small.py).
+const hasCertThumb = (src) => {
+  const k = 'cert:' + src;
+  if (!smallCache.has(k)) smallCache.set(k, require('fs').existsSync(require('path').join(__dirname, '..', 'public', src.split('?')[0].replace(/([^/]+)$/, 'cert/$1'))));
+  return smallCache.get(k);
+};
 const hasSmall = (src) => {
   src = src.split('?')[0];   // bỏ ?v= (phiên bản ảnh)
   if (!/^\/images\/(products|products-cutout|posts|kien-thuc)\/[^/]+\.webp$/.test(src)) return false;
@@ -38,6 +44,7 @@ router.use((req, res, next) => {
   res.locals.canonical = SITE_URL + (req.path === '/' ? '/' : req.path.replace(/\/$/, ''));
   res.locals.tel = (n) => 'tel:' + String(n).replace(/\D/g, '');
   res.locals.zaloUrl = 'https://zalo.me/' + c.company.zalo;
+  res.locals.hasCertThumb = hasCertThumb;
   res.locals.img = (i, opts = {}) => {
     if (!i) return '';
     // Product photos have a 360px copy in sm/, article covers a 768px one (scripts/make-small.py);

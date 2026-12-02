@@ -29,9 +29,11 @@
       '<div class="sky__waves" data-k="waves"><i></i><i></i></div>' +
     '</div>' +
     '<div class="sunrise-veil" data-k="veil" aria-hidden="true"></div>';
-  var wrap = document.createElement('div');
-  wrap.innerHTML = html;
-  while (wrap.lastChild) document.body.insertBefore(wrap.lastChild, document.body.firstChild);
+  if (!document.querySelector('.sky')) { // normally drawn in the HTML (views/partials/sky.ejs)
+    var wrap = document.createElement('div');
+    wrap.innerHTML = html;
+    while (wrap.lastChild) document.body.insertBefore(wrap.lastChild, document.body.firstChild);
+  }
   doc.classList.add('has-sunrise');
 
   var sky = document.querySelector('.sky'), lit = null;

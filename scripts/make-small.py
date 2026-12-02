@@ -25,3 +25,16 @@ for d, width in DIRS.items():
         h = round(im.height * width / im.width)
         im.resize((width, h), Image.LANCZOS).save(out, 'WEBP', quality=80, method=6)
         print(os.path.relpath(out, ROOT))
+
+# Certificate pages (posts/chung-nhan-*): a 480px copy in posts/cert/ for the carousel thumbnails.
+cert_dir = os.path.join(ROOT, 'posts', 'cert')
+os.makedirs(cert_dir, exist_ok=True)
+for name in sorted(os.listdir(os.path.join(ROOT, 'posts'))):
+    if not (name.startswith('chung-nhan-') and name.endswith('.webp')) or name.endswith('-cover.webp'):
+        continue
+    out = os.path.join(cert_dir, name)
+    im = Image.open(os.path.join(ROOT, 'posts', name))
+    if os.path.exists(out) or im.width <= 480 * 1.1:
+        continue
+    im.convert('RGB').resize((480, round(im.height * 480 / im.width)), Image.LANCZOS).save(out, 'WEBP', quality=78, method=6)
+    print(os.path.relpath(out, ROOT))

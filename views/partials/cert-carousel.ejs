@@ -1,6 +1,7 @@
 <%#
   Certificate carousel: every certificate page in one draggable row (coverflow).
-  Params: items [{ src, w, h, group, page, pages }], id, title, lead, more (link to /chung-nhan or false)
+  Params: items [{ src, w, h, group, page, pages }], id, title, lead, more (link to /chung-nhan or false),
+  eager (how many first pages load at once; default 0). Thumbnails: images/posts/cert/ (480px, scripts/make-small.py).
 %>
 <section class="certflow" aria-labelledby="<%= id %>-title" data-certflow>
   <div class="wrap certflow__head">
@@ -15,11 +16,12 @@
     </ul>
   </div>
   <div class="certflow__stage">
-    <ul class="certflow__track" tabindex="0" role="region" aria-roledescription="băng chuyền" aria-label="<%= items.length %> trang giấy chứng nhận. Kéo hoặc dùng phím mũi tên để xem." data-certflow-track data-gallery>
+    <ul class="certflow__track" tabindex="0" aria-label="Băng chuyền: <%= items.length %> trang giấy chứng nhận. Kéo hoặc dùng phím mũi tên để xem." data-certflow-track data-gallery>
       <% items.forEach((g, i) => { %>
       <li class="certflow__item" data-certflow-item data-group="<%= g.group %>" data-page="<%= g.page %>/<%= g.pages %>">
         <a href="<%= g.src %>" data-lb="<%= g.src %>" data-caption="<%= g.group %><%= g.pages > 1 ? ', trang ' + g.page + '/' + g.pages : '' %>" draggable="false">
-          <%- img(g, { alt: g.group + (g.pages > 1 ? ', trang ' + g.page : ''), draggable: 'false', loading: i < 5 ? 'eager' : 'lazy' }) %>
+          <% const thumb = g.src.replace(/^\/images\/posts\/(chung-nhan-[^/]+)$/, '/images/posts/cert/$1'); %>
+          <%- img(g, { alt: g.group + (g.pages > 1 ? ', trang ' + g.page : ''), draggable: 'false', loading: i < (locals.eager || 0) ? 'eager' : 'lazy', ...(thumb !== g.src && hasCertThumb(g.src) ? { srcset: `${thumb} 480w, ${g.src} ${g.w}w`, sizes: '(max-width: 420px) 62vw, 260px' } : {}) }) %>
         </a>
       </li>
       <% }) %>

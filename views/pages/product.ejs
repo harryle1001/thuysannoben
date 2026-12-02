@@ -8,7 +8,7 @@
     <div class="stage3d cat-bg--<%= p.category %>" <% if (p.model3d) { %>data-model3d data-kind="<%= p.model3d.kind %>" data-tex="<%= p.model3d.tex %>" data-mm="<%= p.model3d.mm %>"<% if (p.model3d.mau) { %> data-mau="<%= p.model3d.mau %>"<% } %><% if (p.model3d.tam != null) { %> data-tam="<%= p.model3d.tam %>"<% } %><% } else { %>data-spin<% } %> tabindex="0" role="img" aria-label="Bao bì sản phẩm <%= p.name %>. Kéo sang trái, phải để xoay xem sản phẩm.">
       <span class="stage3d__spot" aria-hidden="true"></span>
       <div class="stage3d__obj" data-spin-obj>
-        <%- img(p.shot, { alt: 'Bao bì sản phẩm ' + p.name, loading: 'eager', fetchpriority: 'high', draggable: 'false', class: p.cutout ? 'is-cutout' : '' }) %>
+        <%- img(p.shot, { alt: 'Bao bì sản phẩm ' + p.name, loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 761px) 240px, 40vw', draggable: 'false', class: p.cutout ? 'is-cutout' : '' }) %>
         <span class="stage3d__glare" aria-hidden="true"></span>
       </div>
       <span class="stage3d__shadow" aria-hidden="true"></span>

@@ -18,7 +18,7 @@
   })();
   const ogImage = /^https?:/.test(m.image || '') ? m.image : siteUrl + (m.image || '/images/brand/banner-1.webp');
 %><!doctype html>
-<html lang="<%= isEn ? 'en' : 'vi' %>">
+<html lang="<%= isEn ? 'en' : 'vi' %>" class="has-sunrise">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -53,13 +53,13 @@
   <% if (m.preloadImage) { %><link rel="preload" as="image" href="<%= m.preloadImage %>" fetchpriority="high"<% if (m.preloadImagePhone) { %> media="(min-width: 761px)"<% } %>><% } %>
   <% if (m.preloadImagePhone) { %><link rel="preload" as="image" href="<%= m.preloadImagePhone %>" fetchpriority="high" media="(max-width: 760px)"><% } %>
   <script src="/js/theme.js?v=1"></script>
-  <link rel="stylesheet" href="/css/main.css?v=67">
+  <link rel="stylesheet" href="/css/main.css?v=68">
   <% if (m.css) { %><link rel="stylesheet" href="<%= m.css %>"><% } %>
   <% for (const block of (locals.jsonld || [])) { %>
   <script type="application/ld+json"><%- JSON.stringify(block).replace(/</g, '\\u003c') %></script>
   <% } %>
   <script src="/js/smooth.js?v=3" defer></script>
-  <script src="/js/sunrise-bg.js?v=7" defer></script>
+  <script src="/js/sunrise-bg.js?v=8" defer></script>
   <script src="/js/scroll-motion.js?v=4" defer></script>
   <script src="/js/main.js?v=21" defer></script>
   <script src="/js/certflow.js?v=3" defer></script>
@@ -69,5 +69,6 @@
   <% if (locals.isAdmin) { %><script src="/js/editor.js?v=1" defer></script><% } %>
 </head>
 <body>
+<%- include('sky', { skyIntro: locals.path === '/' && !isEn }) %>
 <%- include('icons') %>
 <a class="skip" href="#noi-dung"><%= isEn ? 'Skip to main content' : 'Bỏ qua, đến nội dung chính' %></a>
