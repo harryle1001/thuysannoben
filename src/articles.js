@@ -76,6 +76,8 @@ function load() {
       const stat = fs.statSync(path.join(dir, file));
       const coverWebp = `/images/kien-thuc/${slug}.webp`;
       const hasCover = fs.existsSync(path.join(__dirname, '..', 'public', coverWebp));
+      // ?v= theo thời điểm sửa ảnh bìa, để trình duyệt tải lại khi ảnh bìa được thay
+      const cv = hasCover ? '?v=' + Math.round(fs.statSync(path.join(__dirname, '..', 'public', coverWebp)).mtimeMs / 1000).toString(36) : '';
       return {
         slug,
         source: 'md',
@@ -90,8 +92,8 @@ function load() {
         productSlugs: meta.products,
         date: meta.date || stat.mtime.toISOString().slice(0, 10),
         updated: meta.updated || meta.date || stat.mtime.toISOString().slice(0, 10),
-        cover: hasCover ? { src: coverWebp, w: 1200, h: 630 } : meta.photo ? { src: meta.photo, w: 532, h: 250 } : null,
-        ogImage: hasCover ? `/images/kien-thuc/${slug}.jpg` : meta.photo || null,
+        cover: hasCover ? { src: coverWebp + cv, w: 1200, h: 630 } : meta.photo ? { src: meta.photo, w: 532, h: 250 } : null,
+        ogImage: hasCover ? `/images/kien-thuc/${slug}.jpg${cv}` : meta.photo || null,
         photo: meta.photo || null,
         body: html,
         toc,
