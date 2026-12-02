@@ -8,7 +8,7 @@ symptoms: gan-ruot, tieu-hoa
 products: hepaliver-fs, biozyme, prozyme, aqualac-fs
 photo: /images/posts/khoang-tang-trong-luong-khi-thu-hoach-cover.webp
 date: 2026-10-11
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 The microsporidian EHP (Enterocytozoon hepatopenaei) parasitises the shrimp hepatopancreas and impairs nutrient absorption. The disease rarely causes mass mortality but makes shrimp **grow slowly with severe size variation**, raises the feed conversion ratio and lengthens the culture period, sharply reducing profit.
@@ -64,3 +64,8 @@ If shrimp eat steadily but still show wide size variation, a pale hepatopancreas
 ### Does quicklime kill EHP spores?
 
 Quicklime applied at the correct dose on a moist bottom raises bottom pH to 12 or higher and is a recommended measure for reducing EHP spores during pond preparation. Take safety precautions when handling it, as quicklime gives off strong heat.
+
+## References
+
+- [Microsporidian impacts shrimp production – Global Seafood Alliance, 2015](https://www.globalseafood.org/advocate/microsporidian-impacts-shrimp-production/)
+- [Urgent appeal to control spread of the shrimp microsporidian parasite EHP – NACA, 2014](https://enaca.org/?id=101)

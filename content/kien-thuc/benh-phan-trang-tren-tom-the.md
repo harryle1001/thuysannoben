@@ -7,7 +7,7 @@ keywords: bệnh phân trắng tôm thẻ, tôm đi phân trắng, hỗ trợ x�
 symptoms: gan-ruot
 products: g7-phong-va-tri-benh-gan-chet-som, mega-cid, davi-cid-liquid, aqualac-fs, sorbest, aqua-bac
 photo: /images/posts/benh-ruot-do-tren-tom-va-cach-phong-ngua-cover.webp
-updated: 2026-11-16
+updated: 2026-12-02
 date: 2026-10-02
 ---
 
@@ -51,7 +51,7 @@ Cho ăn dư, thức ăn kém chất lượng hoặc bị ẩm mốc, khí độc
 
 ## Cách xử lý khi ao bị phân trắng
 
-Bà con xử lý theo thứ tự: giảm thức ăn, làm sạch môi trường, sau đó mới trộn thuốc cho tôm ăn.
+Bà con xử lý theo thứ tự: giảm thức ăn, làm sạch môi trường, sau đó mới trộn sản phẩm hỗ trợ vào thức ăn.
 
 1. **Giảm 30 đến 50% lượng thức ăn**, tăng cường quạt nước giữ oxy ≥ 5 mg/L, kiểm tra pH, độ kiềm, khí độc và vớt bỏ phân trắng nổi mặt ao mỗi ngày.
 2. **Xử lý đáy và nước**: nếu mật độ Vibrio trong nước cao, diệt khuẩn nước trước, chờ 2 đến 3 ngày rồi mới cấy lại vi sinh (không dùng hóa chất diệt khuẩn và vi sinh cùng ngày). Dùng vi sinh xử lý đáy như [AQUA BAC](/san-pham/aqua-bac) để phân hủy chất thải, giảm khí độc; ao bạt kết hợp xi phông đáy.
@@ -90,3 +90,8 @@ Có thể thay 10 đến 20% nước nếu nguồn nước cấp đã xử lý s
 ### Phân trắng và phân lỏng khác nhau thế nào?
 
 Phân lỏng thường do thức ăn hoặc môi trường, tôm vẫn ăn khá. Phân trắng kèm gan tụy nhạt màu, ruột đứt khúc và tôm giảm ăn là dấu hiệu bệnh cần xử lý ngay.
+
+## Nguồn tham khảo
+
+- [Bệnh phân trắng trên tôm và cách phòng ngừa – Cổng thông tin điện tử tỉnh Cà Mau, 2018](https://camau.gov.vn/khoa-hoc-ky-thuat/benh-phan-trang-tren-tom-va-cach-phong-ngua-242643)
+- [Microsporidian impacts shrimp production – Global Seafood Alliance, 2015](https://www.globalseafood.org/advocate/microsporidian-impacts-shrimp-production/)

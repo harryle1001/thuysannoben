@@ -8,7 +8,7 @@ symptoms: gan-ruot, tieu-hoa
 products: hepaliver-fs, biozyme, prozyme, aqualac-fs
 photo: /images/posts/khoang-tang-trong-luong-khi-thu-hoach-cover.webp
 date: 2026-10-11
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Vi bào tử trùng EHP (Enterocytozoon hepatopenaei) ký sinh trong gan tụy tôm, làm tôm hấp thu dinh dưỡng kém. Bệnh ít gây chết hàng loạt nhưng làm tôm **chậm lớn, lệch cỡ nghiêm trọng**, hệ số thức ăn cao và kéo dài thời gian nuôi, khiến lợi nhuận giảm mạnh.
@@ -64,3 +64,10 @@ Nếu tôm ăn đều mà vẫn lệch cỡ nhiều, gan nhạt và hay phân tr
 ### Vôi nung có diệt được bào tử EHP không?
 
 Vôi nung rải đúng liều trên đáy ẩm giúp nâng pH đáy lên 12 trở lên, là biện pháp được khuyến cáo để giảm bào tử EHP khi cải tạo ao. Cần đảm bảo an toàn khi thao tác vì vôi nung tỏa nhiệt mạnh.
+
+## Nguồn tham khảo
+
+- [Microsporidian impacts shrimp production – Global Seafood Alliance, 2015](https://www.globalseafood.org/advocate/microsporidian-impacts-shrimp-production/)
+- [Urgent appeal to control spread of the shrimp microsporidian parasite EHP – NACA, 2014](https://enaca.org/?id=101)
+- [Giải pháp phòng bệnh do vi bào tử trùng EHP gây ra trên tôm nước lợ – Trung tâm Khuyến nông Quốc gia, 2019](https://khuyennongvn.gov.vn/khoa-hoc-cong-nghe/khcn-trong-nuoc/giai-phap-phong-benh-do-vi-bao-tu-trung-ehp-gay-ra-tren-tom-nuoc-lo-19270.html)
+- [Khảo sát sự hiện diện của vi bào tử trùng EHP trên tôm thẻ chân trắng nuôi ở Kiên Giang – Tạp chí Khoa học Trường Đại học Cần Thơ, 2023](https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/4906/4479/14305)

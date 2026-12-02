@@ -8,14 +8,14 @@ symptoms: gan-ruot
 products: sorbest, antiliv, g7-phong-va-tri-benh-gan-chet-som, liver-max, hepaliver-fs, aqua-bac
 photo: /images/posts/su-dung-thao-duoc-tu-nhien-an-toan-sinh-hoc-de-phong-va-tri--cover.webp
 date: 2026-10-05
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Acute hepatopancreatic necrosis disease, also called early mortality syndrome (EMS) or AHPND, causes mass mortality in whiteleg shrimp and black tiger shrimp in the first 10–35 days after stocking. Mortality can reach 70–100% within just a few days if prevention is poor.
 
 ## Cause of the disease
 
-The disease is caused by certain strains of **Vibrio parahaemolyticus** carrying toxin-producing genes. The toxins destroy hepatopancreas cells, so the hepatopancreas loses its digestive and absorptive functions.
+The disease is caused by certain strains of **Vibrio parahaemolyticus** (and a few other Vibrio species) carrying a plasmid with the **pirA and pirB** toxin genes (WOAH, 2023). Strains without this plasmid do not cause AHPND, so PCR tests must target the toxin genes. The toxins destroy hepatopancreas cells, so the hepatopancreas loses its digestive and absorptive functions.
 
 Factors that trigger outbreaks:
 
@@ -72,3 +72,9 @@ Yes. The disease occurs in both whiteleg shrimp and black tiger shrimp, and is u
 ### Why is the shrimp hepatopancreas atrophied and pale?
 
 An atrophied, pale hepatopancreas is a sign of liver damage, which may be caused by bacterial toxins, parasites or poor feed. The gut and the environment should also be checked to determine the cause.
+
+## References
+
+- [Chapter 2.2.1. Acute hepatopancreatic necrosis disease – WOAH Aquatic Manual, 2023](https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.01_AHPND.pdf)
+- [Report of the FAO/MARD Technical Workshop on EMS/AHPNS of cultured shrimp (Fisheries and Aquaculture Report No. 1053) – FAO, 2013](https://www.fao.org/3/a-i3422e.pdf)
+- [A holistic management approach to EMS – Global Seafood Alliance, 2016](https://www.globalseafood.org/advocate/a-holistic-management-approach-to-ems/)

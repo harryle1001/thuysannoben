@@ -8,7 +8,7 @@ symptoms: tieu-hoa, gan-ruot, mem-vo
 products: aqualac-fs, g7-phong-va-tri-benh-gan-chet-som, sorbest, caphote, aqua-bac, miral-n8
 photo: /images/posts/mot-so-benh-thuong-gap-tren-tom-the-cover.webp
 date: 2026-11-05
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Mỗi giai đoạn phát triển của tôm thẻ chân trắng có nhu cầu dinh dưỡng và nguy cơ bệnh khác nhau. Bảng lịch dưới đây giúp bà con biết việc cần làm theo ngày tuổi, chủ động phòng bệnh thay vì chạy theo chữa bệnh.
@@ -26,7 +26,7 @@ Mỗi giai đoạn phát triển của tôm thẻ chân trắng có nhu cầu di
 
 - Cho ăn thức ăn số nhỏ, 3 đến 4 cữ mỗi ngày.
 - Trộn men vi sinh đường ruột như [AQUALAC FS](/san-pham/aqualac-fs) hằng ngày.
-- Bổ sung bổ gan [SORBEST](/san-pham/sorbest) 3 đến 4 ngày mỗi tuần.
+- Bổ sung bổ gan [SORBEST](/san-pham/sorbest): trộn 5 g/kg thức ăn, ngày 3 lần, dùng suốt vụ (theo hồ sơ TCCS).
 - Vi sinh xử lý đáy 5 đến 7 ngày một lần.
 - Theo dõi kỹ dấu hiệu gan tụy, xem bài [bệnh hoại tử gan tụy cấp](/bai-viet/benh-hoai-tu-gan-tuy-cap-ems-tren-tom).
 
@@ -35,7 +35,7 @@ Mỗi giai đoạn phát triển của tôm thẻ chân trắng có nhu cầu di
 - Tăng số cữ ăn lên 4 cữ, điều chỉnh theo nhá.
 - Hỗ trợ chức năng gan định kỳ bằng sản phẩm bổ sung sorbitol, methionine, lysine như [G7](/san-pham/g7-phong-va-tri-benh-gan-chet-som): theo nhãn trộn 7 đến 10 ml/kg thức ăn, 3 đến 4 lần/ngày.
 - Bổ sung khoáng tạt vào ban đêm, giữ độ kiềm 120 đến 180 mg/L, có thể dùng [MIRAL N8](/san-pham/miral-n8).
-- Vi sinh xử lý đáy 3 đến 5 ngày một lần như [AQUA BAC](/san-pham/aqua-bac).
+- Vi sinh xử lý đáy 5 đến 7 ngày một lần như [AQUA BAC](/san-pham/aqua-bac) (liều định kỳ theo hồ sơ TCCS 454 g/3.000 đến 5.000 m³ nước).
 - Kiểm tra khí độc NH₃, NO₂ 2 đến 3 lần mỗi tuần.
 
 ## Giai đoạn trên 60 ngày đến thu hoạch: tăng trọng, cứng vỏ

@@ -8,14 +8,14 @@ symptoms: gan-ruot
 products: sorbest, antiliv, g7-phong-va-tri-benh-gan-chet-som, liver-max, hepaliver-fs, aqua-bac
 photo: /images/posts/su-dung-thao-duoc-tu-nhien-an-toan-sinh-hoc-de-phong-va-tri--cover.webp
 date: 2026-10-05
-updated: 2026-11-16
+updated: 2026-12-02
 ---
 
 Bệnh hoại tử gan tụy cấp, còn gọi là hội chứng tôm chết sớm (EMS) hay AHPND, gây chết hàng loạt ở tôm thẻ và tôm sú trong 10 đến 35 ngày đầu sau khi thả giống. Tỷ lệ chết có thể lên tới 70 đến 100% chỉ trong vài ngày nếu không phòng ngừa tốt.
 
 ## Nguyên nhân gây bệnh
 
-Bệnh do một số chủng vi khuẩn **Vibrio parahaemolyticus** mang gen sinh độc tố gây ra. Độc tố phá hủy tế bào gan tụy, làm gan tụy mất chức năng tiêu hóa và hấp thu.
+Bệnh do một số chủng vi khuẩn **Vibrio parahaemolyticus** (và vài loài Vibrio khác) mang plasmid chứa cặp gen độc tố **pirA, pirB** gây ra (WOAH, 2023). Độc tố phá hủy tế bào gan tụy, làm gan tụy mất chức năng tiêu hóa và hấp thu. Chủng Vibrio không mang plasmid này thì không gây AHPND, nên xét nghiệm PCR phải nhắm vào gen độc tố.
 
 Các yếu tố làm bệnh bùng phát:
 
@@ -31,7 +31,7 @@ Các yếu tố làm bệnh bùng phát:
 - Ruột trống hoặc đứt khúc, tôm bỏ ăn đột ngột.
 - Tôm bơi lờ đờ, dạt bờ, chìm đáy; vỏ mềm, màu nhợt.
 
-Bà con có thể gửi mẫu tôm đến phòng xét nghiệm để làm PCR xác định chính xác bệnh.
+Bà con có thể gửi mẫu tôm đến phòng xét nghiệm để làm PCR xác định chính xác bệnh. Cách lấy mẫu và các bước an toàn sinh học giai đoạn đầu xem bài [phòng AHPND trong 30 ngày đầu](/bai-viet/an-toan-sinh-hoc-phong-ahpnd-30-ngay-dau-tha-tom).
 
 ## Cách phòng bệnh hoại tử gan tụy cấp
 
@@ -72,3 +72,9 @@ Có. Bệnh gặp ở cả tôm thẻ chân trắng và tôm sú, thường nặ
 ### Vì sao gan tôm teo nhỏ và nhạt màu?
 
 Gan tụy teo và nhạt màu là dấu hiệu gan bị tổn thương, có thể do độc tố vi khuẩn, ký sinh trùng hoặc thức ăn kém. Cần kiểm tra thêm đường ruột và môi trường để xác định nguyên nhân.
+
+## Nguồn tham khảo
+
+- [Chapter 2.2.1. Acute hepatopancreatic necrosis disease – WOAH Aquatic Manual, 2023](https://www.woah.org/fileadmin/Home/eng/Health_standards/aahm/current/2.2.01_AHPND.pdf)
+- [Report of the FAO/MARD Technical Workshop on EMS/AHPNS of cultured shrimp (Fisheries and Aquaculture Report No. 1053) – FAO, 2013](https://www.fao.org/3/a-i3422e.pdf)
+- [A holistic management approach to EMS – Global Seafood Alliance, 2016](https://www.globalseafood.org/advocate/a-holistic-management-approach-to-ems/)
