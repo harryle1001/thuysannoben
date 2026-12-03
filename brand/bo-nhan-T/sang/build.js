@@ -15,8 +15,8 @@ const DIR = __dirname;
 // --kieu icon: bỏ hình tôm lớn, thay bằng hàng biểu tượng nhỏ (Tôm · Cá · cách dùng) → sang/out-icon/
 const KIEU = (process.argv.includes('--kieu') ? process.argv[process.argv.indexOf('--kieu') + 1] : 'khac');
 // --kieu ghibli: bố cục biểu tượng + bảng màu 60-30-10 kiểu phim Ghibli → sang/out-ghibli/
-const ICONS = KIEU === 'icon' || KIEU === 'ghibli';
-const OUT = path.join(DIR, { icon: 'out-icon', ghibli: 'out-ghibli' }[KIEU] || 'out');
+const ICONS = KIEU === 'icon' || KIEU === 'ghibli' || KIEU === 'ghibli2' || KIEU === 'chuan';
+const OUT = path.join(DIR, { icon: 'out-icon', ghibli: 'out-ghibli', ghibli2: 'out-ghibli2', chuan: 'out-chuan' }[KIEU] || 'out');
 const args = process.argv.slice(2);
 const opt = (f) => { const i = args.indexOf(f); return i > -1 ? args[i + 1] : null; };
 
@@ -50,23 +50,24 @@ const CONCEPTS = {
 // 60% chủ đạo = nền hai mặt bên · 30% phụ = mặt trước · 10% nhấn = khung, biểu tượng, tiêu đề phụ, sọc viền.
 const gb = (sec, hi, lo) => `radial-gradient(120% 75% at 50% 30%, ${hi} 0%, ${sec} 55%, ${lo} 100%)`;
 const GHIBLI = {
-  s1: { ten: 'Đồng Cỏ Mùa Hạ', slug: 'super-aqua-80', serif: true,
+  s1: { ic: 'tem', ten: 'Đồng Cỏ Mùa Hạ', slug: 'super-aqua-80', serif: true,
     bg: gb('#5d8a4e', '#7aa463', '#3f6636'), ink: '#fbf5e4', gold: '#f0b847', sub: '#e9f0d6',
     side: '#f6efdc', head: '#3f6636', text: '#2e2a1f', rule: '#e0a43a', band: ['#5d8a4e', '#f0b847', '#5d8a4e'] },
-  s2: { ten: 'Bầu Trời Xanh', slug: 'hepaliver-fs', serif: false,
+  s2: { ic: 'rang', ten: 'Bầu Trời Xanh', slug: 'hepaliver-fs', serif: false,
     bg: gb('#4a82b0', '#6aa2cc', '#30608c'), ink: '#ffffff', gold: '#f2c14e', sub: '#e2eef8',
     side: '#f1f4ef', head: '#30608c', text: '#1f2a33', rule: '#e5573a', band: ['#4a82b0', '#e5573a', '#4a82b0'] },
-  s3: { ten: 'Hoàng Hôn Biển', slug: 'aminovit', serif: false,
+  s3: { ic: 'gach', ten: 'Hoàng Hôn Biển', slug: 'aminovit', serif: false,
     bg: gb('#c4664a', '#d9866a', '#9c4a34'), ink: '#fff6ea', gold: '#ffd889', sub: '#fbe3d4',
     side: '#f8ecdb', head: '#9c4a34', text: '#33241c', rule: '#2f5d7c', band: ['#c4664a', '#2f5d7c', '#c4664a'] },
-  s4: { ten: 'Rừng Sâu', slug: 'aqua-biotic', serif: true,
+  s4: { ic: 'vom', ten: 'Rừng Sâu', slug: 'aqua-biotic', serif: true,
     bg: gb('#2f5e50', '#447a69', '#1f4238'), ink: '#f5f1e3', gold: '#f2c14e', sub: '#d8ece2',
     side: '#eef1e4', head: '#1f4238', text: '#1d2a24', rule: '#e0a43a', band: ['#2f5e50', '#f2c14e', '#2f5e50'] },
-  s5: { ten: 'Đêm Đầy Sao', slug: 'ben-iq', serif: true,
+  s5: { ic: 'sao', ten: 'Đêm Đầy Sao', slug: 'ben-iq', serif: true,
     bg: gb('#2b3d63', '#3f5684', '#1b2847'), ink: '#fbf3dc', gold: '#f4d35e', sub: '#dfe5f3',
     side: '#f3efe5', head: '#1b2847', text: '#22242c', rule: '#f4d35e', band: ['#2b3d63', '#f4d35e', '#2b3d63'] },
 };
-const SET = KIEU === 'ghibli' ? GHIBLI : CONCEPTS;
+// --kieu chuan: bộ chuẩn đồng bộ theo mẫu SUPER AQUA 80 — cùng bố cục, chữ serif, 3 con tem có biểu tượng; chỉ khác màu.
+const SET = KIEU === 'chuan' ? Object.fromEntries(Object.entries(GHIBLI).map(([k, v]) => [k, { ...v, ic: 'tem', serif: true }])) : KIEU.startsWith('ghibli') ? GHIBLI : CONCEPTS;
 // Biểu tượng nét mảnh (khung 24), cùng bộ với nhãn mẫu T.
 const IC = {
   tom: '<path d="M17 5.5c-5.5 0-9.5 3.4-9.5 8.3 0 3.3 2.4 5.7 5.7 5.7"/><path d="M13.2 19.5l-3.4 2.6M13.2 19.5l.6 3"/><path d="M10.4 9.5l2.4 2.6M8.6 12.6l3.2 1.4M8.6 16l3.2-.4"/><path d="M17 5.5c2.2-.9 4.4-.6 5.8.6M17 5.5c.6-1.9 2.6-3.4 5.2-3.4"/><circle cx="16.4" cy="8.2" r=".9" fill="currentColor" stroke="none"/>',
@@ -74,6 +75,30 @@ const IC = {
   'tat-ao': '<path d="M12 3.5c2.4 3 3.6 5 3.6 6.8a3.6 3.6 0 01-7.2 0c0-1.8 1.2-3.8 3.6-6.8z"/><path d="M3 18.5c1.5-1.3 3-1.3 4.5 0s3 1.3 4.5 0 3-1.3 4.5 0 3 1.3 4.5 0"/>',
   'tron-an': '<path d="M4 12h16a8 8 0 01-16 0z"/><circle cx="9" cy="8.5" r="1.2"/><circle cx="13" cy="7" r="1.2"/><circle cx="15.5" cy="9.5" r="1.2"/>',
 };
+// Biểu tượng đặc (dùng cho tem, ruy-băng, ô gạch) — mỗi mẫu một cách trình bày, không lặp một kiểu.
+const ICS = {
+  tom: '<g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 5.5c-5.5 0-9.5 3.4-9.5 8.3 0 3.3 2.4 5.7 5.7 5.7"/><path d="M13.2 19.5l-3.4 2.6M13.2 19.5l.6 3"/><path d="M17 5.5c2.2-.9 4.4-.6 5.8.6M17 5.5c.6-1.9 2.6-3.4 5.2-3.4"/></g><path d="M10.4 9.5l2.4 2.6M8.6 12.6l3.2 1.4M8.6 16l3.2-.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>',
+  ca: '<path d="M2.4 12c3.6-6 11-6.6 16 0-5 6.6-12.4 6-16 0z" fill="currentColor"/><path d="M17.6 12l4.4-4.4v8.8z" fill="currentColor"/><circle cx="6.8" cy="11" r="1.1" fill="var(--hole,#fff)"/>',
+  'tat-ao': '<path d="M12 2.6c2.8 3.4 4.2 5.7 4.2 7.8a4.2 4.2 0 01-8.4 0c0-2.1 1.4-4.4 4.2-7.8z" fill="currentColor"/><path d="M2.6 18.6c1.6-1.4 3.2-1.4 4.7 0s3.1 1.4 4.7 0 3.2-1.4 4.7 0 3.1 1.4 4.7 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
+  'tron-an': '<path d="M3.4 11.5h17.2a8.6 8.6 0 01-17.2 0z" fill="currentColor"/><circle cx="8.8" cy="7.8" r="1.7" fill="currentColor"/><circle cx="13" cy="5.8" r="1.7" fill="currentColor"/><circle cx="15.8" cy="8.8" r="1.5" fill="currentColor"/>',
+};
+// Bộ biểu tượng riêng của Noben (Gemini): 'icon-mem' = mềm mại, hiền (mặc định) · 'icon' = khắc dấu linocut. Đổi bằng --bo-icon icon
+const BO_ICON = process.argv.includes('--bo-icon') ? process.argv[process.argv.indexOf('--bo-icon') + 1] : 'icon-mem';
+// — khác bộ nét mảnh của Thủy Sản Tím.
+const ICON_NB = Object.fromEntries(['tom', 'ca', 'tat-ao', 'tron-an'].map((k) => [k, 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'anh-tom', BO_ICON, k + '.png')).toString('base64')]));
+const icSolid = (k) => `<svg viewBox="0 0 24 24">${ICS[k]}</svg>`;
+// Tem răng cưa (đường viền 24 răng)
+const TEM = (() => { const n = 24, pts = []; for (let i = 0; i < n * 2; i++) { const a = Math.PI * i / n, r = i % 2 ? 46 : 50; pts.push(`${(50 + r * Math.cos(a)).toFixed(1)},${(50 + r * Math.sin(a)).toFixed(1)}`); } return `<svg viewBox="0 0 100 100" class="tem-bg"><polygon points="${pts.join(' ')}" fill="currentColor"/><circle cx="50" cy="50" r="39" fill="none" stroke="var(--hole)" stroke-width="1.6" stroke-dasharray="2.2 2.6"/></svg>`; })();
+function iconBlock(p, c) {
+  const items = [['tom', 'Tôm'], ['ca', 'Cá'], [p.cach_dung, CACH[p.cach_dung] || '']];
+  const st = KIEU === 'ghibli2' || KIEU === 'chuan' ? c.ic : 'tron';
+  if (st === 'tem') return `<div class="icons ic-tem">${items.map(([k, t]) => `<div class="ic"><i>${TEM}<b style="-webkit-mask-image:url(${ICON_NB[k]});mask-image:url(${ICON_NB[k]})"></b></i><span>${esc(t)}</span></div>`).join('')}</div>`;
+  if (st === 'rang') return `<div class="icons ic-rang"><div class="rib">${items.map(([k, t]) => `<span class="it"><i>${icSolid(k)}</i>${esc(t)}</span>`).join('<em>✦</em>')}</div></div>`;
+  if (st === 'gach') return `<div class="icons ic-gach">${items.map(([k, t]) => `<div class="ic"><i>${icSolid(k)}</i><span>${esc(t)}</span></div>`).join('')}</div>`;
+  if (st === 'vom') return `<div class="icons ic-vom">${items.map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('')}</div>`;
+  if (st === 'sao') return `<div class="icons ic-sao"><svg class="chom" viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M10 22 Q30 4 50 14 T90 22" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray="1 2.2"/></svg>${items.map(([k, t], i) => `<div class="ic s${i}"><i>${icSvg(k)}<u></u><u></u><u></u></i><span>${esc(t)}</span></div>`).join('')}</div>`;
+  return `<div class="icons">${items.map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('<b class="sep"></b>')}</div>`;
+}
 const icSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
 const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Đạm · acid amin', 'loi-khuan': 'Lợi khuẩn tiêu hóa' };
 const CACH = { 'tat-ao': 'Tạt ao', 'tron-an': 'Trộn ăn' };
@@ -116,7 +141,7 @@ function front(p, c) {
   <div class="cat"><i></i><span>${esc(LOAI[p.loai] || '')}</span><i></i></div>
   <h1 class="name">${name}</h1>
   <div class="active">${rich(active)}</div>
-  ${ICONS ? `<div class="icons">${[['tom', 'Tôm'], ['ca', 'Cá'], [p.cach_dung, CACH[p.cach_dung] || '']].map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('<b class="sep"></b>')}</div>` : '<div class="tom"><div class="art"></div></div>'}
+  ${ICONS ? iconBlock(p, c) : '<div class="tom"><div class="art"></div></div>'}
   <div class="bottom">
     <div class="foot">
       ${ICONS ? '' : `<div class="use">${esc(CACH[p.cach_dung] || '')}</div>`}
@@ -127,25 +152,27 @@ function front(p, c) {
 </section>`;
 }
 
+const cau = (x) => { let t = String(x).trim().replace(/\.{3,}/g, '…'); if (!/[.…:!?]$/.test(t)) t += '.'; return t; };
 function left(p) {
   const rows = p.thanh_phan.map((t) => { const m = t.split(/:\s*(?=[^:]*$)/); return m.length > 1 ? `<div class="row"><span>${rich(m[0])}</span><b>${rich(m[1])}</b></div>` : `<div class="row one"><span>${rich(t)}</span></div>`; }).join('');
   return `<section class="side left"><div class="fit">
-  <h2>Công dụng</h2><ul>${p.cong_dung.map((s) => `<li>${lead(s)}</li>`).join('')}</ul>
+  <h2>Công dụng</h2><ul>${p.cong_dung.map((s) => `<li>${lead(cau(s))}</li>`).join('')}</ul>
   <h2>Thành phần <em>(trong ${p.dang === 'chai' ? '1 lít' : '1 kg'})</em></h2><div class="tbl">${rows}</div>
   <h2>Bảo quản</h2><p>${esc(p.bao_quan)}</p>
-  </div><div class="barcode">Mã vạch EAN-13</div></section>`;
+  </div></section>`;
 }
 
 function right(p) {
   const sx = data.san_xuat;
   return `<section class="side right"><div class="fit">
-  <h2>Hướng dẫn sử dụng</h2><ol>${p.huong_dan.map((s) => `<li>${lead(s)}</li>`).join('')}</ol>
+  <h2>Hướng dẫn sử dụng</h2><ol>${p.huong_dan.map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ol>
   </div><div class="legal">
-  <p><span class="k"><b>Mã số:</b> ${esc(p.ma_so)}</span> &nbsp;·&nbsp; <span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span></p>
-  <p><span class="k"><b>HSD:</b> ${esc(p.hsd)}</span> &nbsp;·&nbsp; <span class="k"><b>Quy cách:</b> ${esc(p.quy_cach)}</span></p>
-  <div class="lot"><span>Số lô</span><span>NSX</span><span>HSD</span></div>
-  <p class="mfr"><b>Sản xuất tại Việt Nam bởi:</b> ${esc(sx.ten)}<br>${esc(sx.dia_chi)}</p>
-  <p class="hot"><b>Hotline/Zalo:</b> ${esc(data.phan_phoi.hotline)} &nbsp;·&nbsp; ${esc(data.phan_phoi.web)}</p>
+  <p class="row ma"><span class="k"><b>Mã số:</b> ${esc(p.ma_so)}</span><span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span></p>
+  <div class="rule"></div>
+  <p class="row"><span class="k"><b>HSD:</b> ${esc(p.hsd)}</span><span class="k"><b>Quy cách:</b> ${esc(p.quy_cach)}</span></p>
+  <p class="mfr"><b>Sản xuất tại Việt Nam bởi:</b> <span class="k">${esc(sx.ten)}</span> – ${esc(sx.dia_chi)}</p>
+  <p class="row hot"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span><span class="k">${esc(data.phan_phoi.web)}</span></p>
+  <div class="lotlines"><p><b>Số lô:</b></p><p><b>NSX:</b></p><p><b>HSD:</b></p></div>
   </div></section>`;
 }
 
@@ -180,14 +207,20 @@ b{font-weight:700;color:var(--head)}
 .tbl .row{display:flex;justify-content:space-between;gap:2mm;padding:.34em 0;border-bottom:.18mm solid color-mix(in srgb,var(--rule) 55%,transparent)}
 .tbl .row b{white-space:nowrap}
 .barcode{margin-top:${A(7)}mm;align-self:flex-start;width:${A(4) * 1.6}mm;height:${A(5)}mm;border:.25mm dashed var(--rule);display:flex;align-items:center;justify-content:center;font-size:1.62mm;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
-.legal{font-size:1.85mm;line-height:1.42;border-top:.3mm solid var(--rule);padding-top:${A(8)}mm;margin-top:${A(8)}mm}
+.legal{font-size:1.85mm;line-height:1.42;margin-top:${A(8)}mm}
+.legal .row{display:flex;flex-wrap:wrap;column-gap:${A(7)}mm}
+.legal .k{white-space:nowrap}
+.legal .rule{height:.3mm;background:var(--rule);margin:.2em 0 .55em}
+.lotlines{margin-top:${A(8)}mm;display:flex;flex-direction:column;gap:.9mm}
+.lotlines p{display:flex;align-items:flex-end;gap:1.2mm;margin:0}
+.lotlines p::after{content:'';flex:1;border-bottom:.2mm dotted var(--text);transform:translateY(-.5mm)}
 .legal p{margin-bottom:.32em}
 .lot{display:flex;gap:1.6mm;margin:.6em 0 .7em}
 .lot span{flex:1;height:${A(6)}mm;border:.3mm solid var(--head);border-radius:.8mm;padding:.5mm 1mm;font-size:1.62mm;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--head)}
 .mfr,.hot{font-size:1.75mm}
 /* mặt trước */
 .front{position:relative;width:${FRONT}mm;height:100%;background:${c.bg};color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;padding:${BLEED + A(6)}mm ${A(6)}mm ${BLEED + A(5)}mm;overflow:hidden}
-${KIEU === 'ghibli' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .3 0 0 0 .55 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .3 0 0 0 .55 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
 .side{position:relative}.side>*{position:relative;z-index:1}` : ''}
 .front::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 64%,${c.light ? 'rgba(184,146,74,.10)' : 'rgba(255,255,255,.07)'},transparent 70%);pointer-events:none}
 .frame{position:absolute;left:${A(7)}mm;right:${A(7)}mm;top:${BLEED + A(6)}mm;bottom:${BLEED + A(6)}mm;border:.3mm solid var(--gold);outline:.15mm solid var(--gold);outline-offset:-1mm;opacity:.85;pointer-events:none}
@@ -212,6 +245,56 @@ ${KIEU === 'ghibli' ? `.front::after,.side::after{content:'';position:absolute;i
 .ic span{font-size:1.62mm;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
 .icons .sep{width:.25mm;height:${A(6)}mm;background:linear-gradient(transparent,var(--gold),transparent);opacity:.7;margin-bottom:${A(7)}mm}
 .foot:has(.vol:only-child){justify-content:center}
+${KIEU === 'chuan' ? `/* 60-30-10: sọc trên dưới mỏng 1 bậc φ (2,13 mm), hai mép mặt trước là dải nhũ vàng 3,44 mm (bậc φ) → kem ≈60% · màu chính ≈30% · vàng ≈10% */
+.band{height:${A(8) + BLEED}mm;left:${SIDE + BLEED}mm;right:${SIDE + BLEED}mm}
+.band i:nth-child(1){flex:${PHI}}.band i:nth-child(2){background:var(--side)!important;flex:.35}.band i:nth-child(3){background:var(--gold)!important;flex:1}
+h2{color:var(--text)!important}
+.side b{color:var(--text)!important}
+ol li::before{background:transparent!important;box-shadow:inset 0 0 0 .25mm var(--gold);color:var(--text)!important}
+.lot span{border-color:var(--rule)!important;color:var(--text)!important}
+.front{border-left:${A(6)}mm solid var(--gold);border-right:${A(6)}mm solid var(--gold);padding-left:${A(7)}mm;padding-right:${A(7)}mm}
+.frame{left:${A(8)}mm;right:${A(8)}mm}
+.ic-tem{gap:${A(7)}mm}.ic-tem .ic i{width:${A(5) * 1.08}mm!important;height:${A(5) * 1.08}mm!important}
+.only{letter-spacing:.12em!important;white-space:nowrap}
+.ic span{letter-spacing:.14em}` : ''}
+:root{--sec:${(c.bg.match(/#[0-9a-f]{6}/gi) || ['#000', '#000'])[1]};--hole:var(--sec)}
+.ic-tem .tem-bg circle{stroke:var(--sec)}
+/* tem răng cưa đặc */
+.ic-tem{gap:${A(6)}mm}
+${KIEU === 'chuan' ? `.ic-tem{position:absolute;left:0;right:0;top:${BLEED + 62}mm;margin:0;justify-content:center}` : ''}
+.ic-tem .ic i{position:relative;width:${A(5) * 1.3}mm;height:${A(5) * 1.3}mm;border:0;box-shadow:none;color:var(--gold)}
+.ic-tem .tem-bg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-8deg)}
+.ic-tem .ic i b{position:absolute;inset:19%;background:var(--sec);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.ic-tem .ic i b svg{width:100%;height:100%}
+.ic-tem .ic:nth-child(2) .tem-bg{transform:rotate(6deg)}
+/* ruy-băng ngang */
+.ic-rang{width:calc(100% + ${2 * A(7)}mm)}
+.ic-rang .rib{position:relative;width:100%;display:flex;align-items:center;justify-content:center;gap:1.6mm;padding:${A(8)}mm ${A(6)}mm;background:var(--gold);color:#1d2a3a;font-size:1.85mm;font-weight:700;letter-spacing:.16em;text-transform:uppercase;clip-path:polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%)}
+.ic-rang .it{display:inline-flex;align-items:center;gap:1mm;white-space:nowrap}
+.ic-rang .it i{width:${A(6)}mm;height:${A(6)}mm;display:inline-flex;--hole:var(--gold)}
+.ic-rang .it i svg{width:100%;height:100%}
+.ic-rang em{font-style:normal;font-size:1.4mm;opacity:.6}
+/* ô gạch in khắc gỗ, bóng lệch */
+.ic-gach{gap:${A(6)}mm}
+.ic-gach .ic i{width:${A(5) * 1.1}mm;height:${A(5) * 1.1}mm;border:0;border-radius:1.4mm;background:var(--ink);color:${c.head};box-shadow:.9mm .9mm 0 var(--gold)}
+.ic-gach .ic i svg{width:62%;height:62%;--hole:var(--ink)}
+.ic-gach .ic:nth-child(2) i{transform:rotate(-4deg)}.ic-gach .ic:nth-child(3) i{transform:rotate(3deg)}
+.ic-gach .ic span{color:var(--ink)}
+/* cửa vòm thực vật */
+.ic-vom{gap:${A(7)}mm}
+.ic-vom .ic{position:relative;padding:${A(7)}mm ${A(8)}mm ${A(8)}mm;border:.3mm solid var(--gold);border-radius:${A(5)}mm ${A(5)}mm .6mm .6mm;gap:1.2mm}
+.ic-vom .ic::before{content:'';position:absolute;inset:.8mm;border:.15mm solid color-mix(in srgb,var(--gold) 55%,transparent);border-radius:${A(5) - 0.8}mm ${A(5) - 0.8}mm .3mm .3mm}
+.ic-vom .ic i{width:${A(6) * 1.15}mm;height:${A(6) * 1.15}mm;border:0;box-shadow:none}
+.ic-vom .ic i svg{width:100%;height:100%}
+.ic-vom .ic span{font-size:1.5mm}
+/* chòm sao */
+.ic-sao{position:relative;gap:${A(6)}mm;align-items:flex-start}
+.ic-sao .chom{position:absolute;left:-4%;right:-4%;top:-${A(8)}mm;width:108%;height:${A(5) * 1.3}mm;color:var(--gold);opacity:.8}
+.ic-sao .ic i{position:relative;width:${A(5)}mm;height:${A(5)}mm;border:0;box-shadow:none}
+.ic-sao .ic i svg{width:80%;height:80%}
+.ic-sao .ic.s1{margin-top:-${A(7)}mm}
+.ic-sao .ic i u{position:absolute;width:.7mm;height:.7mm;border-radius:50%;background:var(--gold);box-shadow:0 0 1mm var(--gold)}
+.ic-sao .ic i u:nth-of-type(1){top:-.6mm;right:.2mm}.ic-sao .ic i u:nth-of-type(2){bottom:.4mm;left:-.8mm;width:.45mm;height:.45mm}.ic-sao .ic i u:nth-of-type(3){top:40%;right:-1.2mm;width:.4mm;height:.4mm}
 .foot{width:100%;display:flex;align-items:flex-end;justify-content:space-between;padding:0 ${A(8)}mm}
 .use{font-size:1.95mm;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:1.1mm 2.2mm;border-radius:1mm;background:var(--gold);color:${c.light ? '#fff' : '#1b130c'}}
 .vol{display:flex;align-items:baseline;gap:1.2mm;line-height:1}
