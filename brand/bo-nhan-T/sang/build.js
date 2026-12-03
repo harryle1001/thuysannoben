@@ -9,6 +9,8 @@ const fs = require('fs');
 const path = require('path');
 const { pathToFileURL } = require('url');
 // Tôm khắc nét kiểu ép kim (Gemini Neon, tách thành mặt nạ trong suốt), tô nhũ vàng bằng CSS.
+// Hạt giấy vẽ tay: một ô nhỏ lặp lại (nhẹ file in; lớp nhiễu SVG cũ bị trình duyệt biến thành ảnh lớn mỗi mặt nhãn).
+const HAT_GIAY = 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'anh-tom', 'hat-giay.png')).toString('base64');
 const TOM_MASK = 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'anh-tom', 'tom-khac-mask.png')).toString('base64');
 
 const DIR = __dirname;
@@ -228,8 +230,9 @@ h2 em{font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;fon
 ul,ol{list-style:none}
 li{position:relative;padding-left:1.15em;margin-bottom:.38em}
 ul li::before{content:'';position:absolute;left:.1em;top:.52em;width:.42em;height:.42em;transform:rotate(45deg);background:var(--rule)}
-ol{counter-reset:n}ol li{counter-increment:n;padding-left:1.5em}
-ol li::before{content:counter(n);position:absolute;left:0;top:.08em;width:1.15em;height:1.15em;border-radius:50%;background:var(--head);color:#fff;font-size:.78em;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
+ol{counter-reset:n}ol li{counter-increment:n;padding-left:max(1.7em, 3.4mm)}
+/* số thứ tự nằm giữa vòng tròn, vòng đủ rộng để nét không chạm chữ số (đơn vị em của chính số: 1,62 em ≈ 1,17 em chữ dòng) */
+ol li::before{content:counter(n);position:absolute;left:0;top:.17em;width:max(1.62em, 2.6mm);height:max(1.62em, 2.6mm);aspect-ratio:1;flex:none;border-radius:50%;background:var(--head);color:#fff;font-size:max(.72em, 1.4mm);font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1;font-variant-numeric:lining-nums tabular-nums;box-sizing:border-box;padding-top:.04em}
 b{font-weight:700;color:var(--head)}
 .tbl .row{display:flex;justify-content:space-between;gap:2mm;padding:.34em 0;border-bottom:.18mm solid color-mix(in srgb,var(--rule) 55%,transparent)}
 .tbl .row b{white-space:nowrap}
@@ -249,7 +252,7 @@ b{font-weight:700;color:var(--head)}
 .cb{margin-top:.6em}
 /* mặt trước */
 .front{position:relative;width:${FRONT}mm;height:100%;background:${c.bg};color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;padding:${BLEED + A(6)}mm ${A(6)}mm ${BLEED + A(5)}mm;overflow:hidden}
-${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .3 0 0 0 .55 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url(${HAT_GIAY}) repeat;background-size:9mm 9mm}
 .side{position:relative}.side>*{position:relative;z-index:1}` : ''}
 .front::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 64%,${c.light ? 'rgba(184,146,74,.10)' : 'rgba(255,255,255,.07)'},transparent 70%);pointer-events:none}
 .frame{position:absolute;left:${A(7)}mm;right:${A(7)}mm;top:${BLEED + A(6)}mm;bottom:${BLEED + A(6)}mm;border:.3mm solid var(--gold);outline:.15mm solid var(--gold);outline-offset:-1mm;opacity:.85;pointer-events:none}
@@ -280,7 +283,7 @@ ${KIEU === 'chuan' ? `/* 60-30-10: sọc trên dưới mỏng 1 bậc φ (2,13 m
 .band i:nth-child(1){flex:${PHI}}.band i:nth-child(2){background:var(--side)!important;flex:.35}.band i:nth-child(3){background:var(--gold)!important;flex:1}
 h2{color:var(--text)!important}
 .side b{color:var(--text)!important}
-ol li::before{background:transparent!important;box-shadow:inset 0 0 0 .25mm var(--rule);color:var(--text)!important}
+ol li::before{background:transparent!important;border:.22mm solid var(--rule);color:var(--text)!important}
 .lot span{border-color:var(--rule)!important;color:var(--text)!important}
 .front{border-left:${A(6)}mm solid var(--gold);border-right:${A(6)}mm solid var(--gold);padding-left:${A(7)}mm;padding-right:${A(7)}mm}
 .frame{left:${A(8)}mm;right:${A(8)}mm}
@@ -371,9 +374,8 @@ document.fonts.ready.then(()=>{window.__fit=window.__doFit()});
     await page.evaluate(() => document.fonts.ready);
     const fit = await page.evaluate(() => window.__doFit());
     await page.pdf({ path: base + '.pdf', preferCSSPageSize: true, printBackground: true });
-    await page.evaluate(() => document.body.classList.add('trim'));
-    await page.setViewportSize({ width: Math.round(W * mm), height: Math.round(H * mm) });
-    await page.screenshot({ path: base + '.png', clip: { x: 0, y: 0, width: Math.round(W * mm), height: Math.round(H * mm) } });
+    // PNG đúng khổ: cắt thẳng vùng trong đường xén (không đổi khung nhìn — đổi khung nhìn làm ảnh bị bóp ngang)
+    await page.screenshot({ path: base + '.png', clip: { x: BLEED * mm, y: BLEED * mm, width: W * mm, height: H * mm } });
     await page.close();
     const over = fit.side.some((s) => s.over);
     if (over) bad++;

@@ -48,8 +48,8 @@ const PHI = 1.61803, B = 3, M = 6; // tràn lề, vùng dấu xén (mm)
 <div style="position:absolute;left:0;right:0;bottom:${B + BOT - BOT / PHI}mm;height:${BOT / PHI}mm;background:repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 ${0.6 * u}mm,transparent ${0.6 * u}mm ${1.2 * u}mm)"></div>`;
       const sheet = (inner) => `<div class="t-sheet" style="position:relative;width:${TW}mm;height:${TH}mm;background:#fff;page-break-after:always;overflow:hidden"><div class="t-bleed" style="position:absolute;left:${M}mm;top:${M}mm;width:${W + 2 * B}mm;height:${H + 2 * B}mm;overflow:hidden;background:${nen};${vars}">${seal}${inner}</div>${marks()}</div>`;
       const A = (n) => 100 / PHI ** n;
-      document.body.innerHTML = sheet(`<div style="position:absolute;left:0;right:0;top:${B + SEAL + A(4) * k}mm;height:${A(3) * k}mm;background:${col}"></div>
-<div id="t-front" style="position:absolute;left:${B}mm;top:${B + SEAL}mm;width:${FW}mm;height:100mm;transform:scale(${k});transform-origin:0 0"></div>`)
+      document.body.innerHTML = sheet(`${nen === '#fff' ? `<div style="position:absolute;left:0;right:0;top:${B + SEAL + A(4) * k}mm;height:${A(3) * k}mm;background:${col}"></div>` : ''}
+<div id="t-front" style="position:absolute;left:${B}mm;top:${B + SEAL}mm;width:${FW}mm;height:100mm;transform:scale(${k});transform-origin:0 0"></div>${nen === '#fff' ? '' : `<div style="position:absolute;left:0;top:${B + SEAL}mm;width:${B}mm;height:${CH}mm;background:var(--gold)"></div><div style="position:absolute;right:0;top:${B + SEAL}mm;width:${B}mm;height:${CH}mm;background:var(--gold)"></div>`}`)
         + sheet(`<div style="position:absolute;left:${B + m}mm;right:${B + m}mm;top:${B + SEAL + m}mm;height:${hd}mm;display:flex;align-items:center;gap:${4.2 * u}mm;border-bottom:${0.35 * u}mm solid ${ink};color:${ink};font-family:BVP">
 <span style="display:block;width:${hd * 0.62}mm;height:${hd * 0.62}mm;flex:none">${logo.replace('<svg ', '<svg style="width:100%;height:100%" ')}</span><b style="font-size:${hd * 0.34}mm;letter-spacing:-.02em;flex:1">${ten}</b>
 <span style="background:${col};color:#fff;font-weight:700;font-size:${2.4 * u}mm;letter-spacing:.06em;text-transform:uppercase;padding:${1.3 * u}mm ${2.6 * u}mm;border-radius:${u}mm;white-space:nowrap">${loai}</span></div>
@@ -57,10 +57,22 @@ const PHI = 1.61803, B = 3, M = 6; // tràn lề, vùng dấu xén (mm)
 <div id="t-r" style="position:absolute;left:${B + (W - colH - gap) / 2 + colH / 2 + gap}mm;top:${B + SEAL + m + hd + m / PHI}mm;width:50mm;height:100mm;transform:scale(${kb});transform-origin:0 0"></div>`);
       front.style.width = FW + 'mm'; document.getElementById('t-front').appendChild(front);
       sides.forEach((s2, i) => { s2.style.width = '50mm'; document.getElementById(i ? 't-r' : 't-l').appendChild(s2); });
-      document.documentElement.style.background = '#fff'; document.body.style.margin = '0';
+      // bộ nhãn chuẩn: cột hẹp hơn nhãn gốc → tính lại cỡ chữ cho vừa, không để mất dòng
+      if (window.__doFit) {
+        sides.forEach((s2) => { s2.style.padding = '5.57mm 3.44mm 5.57mm'; });
+        front.style.paddingTop = '5.57mm'; front.style.paddingBottom = '9.02mm';
+        const fr = front.querySelector('.frame'); if (fr) { fr.style.top = '5.57mm'; fr.style.bottom = '5.57mm'; }
+        const tem = front.querySelector('.ic-tem'); if (tem) tem.style.top = '62mm';
+        const nm = front.querySelector('.name'), nfs = nm && nm.style.getPropertyValue('--nfs');
+        window.__fitTui = window.__doFit();
+        if (nm && nfs) nm.style.setProperty('--nfs', nfs); // __doFit đo trên khung đã phóng (scale) → giữ cỡ tên của nhãn gốc
+      } // bỏ lề xén 3 mm của nhãn chai (túi không cần), lề theo bậc φ
+      document.documentElement.style.background = '#fff'; document.body.style.margin = '0'; document.body.style.background = '#fff'; document.body.style.width = 'auto'; document.body.style.height = 'auto'; document.body.style.overflow = 'visible';
       const st = document.createElement('style'); st.textContent = `@page{size:${TW}mm ${TH}mm;margin:0}`; document.head.appendChild(st);
       document.title = `Túi ${ten} ${W} × ${H} mm (tràn lề ${B} mm)`;
     }, { W, H, B, M, SEAL, BOT, CH, FW, k, u, col, ink, nen, m, hd, gap, colH, kb, logo: NB_LOGO, ten: p.ten, loai: LOAI[p.loai] || '', PHI });
+    const fitTui = await page.evaluate(() => window.__fitTui || null);
+    if (fitTui) { const over = fitTui.side.some((x) => x.over); console.log(`${over ? 'TRÀN' : 'ok  '} túi ${p.slug} · chữ bên ${fitTui.side.map((x) => x.s).join(' / ')} mm`); if (over) process.exitCode = 1; }
     const dir = path.join(OUT, `tui-${W}x${H}mm`); fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, `${p.slug}.html`), await page.evaluate(() => '<!doctype html>' + document.documentElement.outerHTML));
     await page.pdf({ path: path.join(dir, `${p.slug}.pdf`), width: `${W + 2 * (B + M)}mm`, height: `${H + 2 * (B + M)}mm`, printBackground: true });

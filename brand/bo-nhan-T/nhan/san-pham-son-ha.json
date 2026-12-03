@@ -1,7 +1,8 @@
 {
  "_ghi_chu": [
   "Bộ nhãn 19 sản phẩm Sơn Hà (DANH MỤC 19 SP - sơn hà), nội dung lấy theo hồ sơ TCCS trong kho CONG-TY-NOBEN. Chỉ sửa lỗi gõ, không đổi nội dung.",
-  "Chỗ [ĐIỀN] phải bổ sung trước khi in."
+  "Chỗ [ĐIỀN] phải bổ sung trước khi in.",
+  "03/12/2026: SP17 sửa thành HEPAPLUS theo CSDL (01-028282, TCCS 90:2021); PRO AQ TCCS 87:2021 theo CSDL; PROZYM quy cách Gói 500 g; thành phần KIA C TẠT, MEGA CID NEW, BEN IQ lấy theo sản phẩm Thủy Sản Tím cùng nguyên liệu (VITA C TAT NEW, DAVI CID LIQUID, VH-DIO 99) theo yêu cầu anh. Bản trước: san-pham-son-ha.before-tim.json"
  ],
  "phan_phoi": {
   "ten": "NOBEN",
@@ -96,8 +97,9 @@
     "Xử lý môi trường ao nuôi, góp phần hạn chế các tác nhân gây hiện tượng cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang...."
    ],
    "thanh_phan": [
-    "Iodine (min): 1%",
-    "Dung môi (Nước RO) vừa đủ: 1 lít"
+    "PVP Iodine (min): 120 g/lít",
+    "Tương đương I ốt: 1%",
+    "Dung môi (nước lọc RO) vừa đủ: 1 lít"
    ],
    "huong_dan": [
     "Chuẩn bị ao nuôi: 1 lít/3.000 m³ nước.",
@@ -396,9 +398,9 @@
     "Hỗ trợ giảm stress, giảm sốc, khi môi trường thay đổi"
    ],
    "thanh_phan": [
-    "L-Ascorbate-2-Monophosphate (vitamin C 35%) (min): 250 mg/kg",
-    "Vitamin B3 (min): 150 mg/kg",
-    "Chất đệm Dextrose vừa đủ: 1 kg"
+    "Vitamin C 35% (min): 250 mg/kg",
+    "Ca (dạng CaCO3) (min): 1.000 mg/kg",
+    "Chất đệm (Dextrose) vừa đủ: 1 kg"
    ],
    "huong_dan": [
     "Sử dụng khi thời tiết thay đổi: Dùng 5kg/3.000m³ nước, tạt vào lúc sáng sớm hoặc chiều mát.",
@@ -444,7 +446,7 @@
    ],
    "quy_cach": "Gói 500 g",
    "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
-   "tccs": "87:2020/NOBEN",
+   "tccs": "87:2021/NOBEN",
    "ma_so": "01-028280",
    "nhom": "thuc-an",
    "dang": "goi",
@@ -478,13 +480,13 @@
     "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
     "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
    ],
-   "quy_cach": "[ĐIỀN quy cách]",
+   "quy_cach": "Gói 500 g",
    "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
    "tccs": "65:2020/NOBEN",
    "ma_so": "01-002234",
    "nhom": "thuc-an",
    "dang": "goi",
-   "the_tich": "[ĐIỀN]",
+   "the_tich": "500 g",
    "hsd": "24 tháng kể từ ngày sản xuất",
    "ma_vach": "",
    "mau": "#0c2a63",
@@ -600,8 +602,8 @@
   },
   {
    "stt": 17,
-   "slug": "vh-liver-pro",
-   "ten": "VH-LIVER PRO",
+   "slug": "hepaplus",
+   "ten": "HEPAPLUS",
    "phu_de": "Hỗ trợ bồi bổ gan, giải độc gan",
    "nhan_phu": [],
    "cong_dung": [
@@ -616,12 +618,10 @@
     "Dung môi (nước) vừa đủ: 1 lít"
    ],
    "huong_dan": [
-    "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
+    "Trộn 3-5 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
     "Trường hợp tôm bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.",
     "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
-    "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-    "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
-    "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
    ],
    "quy_cach": "Chai 1 lít",
    "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -685,10 +685,9 @@
     "Hỗ trợ bổ sung vào thức ăn để ngăn ngừa các bệnh đường ruột, gan tụy, tắc ruột, trống đường ruột, phân trắng..."
    ],
    "thanh_phan": [
-    "Acid formic (min): 15,9%",
-    "Acid lactic (min): 2,8%",
-    "Acid propionic (min): 3,8%",
-    "Dung môi (nước RO) vừa đủ: 1 lít"
+    "Propionic acid (min): 10%",
+    "Lactic acid (min): 2,5%",
+    "Dung môi (nước) vừa đủ: 1 lít"
    ],
    "huong_dan": [
     "Trộn 3ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",

@@ -79,4 +79,5 @@ Tỷ lệ màu bộ chuẩn (đo điểm ảnh bằng `sang/work/do-mau.py` + `d
 - Chai 500 ml (MEGA CID NEW, 159,4 × 80 mm): `chai-500ml/`.
 - Túi bột theo khổ thật: ảnh `tui/<slug>-truoc|sau.png`, file in `in-tui/tui-<ngang>x<cao>mm/<slug>.pdf`.
 - Màu theo nhóm (`PAL_LOAI` trong `sang/build.js`), 5 mẫu đã duyệt giữ màu riêng (`PAL_SP`); màu dùng cho mép túi ở `mau.json`.
+- **Một file in duy nhất:** `sang/out-chuan/NHAN-NOBEN-19SP-SON-HA.pdf` (27 trang, có mục lục theo sản phẩm).
 - Mặt sau: Lưu ý (tách từ HDSD), Bảo quản, Cảnh báo, "Chỉ dùng trong nuôi trồng thủy sản"; HDSD; Mã số tiếp nhận + TCCS; HSD, Quy cách; Sản phẩm của (công ty + địa chỉ ... Việt Nam); Sản xuất tại; Hotline + Website; Số lô / NSX / HSD.
