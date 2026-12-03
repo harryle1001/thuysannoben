@@ -9,6 +9,8 @@
 
 - 2026-12-03: Một lỗi liều/cách dùng nằm ở nhiều nơi cùng lúc (products.json, bản EN, labels.json, nhãn SVG — SORBEST 5 file). Soát lệch TCCS phải grep cả `content/en/` và `brand/`, không chỉ trang web. Bản EN: tránh "treat" bệnh tôm, dùng "supports recovery / helps control".
 
+- 2026-12-04: "Cùng nguyên liệu" với hàng thương hiệu khác (Thủy Sản Tím) không thay được hồ sơ TCCS của Noben — nhãn mang tên + mã Noben thì thành phần phải khớp TCCS Noben. Lấy giá tham khảo thì được, lấy thành phần thì phải có tờ TCCS gốc. Ảnh nặng (3-4 MB/ảnh, ~500 file) nên để ngoài repo web.
+
 ## Thị trường
 - Xuất khẩu tôm 9T/2026 ~3,7 tỷ USD, +11% (VASEP qua VOV); VN chịu áp lực giá (Vietnam Seafood Summit 11/11/2026, Tiền Phong). Giá tôm thẻ tháng 11/2026 theo size: vẫn chưa có số.
 - Miền Nam 11–3 là mùa bệnh tôm (dự thảo KH PCDB 2026, Cục Thủy sản/Cà Mau, 3/2026) — giả thuyết nguồn, chưa mở bản gốc.
