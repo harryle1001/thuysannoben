@@ -20,3 +20,6 @@ brand/nhan-png/
 brand/nhan-tong-hop.pdf
 brand/nhan-cu/_work/
 __pycache__/
+
+# Bảng giá nội bộ (giá NET) – không đưa lên git
+brand/bo-nhan-T/sang/out-chuan/BANG-GIA-NET-*.xlsx
