@@ -1,0 +1,267 @@
+// Bộ nhãn "Sang" Noben: 5 concept mới cho chai 1 lít (nhãn quấn 161,8 × 100 mm, φ).
+// Giữ chất nhãn Noben đang bán (logo hình thoi, con tôm, tên to, viền sọc, "Chỉ dùng trong nuôi trồng thủy sản")
+// nhưng sang hơn: nền đậm + nhũ vàng, khoảng trắng theo φ, chữ to rõ cho bà con.
+//   node sang/build.js                    → cả 5 mẫu
+//   node sang/build.js --chi s1           → một mẫu
+// Ra sang/out/<mã>-<slug>.pdf (có tràn lề 3 mm, đưa nhà in), .png (đúng khổ, dùng dựng 3D), .html (sửa chữ).
+// Nội dung lấy nguyên văn từ nhan/san-pham-son-ha.json (theo hồ sơ TCCS).
+const fs = require('fs');
+const path = require('path');
+const { pathToFileURL } = require('url');
+// Tôm khắc nét kiểu ép kim (Gemini Neon, tách thành mặt nạ trong suốt), tô nhũ vàng bằng CSS.
+const TOM_MASK = 'data:image/png;base64,' + fs.readFileSync(path.join(__dirname, 'anh-tom', 'tom-khac-mask.png')).toString('base64');
+
+const DIR = __dirname;
+// --kieu icon: bỏ hình tôm lớn, thay bằng hàng biểu tượng nhỏ (Tôm · Cá · cách dùng) → sang/out-icon/
+const KIEU = (process.argv.includes('--kieu') ? process.argv[process.argv.indexOf('--kieu') + 1] : 'khac');
+// --kieu ghibli: bố cục biểu tượng + bảng màu 60-30-10 kiểu phim Ghibli → sang/out-ghibli/
+const ICONS = KIEU === 'icon' || KIEU === 'ghibli';
+const OUT = path.join(DIR, { icon: 'out-icon', ghibli: 'out-ghibli' }[KIEU] || 'out');
+const args = process.argv.slice(2);
+const opt = (f) => { const i = args.indexOf(f); return i > -1 ? args[i + 1] : null; };
+
+const PHI = 1.61803;
+const H = 100, FRONT = +(H / PHI).toFixed(1), SIDE = 50, W = FRONT + 2 * SIDE, BLEED = 3; // 61,8 + 2 × 50 = 161,8 mm
+const A = (k) => +(H / PHI ** k).toFixed(2); // bậc φ: A(4)=14,59 · A(5)=9,02 · A(6)=5,57 · A(7)=3,44 · A(8)=2,13
+
+const data = JSON.parse(fs.readFileSync(path.join(DIR, '..', 'nhan', 'san-pham-son-ha.json'), 'utf8'));
+const LOGO = fs.readFileSync(path.join(DIR, '..', '..', '..', 'public', 'images', 'brand', 'logo-noben.svg'), 'utf8').replace(/^[\s\S]*?<svg /, '<svg ');
+const CR = `<svg viewBox="0 0 100 100"><path d="M47 13A37 37 0 1 0 47 87" fill="none" stroke="currentColor" stroke-width="12"/><path d="M55 13A37 37 0 0 1 86 56" fill="none" stroke="currentColor" stroke-width="12"/><path d="M53 48L94 92H72L53 70Z" fill="currentColor"/></svg>`;
+
+// 5 concept: màu theo tỷ lệ φ (nền chính 61,8% · màu phụ 38,2% · nhũ vàng điểm nhấn).
+const CONCEPTS = {
+  s1: { ten: 'Đỏ Vang Ép Kim', slug: 'super-aqua-80', serif: true, tom: 'the',
+    bg: 'radial-gradient(120% 80% at 50% 38%, #9b1426 0%, #6e0b1a 61.8%, #3f0610 100%)', ink: '#fff', gold: '#d6b46a', sub: '#f3dfb3',
+    side: '#fbf6ec', head: '#7d0f1f', text: '#2a1a16', rule: '#d6b46a', band: ['#7d0f1f', '#d6b46a', '#14306e'] },
+  s2: { ten: 'Xanh Hoàng Gia', slug: 'hepaliver-fs', serif: false, tom: 'the',
+    bg: 'linear-gradient(160deg, #13357a 0%, #0b2257 61.8%, #061535 100%)', ink: '#fff', gold: '#d9b766', sub: '#cfe0ff',
+    side: '#f7f8fc', head: '#0b2257', text: '#1a2236', rule: '#c9a85c', band: ['#0b2257', '#d9b766', '#b8152b'] },
+  s3: { ten: 'Trắng Ngọc Trai', slug: 'aminovit', serif: false, light: true, tom: 'su',
+    bg: 'linear-gradient(180deg, #fffdf8 0%, #f7efdf 100%)', ink: '#9a1325', gold: '#b8924a', sub: '#5b4636',
+    side: '#fffdf8', head: '#9a1325', text: '#2b211b', rule: '#b8924a', band: ['#9a1325', '#b8924a', '#14306e'] },
+  s4: { ten: 'Ngọc Lục Bảo', slug: 'aqua-biotic', serif: true, tom: 'the',
+    bg: 'radial-gradient(130% 90% at 30% 20%, #126652 0%, #0b4a3c 61.8%, #052a22 100%)', ink: '#fff', gold: '#dcc07a', sub: '#cfeee2',
+    side: '#f6faf7', head: '#0b4a3c', text: '#17261f', rule: '#c4a660', band: ['#0b4a3c', '#dcc07a', '#9a1325'] },
+  s5: { ten: 'Đen Vàng Kim', slug: 'ben-iq', serif: true, tom: 'the',
+    bg: 'radial-gradient(110% 80% at 50% 35%, #2a2622 0%, #16130f 61.8%, #0a0907 100%)', ink: '#f4e6c3', gold: '#cfa955', sub: '#e9d6a8',
+    side: '#f8f4ea', head: '#1c1813', text: '#231e17', rule: '#cfa955', band: ['#1c1813', '#cfa955', '#a3121f'] },
+};
+// Bảng màu 60-30-10 kiểu phim Ghibli (màu thiên nhiên dịu, giấy kem vẽ tay):
+// 60% chủ đạo = nền hai mặt bên · 30% phụ = mặt trước · 10% nhấn = khung, biểu tượng, tiêu đề phụ, sọc viền.
+const gb = (sec, hi, lo) => `radial-gradient(120% 75% at 50% 30%, ${hi} 0%, ${sec} 55%, ${lo} 100%)`;
+const GHIBLI = {
+  s1: { ten: 'Đồng Cỏ Mùa Hạ', slug: 'super-aqua-80', serif: true,
+    bg: gb('#5d8a4e', '#7aa463', '#3f6636'), ink: '#fbf5e4', gold: '#f0b847', sub: '#e9f0d6',
+    side: '#f6efdc', head: '#3f6636', text: '#2e2a1f', rule: '#e0a43a', band: ['#5d8a4e', '#f0b847', '#5d8a4e'] },
+  s2: { ten: 'Bầu Trời Xanh', slug: 'hepaliver-fs', serif: false,
+    bg: gb('#4a82b0', '#6aa2cc', '#30608c'), ink: '#ffffff', gold: '#f2c14e', sub: '#e2eef8',
+    side: '#f1f4ef', head: '#30608c', text: '#1f2a33', rule: '#e5573a', band: ['#4a82b0', '#e5573a', '#4a82b0'] },
+  s3: { ten: 'Hoàng Hôn Biển', slug: 'aminovit', serif: false,
+    bg: gb('#c4664a', '#d9866a', '#9c4a34'), ink: '#fff6ea', gold: '#ffd889', sub: '#fbe3d4',
+    side: '#f8ecdb', head: '#9c4a34', text: '#33241c', rule: '#2f5d7c', band: ['#c4664a', '#2f5d7c', '#c4664a'] },
+  s4: { ten: 'Rừng Sâu', slug: 'aqua-biotic', serif: true,
+    bg: gb('#2f5e50', '#447a69', '#1f4238'), ink: '#f5f1e3', gold: '#f2c14e', sub: '#d8ece2',
+    side: '#eef1e4', head: '#1f4238', text: '#1d2a24', rule: '#e0a43a', band: ['#2f5e50', '#f2c14e', '#2f5e50'] },
+  s5: { ten: 'Đêm Đầy Sao', slug: 'ben-iq', serif: true,
+    bg: gb('#2b3d63', '#3f5684', '#1b2847'), ink: '#fbf3dc', gold: '#f4d35e', sub: '#dfe5f3',
+    side: '#f3efe5', head: '#1b2847', text: '#22242c', rule: '#f4d35e', band: ['#2b3d63', '#f4d35e', '#2b3d63'] },
+};
+const SET = KIEU === 'ghibli' ? GHIBLI : CONCEPTS;
+// Biểu tượng nét mảnh (khung 24), cùng bộ với nhãn mẫu T.
+const IC = {
+  tom: '<path d="M17 5.5c-5.5 0-9.5 3.4-9.5 8.3 0 3.3 2.4 5.7 5.7 5.7"/><path d="M13.2 19.5l-3.4 2.6M13.2 19.5l.6 3"/><path d="M10.4 9.5l2.4 2.6M8.6 12.6l3.2 1.4M8.6 16l3.2-.4"/><path d="M17 5.5c2.2-.9 4.4-.6 5.8.6M17 5.5c.6-1.9 2.6-3.4 5.2-3.4"/><circle cx="16.4" cy="8.2" r=".9" fill="currentColor" stroke="none"/>',
+  ca: '<path d="M2.8 12c3.4-5.6 10.6-6.2 15.4 0-4.8 6.2-12 5.6-15.4 0z"/><path d="M18.2 12l3.8-3.8v7.6z"/><path d="M9.6 7.6c.8 1.4 1.2 2.9 1.2 4.4s-.4 3-1.2 4.4"/><circle cx="6.6" cy="11" r=".9" fill="currentColor" stroke="none"/>',
+  'tat-ao': '<path d="M12 3.5c2.4 3 3.6 5 3.6 6.8a3.6 3.6 0 01-7.2 0c0-1.8 1.2-3.8 3.6-6.8z"/><path d="M3 18.5c1.5-1.3 3-1.3 4.5 0s3 1.3 4.5 0 3-1.3 4.5 0 3 1.3 4.5 0"/>',
+  'tron-an': '<path d="M4 12h16a8 8 0 01-16 0z"/><circle cx="9" cy="8.5" r="1.2"/><circle cx="13" cy="7" r="1.2"/><circle cx="15.5" cy="9.5" r="1.2"/>',
+};
+const icSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Đạm · acid amin', 'loi-khuan': 'Lợi khuẩn tiêu hóa' };
+const CACH = { 'tat-ao': 'Tạt ao', 'tron-an': 'Trộn ăn' };
+
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const SUP = { '⁰': 0, '¹': 1, '²': 2, '³': 3, '⁴': 4, '⁵': 5, '⁶': 6, '⁷': 7, '⁸': 8, '⁹': 9 };
+const rich = (s) => esc(s).replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => `<sup>${[...m].map((c) => SUP[c]).join('')}</sup>`);
+// Dòng có "Nhãn: nội dung" → in đậm phần nhãn.
+const lead = (s) => { const m = /^([^:]{3,60}):\s*(.+)$/.exec(s); return m ? `<b>${rich(m[1])}:</b> ${rich(m[2])}` : rich(s); };
+
+function fontFaces() {
+  const F = path.join(DIR, '..', 'nhan', 'fonts');
+  const VI = 'U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB';
+  const LA = 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD';
+  const face = (fam, file, w, st, range) => `@font-face{font-family:'${fam}';src:url(data:font/woff2;base64,${fs.readFileSync(path.join(F, file)).toString('base64')}) format('woff2');font-weight:${w};font-style:${st};unicode-range:${range}}`;
+  const out = [];
+  for (const [sub, r] of [['latin', LA], ['vietnamese', VI]]) {
+    for (const w of [600, 700]) out.push(face('Cormorant', `cormorant-garamond-${sub}-${w}-normal.woff2`, w, 'normal', r));
+    out.push(face('Cormorant', `cormorant-garamond-${sub}-500-italic.woff2`, 500, 'italic', r));
+    for (const w of [400, 500, 600, 700]) out.push(face('BVP', `be-vietnam-pro-${sub}-${w}-normal.woff2`, w, 'normal', r));
+  }
+  return out.join('\n');
+}
+
+// Viền sọc 3 màu (kế thừa dải sọc đỏ – xanh trên nhãn Noben đang bán), mảnh và tinh hơn.
+const bands = (c, pos) => `<div class="band ${pos}"><i style="background:${c.band[0]}"></i><i style="background:${c.band[1]}"></i><i style="background:${c.band[2]}"></i></div>`;
+
+function front(p, c) {
+  const tp = p.thanh_phan[0].split(/:\s*/);
+  const active = `${tp[0].replace(/\s*\(min\)\s*/i, ' ').trim()} ${tp[1] || ''}`.trim();
+  // Tên ≥ 3 chữ: xuống dòng sau chữ đầu (SUPER / AQUA 80), không để chữ số lẻ một dòng.
+  const w = p.ten.split(/\s+/);
+  const name = (w.length >= 3 ? esc(w[0]) + '<br>' + esc(w.slice(1).join(' ')) : esc(p.ten)).replace(/\s*-\s*/g, '‑');
+  return `<section class="front">
+  <div class="frame"></div>
+  <div class="top">
+    <div class="logo">${LOGO}</div>
+    <div class="cert"><span>ISO 9001:2015</span><i class="dot"></i><span class="cr">${CR}VINACERT</span></div>
+  </div>
+  <div class="cat"><i></i><span>${esc(LOAI[p.loai] || '')}</span><i></i></div>
+  <h1 class="name">${name}</h1>
+  <div class="active">${rich(active)}</div>
+  ${ICONS ? `<div class="icons">${[['tom', 'Tôm'], ['ca', 'Cá'], [p.cach_dung, CACH[p.cach_dung] || '']].map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('<b class="sep"></b>')}</div>` : '<div class="tom"><div class="art"></div></div>'}
+  <div class="bottom">
+    <div class="foot">
+      ${ICONS ? '' : `<div class="use">${esc(CACH[p.cach_dung] || '')}</div>`}
+      <div class="vol"><small>${p.dang === 'chai' ? 'Thể tích thực' : 'Khối lượng tịnh'}</small><b>${esc(p.the_tich)}</b></div>
+    </div>
+    <div class="only">Chỉ dùng trong nuôi trồng thủy sản</div>
+  </div>
+</section>`;
+}
+
+function left(p) {
+  const rows = p.thanh_phan.map((t) => { const m = t.split(/:\s*(?=[^:]*$)/); return m.length > 1 ? `<div class="row"><span>${rich(m[0])}</span><b>${rich(m[1])}</b></div>` : `<div class="row one"><span>${rich(t)}</span></div>`; }).join('');
+  return `<section class="side left"><div class="fit">
+  <h2>Công dụng</h2><ul>${p.cong_dung.map((s) => `<li>${lead(s)}</li>`).join('')}</ul>
+  <h2>Thành phần <em>(trong ${p.dang === 'chai' ? '1 lít' : '1 kg'})</em></h2><div class="tbl">${rows}</div>
+  <h2>Bảo quản</h2><p>${esc(p.bao_quan)}</p>
+  </div><div class="barcode">Mã vạch EAN-13</div></section>`;
+}
+
+function right(p) {
+  const sx = data.san_xuat;
+  return `<section class="side right"><div class="fit">
+  <h2>Hướng dẫn sử dụng</h2><ol>${p.huong_dan.map((s) => `<li>${lead(s)}</li>`).join('')}</ol>
+  </div><div class="legal">
+  <p><span class="k"><b>Mã số:</b> ${esc(p.ma_so)}</span> &nbsp;·&nbsp; <span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span></p>
+  <p><span class="k"><b>HSD:</b> ${esc(p.hsd)}</span> &nbsp;·&nbsp; <span class="k"><b>Quy cách:</b> ${esc(p.quy_cach)}</span></p>
+  <div class="lot"><span>Số lô</span><span>NSX</span><span>HSD</span></div>
+  <p class="mfr"><b>Sản xuất tại Việt Nam bởi:</b> ${esc(sx.ten)}<br>${esc(sx.dia_chi)}</p>
+  <p class="hot"><b>Hotline/Zalo:</b> ${esc(data.phan_phoi.hotline)} &nbsp;·&nbsp; ${esc(data.phan_phoi.web)}</p>
+  </div></section>`;
+}
+
+function css(c) {
+  const nameFont = c.serif ? "Cormorant,'Times New Roman',serif" : 'BVP,sans-serif';
+  return `${fontFaces()}
+@page{size:${W + 2 * BLEED}mm ${H + 2 * BLEED}mm;margin:0}
+:root{--phi:${PHI};--gold:${c.gold};--ink:${c.ink};--sub:${c.sub};--head:${c.head};--text:${c.text};--rule:${c.rule};--side:${c.side}}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:${W + 2 * BLEED}mm;height:${H + 2 * BLEED}mm;background:var(--side);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:BVP,sans-serif;color:var(--text);position:relative;overflow:hidden}
+.sheet{position:absolute;left:0;top:0;width:${W + 2 * BLEED}mm;height:${H + 2 * BLEED}mm;display:flex}
+body.trim .sheet{left:-${BLEED}mm;top:-${BLEED}mm}
+body.trim{width:${W}mm;height:${H}mm}
+.band{position:absolute;left:0;right:0;height:${A(7) + BLEED}mm;display:flex;flex-direction:column;z-index:3}
+.band.t{top:0}.band.b{bottom:0;flex-direction:column-reverse}
+.band i{display:block}.band i:nth-child(1){flex:${PHI * PHI}}.band i:nth-child(2){flex:.6}.band i:nth-child(3){flex:1}
+/* mặt bên */
+.side{position:relative;width:${SIDE + BLEED}mm;height:100%;padding:${BLEED + A(6)}mm ${A(7)}mm ${BLEED + A(6)}mm;display:flex;flex-direction:column;background:var(--side)}
+.side.left{padding-left:${BLEED + A(6) - 1}mm}.side.right{padding-right:${BLEED + A(6) - 1}mm}
+.fit{flex:1;overflow:hidden;font-size:var(--fs,2.1mm);line-height:1.42}
+h2{font-family:BVP;font-weight:700;font-size:1.08em;letter-spacing:.14em;text-transform:uppercase;color:var(--head);margin:.95em 0 .5em;display:flex;align-items:center;gap:1.6mm}
+h2:first-child{margin-top:0}
+h2::after{content:'';flex:1;height:.22mm;background:linear-gradient(90deg,var(--rule),transparent)}
+h2 em{font-style:normal;font-weight:500;letter-spacing:0;text-transform:none;font-size:.86em;color:var(--text)}
+ul,ol{list-style:none}
+li{position:relative;padding-left:1.15em;margin-bottom:.38em}
+ul li::before{content:'';position:absolute;left:.1em;top:.52em;width:.42em;height:.42em;transform:rotate(45deg);background:var(--rule)}
+ol{counter-reset:n}ol li{counter-increment:n;padding-left:1.5em}
+ol li::before{content:counter(n);position:absolute;left:0;top:.08em;width:1.15em;height:1.15em;border-radius:50%;background:var(--head);color:#fff;font-size:.78em;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:1}
+b{font-weight:700;color:var(--head)}
+.tbl .row{display:flex;justify-content:space-between;gap:2mm;padding:.34em 0;border-bottom:.18mm solid color-mix(in srgb,var(--rule) 55%,transparent)}
+.tbl .row b{white-space:nowrap}
+.barcode{margin-top:${A(7)}mm;align-self:flex-start;width:${A(4) * 1.6}mm;height:${A(5)}mm;border:.25mm dashed var(--rule);display:flex;align-items:center;justify-content:center;font-size:1.62mm;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
+.legal{font-size:1.85mm;line-height:1.42;border-top:.3mm solid var(--rule);padding-top:${A(8)}mm;margin-top:${A(8)}mm}
+.legal p{margin-bottom:.32em}
+.lot{display:flex;gap:1.6mm;margin:.6em 0 .7em}
+.lot span{flex:1;height:${A(6)}mm;border:.3mm solid var(--head);border-radius:.8mm;padding:.5mm 1mm;font-size:1.62mm;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--head)}
+.mfr,.hot{font-size:1.75mm}
+/* mặt trước */
+.front{position:relative;width:${FRONT}mm;height:100%;background:${c.bg};color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;padding:${BLEED + A(6)}mm ${A(6)}mm ${BLEED + A(5)}mm;overflow:hidden}
+${KIEU === 'ghibli' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .3 0 0 0 .55 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
+.side{position:relative}.side>*{position:relative;z-index:1}` : ''}
+.front::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 64%,${c.light ? 'rgba(184,146,74,.10)' : 'rgba(255,255,255,.07)'},transparent 70%);pointer-events:none}
+.frame{position:absolute;left:${A(7)}mm;right:${A(7)}mm;top:${BLEED + A(6)}mm;bottom:${BLEED + A(6)}mm;border:.3mm solid var(--gold);outline:.15mm solid var(--gold);outline-offset:-1mm;opacity:.85;pointer-events:none}
+.top{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:1.2mm;margin-top:${A(8)}mm}
+.logo{width:${A(5) * 1.15}mm;height:${A(5) * 1.15}mm;filter:drop-shadow(0 .5mm .8mm rgba(0,0,0,.35))}
+.logo svg{width:100%;height:100%}
+.cert{display:flex;align-items:center;gap:1.4mm;font-size:1.62mm;font-weight:600;letter-spacing:.14em;color:var(--sub)}
+.cert .dot{width:.8mm;height:.8mm;border-radius:50%;background:var(--gold)}
+.cert .cr{display:inline-flex;align-items:center;gap:.7mm}.cert .cr svg{width:2.4mm;height:2.4mm;color:var(--gold)}
+.cat{position:relative;z-index:2;display:flex;align-items:center;gap:1.6mm;margin-top:${A(7)}mm;font-size:1.85mm;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.cat i{width:${A(6)}mm;height:.25mm;background:var(--gold)}
+.name{position:relative;z-index:2;font-family:${nameFont};font-weight:700;font-size:var(--nfs,10mm);line-height:.98;letter-spacing:${c.serif ? '.01em' : '-.01em'};margin-top:${A(8)}mm;max-width:100%;color:var(--ink);${c.light ? '' : 'text-shadow:0 .4mm 1.2mm rgba(0,0,0,.35);'}}
+.active{position:relative;z-index:2;margin-top:${A(7)}mm;padding:.9mm ${A(7)}mm;border:.25mm solid var(--gold);border-radius:5mm;font-size:2.1mm;font-weight:600;color:var(--gold);white-space:nowrap}
+.tom{position:relative;z-index:1;flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;margin:${A(8)}mm -${A(7)}mm ${A(8)}mm;}
+.tom::before{content:'';position:absolute;left:10%;right:10%;top:10%;bottom:4%;border-radius:50%;background:radial-gradient(closest-side,${c.light ? 'rgba(184,146,74,.14)' : 'rgba(255,236,190,.10)'},transparent);z-index:-1}
+.tom .art{height:100%;aspect-ratio:1600/1198;max-width:${FRONT - 2 * A(6)}mm;-webkit-mask:url(${TOM_MASK}) center/contain no-repeat;mask:url(${TOM_MASK}) center/contain no-repeat;background:${c.light ? 'linear-gradient(135deg,#7d0f1f 0%,#b5283a 38.2%,#7d0f1f 61.8%,#5a0915 100%)' : 'linear-gradient(135deg,#f7e7b0 0%,#c9a24e 30%,#fff3c8 47%,#b08a3e 61.8%,#e8cd84 82%,#a98436 100%)'}}
+.bottom{position:relative;z-index:2;width:100%;margin-top:auto}
+.icons{position:relative;z-index:2;margin:auto 0;display:flex;align-items:center;gap:${A(7)}mm}
+.ic{display:flex;flex-direction:column;align-items:center;gap:1.4mm}
+.ic i{width:${A(5) * 1.15}mm;height:${A(5) * 1.15}mm;border-radius:50%;border:.3mm solid var(--gold);display:flex;align-items:center;justify-content:center;color:var(--gold);box-shadow:inset 0 0 0 .8mm transparent,inset 0 0 0 .95mm color-mix(in srgb,var(--gold) 35%,transparent)}
+.ic i svg{width:58%;height:58%}
+.ic span{font-size:1.62mm;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.icons .sep{width:.25mm;height:${A(6)}mm;background:linear-gradient(transparent,var(--gold),transparent);opacity:.7;margin-bottom:${A(7)}mm}
+.foot:has(.vol:only-child){justify-content:center}
+.foot{width:100%;display:flex;align-items:flex-end;justify-content:space-between;padding:0 ${A(8)}mm}
+.use{font-size:1.95mm;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:1.1mm 2.2mm;border-radius:1mm;background:var(--gold);color:${c.light ? '#fff' : '#1b130c'}}
+.vol{display:flex;align-items:baseline;gap:1.2mm;line-height:1}
+.vol small{font-size:1.62mm;letter-spacing:.08em;color:var(--sub)}
+.vol b{font-family:${nameFont};font-size:${A(6)}mm;font-weight:700;color:var(--ink)}
+.name,.vol b{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+.legal .k{white-space:nowrap}
+.only{text-align:center;margin-top:${A(8)}mm;font-size:1.62mm;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}`;
+}
+
+function html(p, c) {
+  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${esc(p.ten)} – ${esc(c.ten)}</title><style>${css(c)}</style></head>
+<body><div class="sheet">${left(p)}${front(p, c)}${right(p)}${bands(c, 't')}${bands(c, 'b')}</div>
+<script>
+window.__doFit=()=>{
+// Tên sản phẩm: to nhất có thể mà vừa bề ngang mặt trước (tối đa 2 dòng).
+const n=document.querySelector('.name');let f=${(A(5) * (ICONS ? 1.2 : 0.9)).toFixed(2)};n.style.setProperty('--nfs',f+'mm');
+while((n.scrollWidth>n.clientWidth+1||n.getBoundingClientRect().height>${(A(4) * 1.5).toFixed(2)}*3.78)&&f>5){f-=0.2;n.style.setProperty('--nfs',f+'mm')}
+// Chữ mặt bên: lớn nhất có thể mà không tràn, không nhỏ hơn 1,62 mm (~4,6 pt).
+const res=[];for(const el of document.querySelectorAll('.fit')){let s=2.45;el.style.setProperty('--fs',s+'mm');while(el.scrollHeight>el.clientHeight+1&&s>1.62){s-=0.05;el.style.setProperty('--fs',s+'mm')}res.push({s:+s.toFixed(2),over:el.scrollHeight>el.clientHeight+1})}
+return {name:+f.toFixed(1),side:res};};
+document.fonts.ready.then(()=>{window.__fit=window.__doFit()});
+</script></body></html>`;
+}
+
+(async () => {
+  const { chromium } = require('playwright');
+  fs.mkdirSync(OUT, { recursive: true });
+  const only = opt('--chi');
+  const list = Object.entries(SET).filter(([k]) => !only || only.split(',').includes(k));
+  const browser = await chromium.launch();
+  let bad = 0;
+  for (const [code, c] of list) {
+    const p = data.san_pham.find((x) => x.slug === c.slug);
+    const base = path.join(OUT, `${code}-${p.slug}`);
+    fs.writeFileSync(base + '.html', html(p, c));
+    const mm = 96 / 25.4;
+    const page = await browser.newPage({ viewport: { width: Math.round((W + 2 * BLEED) * mm), height: Math.round((H + 2 * BLEED) * mm) }, deviceScaleFactor: 300 / 96 });
+    await page.goto(pathToFileURL(base + '.html').href);
+    await page.evaluate(() => document.fonts.ready);
+    const fit = await page.evaluate(() => window.__doFit());
+    await page.pdf({ path: base + '.pdf', preferCSSPageSize: true, printBackground: true });
+    await page.evaluate(() => document.body.classList.add('trim'));
+    await page.setViewportSize({ width: Math.round(W * mm), height: Math.round(H * mm) });
+    await page.screenshot({ path: base + '.png', clip: { x: 0, y: 0, width: Math.round(W * mm), height: Math.round(H * mm) } });
+    await page.close();
+    const over = fit.side.some((s) => s.over);
+    if (over) bad++;
+    console.log(`${over ? 'TRÀN' : 'ok  '} ${code} ${c.ten.padEnd(16)} ${p.ten.padEnd(14)} tên ${fit.name} mm · chữ bên ${fit.side.map((s) => s.s).join(' / ')} mm`);
+  }
+  await browser.close();
+  console.log(`${list.length} nhãn, ${bad} lỗi → ${path.relative(process.cwd(), OUT)}/`);
+})();

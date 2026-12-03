@@ -61,3 +61,9 @@ Catalogue lấy ảnh 3D trong `out/nhuong/3d/` (dựng bằng `noben3d.js` cho 
 ## File in sửa được
 
 Mọi file in là PDF vector, chữ còn là chữ (phông Be Vietnam Pro nhúng sẵn), mở và sửa được bằng Illustrator, CorelDRAW, Affinity, Inkscape. Cạnh mỗi PDF có file `.html` cùng tên: mở bằng trình duyệt, sửa chữ rồi in ra PDF. Sửa lâu dài thì sửa dữ liệu rồi chạy lại `lam-lai.sh`.
+
+## Bộ "Sang" (5 concept mới, 03/12/2026)
+
+`node sang/build.js` (hoặc `--chi s1`): 5 nhãn chai 1 lít giữ chất nhãn Noben đang bán (logo thoi, con tôm, tên to, sọc viền) nhưng nền đậm + nhũ vàng. s1 Đỏ Vang Ép Kim (SUPER AQUA 80), s2 Xanh Hoàng Gia (HEPALIVER-FS), s3 Trắng Ngọc Trai (AMINOVIT), s4 Ngọc Lục Bảo (AQUA BIOTIC), s5 Đen Vàng Kim (BEN IQ). Đổi sản phẩm cho một concept: sửa `slug` trong `CONCEPTS`. Hình tôm khắc nét kiểu ép kim (Gemini Neon, gốc `sang/anh-tom-gemini/tom-khac-goc.png`) → mặt nạ `sang/anh-tom/tom-khac-mask.png`, tô nhũ vàng bằng CSS; ảnh tôm chụp thật bị chê "nhìn ghê", không dùng, tách nền bằng `node sang/tach-nen.mjs` → `sang/anh-tom/tom-<the|su>-cat.png`; chọn con tôm cho từng concept ở trường `tom`. (`sang/tom.js` là con tôm nét vẽ cũ, không dùng nữa.) Ra `sang/out/` (PDF tràn lề 3 mm, PNG đúng khổ, HTML sửa chữ); ảnh 3D: `node noben3d.js --labels sang/out/s1-….png,… --shot line`.
+
+Biến thể (03/12): `node sang/build.js --kieu icon` → `sang/out-icon/` (bỏ hình tôm lớn, thay bằng 3 biểu tượng nhỏ Tôm · Cá · cách dùng, tên to hơn); `--kieu ghibli` → `sang/out-ghibli/` (bố cục biểu tượng + bảng màu 60-30-10 kiểu Ghibli: 60% giấy kem mặt bên, 30% màu thiên nhiên mặt trước, 10% màu nhấn; hạt giấy vẽ tay nhẹ). Bảng màu ở `GHIBLI` trong `sang/build.js`.
