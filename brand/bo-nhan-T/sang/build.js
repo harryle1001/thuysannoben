@@ -16,12 +16,13 @@ const DIR = __dirname;
 const KIEU = (process.argv.includes('--kieu') ? process.argv[process.argv.indexOf('--kieu') + 1] : 'khac');
 // --kieu ghibli: bố cục biểu tượng + bảng màu 60-30-10 kiểu phim Ghibli → sang/out-ghibli/
 const ICONS = KIEU === 'icon' || KIEU === 'ghibli' || KIEU === 'ghibli2' || KIEU === 'chuan';
-const OUT = path.join(DIR, { icon: 'out-icon', ghibli: 'out-ghibli', ghibli2: 'out-ghibli2', chuan: 'out-chuan' }[KIEU] || 'out');
+const OUT = process.env.OUT_DIR ? path.resolve(process.env.OUT_DIR) : path.join(DIR, { icon: 'out-icon', ghibli: 'out-ghibli', ghibli2: 'out-ghibli2', chuan: 'out-chuan' }[KIEU] || 'out');
 const args = process.argv.slice(2);
 const opt = (f) => { const i = args.indexOf(f); return i > -1 ? args[i + 1] : null; };
 
 const PHI = 1.61803;
-const H = 100, FRONT = +(H / PHI).toFixed(1), SIDE = 50, W = FRONT + 2 * SIDE, BLEED = 3; // 61,8 + 2 × 50 = 161,8 mm
+// Khổ nhãn (mm): mặc định chai 1 lít 61,8 + 2 × 50 = 161,8 × 100; chai 500 ml: LABEL_H=80 SIDE_W=55; túi: FRONT_W theo khổ túi (tui.js truyền vào).
+const H = +process.env.LABEL_H || 100, FRONT = +process.env.FRONT_W || +(H / PHI).toFixed(1), SIDE = +process.env.SIDE_W || 50, W = +(FRONT + 2 * SIDE).toFixed(1), BLEED = 3;
 const A = (k) => +(H / PHI ** k).toFixed(2); // bậc φ: A(4)=14,59 · A(5)=9,02 · A(6)=5,57 · A(7)=3,44 · A(8)=2,13
 
 const data = JSON.parse(fs.readFileSync(path.join(DIR, '..', 'nhan', 'san-pham-son-ha.json'), 'utf8'));
@@ -67,6 +68,23 @@ const GHIBLI = {
     side: '#f3efe5', head: '#1b2847', text: '#22242c', rule: '#f4d35e', band: ['#2b3d63', '#f4d35e', '#2b3d63'] },
 };
 // --kieu chuan: bộ chuẩn đồng bộ theo mẫu SUPER AQUA 80 — cùng bố cục, chữ serif, 3 con tem có biểu tượng; chỉ khác màu.
+// Bộ chuẩn 19 sản phẩm: màu 60-30-10 theo nhóm sản phẩm (cùng nhóm cùng màu); 5 mẫu đã duyệt giữ màu riêng.
+const gp = (ten, sec, hi, lo, head, side, gold = '#f2c14e', ink = '#fbf5e4', sub = '#eef0e2', text = '#25231d', rule = gold) =>
+  ({ ten, bg: gb(sec, hi, lo), ink, gold, sub, side, head, text, rule, band: [sec, gold, sec] });
+const PAL = {
+  ...Object.fromEntries(Object.entries(GHIBLI).map(([k, v]) => [k, v])),
+  'ao-sen': gp('Ao Sen', '#3f8a86', '#5aa6a1', '#2a6663', '#2a6663', '#eef3ee'),
+  'da-nui': gp('Đá Núi', '#5b6b7a', '#76879a', '#3f4c59', '#3f4c59', '#f1f1eb'),
+  'suong-som': gp('Sương Sớm', '#3d7b8f', '#5a98ac', '#285968', '#285968', '#eff3f2'),
+  'co-lau': gp('Cỏ Lau', '#6f7a3a', '#8a9650', '#4f5828', '#4f5828', '#f4f1e2'),
+  'dat-nau': gp('Đất Nâu', '#8a5a3c', '#a8754f', '#653f28', '#653f28', '#f6efe3'),
+  'cam-chin': gp('Cam Chín', '#c47628', '#da9244', '#99581a', '#99581a', '#f8efe0', '#ffe39a', undefined, undefined, undefined, '#c9962a'),
+  'lua-chin': gp('Lúa Chín', '#9c7f2a', '#b89a40', '#735d1c', '#735d1c', '#f7f1df', '#fff0b8', undefined, undefined, undefined, '#b8862a'),
+  'man-chin': gp('Mận Chín', '#7d3f5e', '#9a5878', '#5a2a42', '#5a2a42', '#f6eef0'),
+};
+const PAL_SP = { 'super-aqua-80': 's1', 'hepaliver-fs': 's2', 'aminovit': 's3', 'aqua-biotic': 's4', 'ben-iq': 's5' };
+const PAL_LOAI = { 'sat-trung': 's5', gan: 's2', 'dinh-duong': 's3', 'loi-khuan': 's4', 'xu-ly-tao': 'ao-sen', 'kim-loai': 'da-nui', 'vi-sinh': 'suong-som', 'khi-doc': 'co-lau', khoang: 'dat-nau', vitamin: 'cam-chin', men: 'lua-chin', acid: 'man-chin' };
+const palOf = (p) => PAL[PAL_SP[p.slug] || PAL_LOAI[p.loai] || 's5'];
 const SET = KIEU === 'chuan' ? Object.fromEntries(Object.entries(GHIBLI).map(([k, v]) => [k, { ...v, ic: 'tem', serif: true }])) : KIEU.startsWith('ghibli') ? GHIBLI : CONCEPTS;
 // Biểu tượng nét mảnh (khung 24), cùng bộ với nhãn mẫu T.
 const IC = {
@@ -100,7 +118,7 @@ function iconBlock(p, c) {
   return `<div class="icons">${items.map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('<b class="sep"></b>')}</div>`;
 }
 const icSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Đạm · acid amin', 'loi-khuan': 'Lợi khuẩn tiêu hóa' };
+const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Đạm · acid amin', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'vi-sinh': 'Vi sinh xử lý nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất', 'xu-ly-tao': 'Xử lý tảo', 'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin tổng hợp', men: 'Men tiêu hóa', acid: 'Acid hữu cơ' };
 const CACH = { 'tat-ao': 'Tạt ao', 'tron-an': 'Trộn ăn' };
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -140,7 +158,7 @@ function front(p, c) {
   </div>
   <div class="cat"><i></i><span>${esc(LOAI[p.loai] || '')}</span><i></i></div>
   <h1 class="name">${name}</h1>
-  <div class="active">${rich(active)}</div>
+  <div class="active${active.length > 26 ? ' dai' : ''}">${rich(active)}</div>
   ${ICONS ? iconBlock(p, c) : '<div class="tom"><div class="art"></div></div>'}
   <div class="bottom">
     <div class="foot">
@@ -152,26 +170,35 @@ function front(p, c) {
 </section>`;
 }
 
-const cau = (x) => { let t = String(x).trim().replace(/\.{3,}/g, '…'); if (!/[.…:!?]$/.test(t)) t += '.'; return t; };
+const cau = (x) => { let t = String(x).trim().replace(/\.{3,}/g, '…').replace(/\s*[,;]+\s*\.?$/, '.').replace(/\.\s*,/g, '.').replace(/,\s*\./g, '.').replace(/(^|[^.])\.\.(?!\.)/g, '$1.'); if (!/[.…:!?]$/.test(t)) t += '.'; return t; };
+// Địa chỉ trên nhãn luôn kết thúc bằng "Việt Nam".
+const vn = (d) => (/việt nam\s*$/i.test(d) ? d : `${String(d).trim().replace(/[,.]\s*$/, '')}, Việt Nam`);
+// Dòng "lưu ý" (Lưu ý, ngưng trước thu hoạch, thời hạn sử dụng, lắc đều, ủ sục khí…) tách sang mục Lưu ý ở mặt trái.
+const LUU_Y = /^(lưu ý|ngưng sử dụng|thời hạn sử dụng|lắc đều|lắc kỹ|có thể ủ|không sử dụng)/i;
+const hdsd = (p) => p.huong_dan.filter((x) => !/tránh xa trẻ em|tầm tay trẻ em/i.test(x));
+const luuY = (p) => hdsd(p).filter((x) => LUU_Y.test(x.trim())).map((x) => x.trim().replace(/^lưu ý\s*:\s*/i, ''));
 function left(p) {
-  const rows = p.thanh_phan.map((t) => { const m = t.split(/:\s*(?=[^:]*$)/); return m.length > 1 ? `<div class="row"><span>${rich(m[0])}</span><b>${rich(m[1])}</b></div>` : `<div class="row one"><span>${rich(t)}</span></div>`; }).join('');
+  const rows = p.thanh_phan.map((t) => t.replace(/1 lit/g, '1 lít')).map((t) => { const m = t.split(/:\s*(?=[^:]*$)/); return m.length > 1 ? `<div class="row"><span>${rich(m[0])}</span><b>${rich(m[1])}</b></div>` : `<div class="row one"><span>${rich(t)}</span></div>`; }).join('');
   return `<section class="side left"><div class="fit">
   <h2>Công dụng</h2><ul>${p.cong_dung.map((s) => `<li>${lead(cau(s))}</li>`).join('')}</ul>
   <h2>Thành phần <em>(trong ${p.dang === 'chai' ? '1 lít' : '1 kg'})</em></h2><div class="tbl">${rows}</div>
-  <h2>Bảo quản</h2><p>${esc(p.bao_quan)}</p>
-  </div></section>`;
+  ${luuY(p).length ? `<h2>Lưu ý</h2><ul>${luuY(p).map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ul>` : ''}
+  <h2>Bảo quản</h2><p>${esc(cau(String(p.bao_quan).replace(/\s*Để xa tầm tay trẻ em\.?/i, '')))}</p>
+  <p class="cb"><b>Cảnh báo:</b> Đậy kín sản phẩm sau khi sử dụng. Để xa tầm tay trẻ em.</p>
+  </div><p class="only-sau">Chỉ dùng trong nuôi trồng thủy sản</p></section>`;
 }
 
 function right(p) {
   const sx = data.san_xuat;
   return `<section class="side right"><div class="fit">
-  <h2>Hướng dẫn sử dụng</h2><ol>${p.huong_dan.map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ol>
+  <h2>Hướng dẫn sử dụng</h2><ol>${hdsd(p).filter((x) => !LUU_Y.test(x.trim())).map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ol>
   </div><div class="legal">
-  <p class="row ma"><span class="k"><b>Mã số:</b> ${esc(p.ma_so)}</span><span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span></p>
+  <p class="row ma"><span class="k"><b>Mã số tiếp nhận:</b> ${esc(p.ma_so)}</span><span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span></p>
   <div class="rule"></div>
   <p class="row"><span class="k"><b>HSD:</b> ${esc(p.hsd)}</span><span class="k"><b>Quy cách:</b> ${esc(p.quy_cach)}</span></p>
-  <p class="mfr"><b>Sản xuất tại Việt Nam bởi:</b> <span class="k">${esc(sx.ten)}</span> – ${esc(sx.dia_chi)}</p>
-  <p class="row hot"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span><span class="k">${esc(data.phan_phoi.web)}</span></p>
+  <p class="mfr"><b>Sản phẩm của:</b> <span class="k">${esc(sx.ten)}</span><br>${esc(vn(sx.dia_chi))}</p>
+  <p class="mfr"><b>Sản xuất tại:</b> ${esc(vn(sx.dia_chi))}</p>
+  <p class="row hot"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span><span class="k"><b>Website:</b> ${esc(data.phan_phoi.web)}</span></p>
   <div class="lotlines"><p><b>Số lô:</b></p><p><b>NSX:</b></p><p><b>HSD:</b></p></div>
   </div></section>`;
 }
@@ -193,7 +220,7 @@ body.trim{width:${W}mm;height:${H}mm}
 /* mặt bên */
 .side{position:relative;width:${SIDE + BLEED}mm;height:100%;padding:${BLEED + A(6)}mm ${A(7)}mm ${BLEED + A(6)}mm;display:flex;flex-direction:column;background:var(--side)}
 .side.left{padding-left:${BLEED + A(6) - 1}mm}.side.right{padding-right:${BLEED + A(6) - 1}mm}
-.fit{flex:1;overflow:hidden;font-size:var(--fs,2.1mm);line-height:1.42}
+.fit{flex:1;overflow:hidden;font-size:var(--fs,2.1mm);line-height:1.42;padding-top:.45em}
 h2{font-family:BVP;font-weight:700;font-size:1.08em;letter-spacing:.14em;text-transform:uppercase;color:var(--head);margin:.95em 0 .5em;display:flex;align-items:center;gap:1.6mm}
 h2:first-child{margin-top:0}
 h2::after{content:'';flex:1;height:.22mm;background:linear-gradient(90deg,var(--rule),transparent)}
@@ -213,11 +240,13 @@ b{font-weight:700;color:var(--head)}
 .legal .rule{height:.3mm;background:var(--rule);margin:.2em 0 .55em}
 .lotlines{margin-top:${A(8)}mm;display:flex;flex-direction:column;gap:.9mm}
 .lotlines p{display:flex;align-items:flex-end;gap:1.2mm;margin:0}
-.lotlines p::after{content:'';flex:1;border-bottom:.2mm dotted var(--text);transform:translateY(-.5mm)}
+
 .legal p{margin-bottom:.32em}
 .lot{display:flex;gap:1.6mm;margin:.6em 0 .7em}
 .lot span{flex:1;height:${A(6)}mm;border:.3mm solid var(--head);border-radius:.8mm;padding:.5mm 1mm;font-size:1.62mm;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--head)}
 .mfr,.hot{font-size:1.75mm}
+.only-sau{text-wrap:balance;margin-top:${A(8)}mm;padding-top:${A(8)}mm;border-top:.3mm solid var(--rule);font-size:1.95mm;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text);line-height:1.5}
+.cb{margin-top:.6em}
 /* mặt trước */
 .front{position:relative;width:${FRONT}mm;height:100%;background:${c.bg};color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;padding:${BLEED + A(6)}mm ${A(6)}mm ${BLEED + A(5)}mm;overflow:hidden}
 ${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .3 0 0 0 .55 0'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>")}
@@ -233,7 +262,8 @@ ${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{co
 .cat{position:relative;z-index:2;display:flex;align-items:center;gap:1.6mm;margin-top:${A(7)}mm;font-size:1.85mm;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
 .cat i{width:${A(6)}mm;height:.25mm;background:var(--gold)}
 .name{position:relative;z-index:2;font-family:${nameFont};font-weight:700;font-size:var(--nfs,10mm);line-height:.98;letter-spacing:${c.serif ? '.01em' : '-.01em'};margin-top:${A(8)}mm;max-width:100%;color:var(--ink);${c.light ? '' : 'text-shadow:0 .4mm 1.2mm rgba(0,0,0,.35);'}}
-.active{position:relative;z-index:2;margin-top:${A(7)}mm;padding:.9mm ${A(7)}mm;border:.25mm solid var(--gold);border-radius:5mm;font-size:2.1mm;font-weight:600;color:var(--gold);white-space:nowrap}
+.active{position:relative;z-index:2;margin-top:${A(7)}mm;padding:.9mm ${A(7)}mm;border:.25mm solid var(--gold);border-radius:5mm;font-size:2.1mm;font-weight:600;color:var(--gold);white-space:nowrap;max-width:${FRONT - 2 * A(6)}mm;line-height:1.3}
+.active.dai{white-space:normal;text-wrap:balance;font-size:1.85mm;border-radius:2.6mm}
 .tom{position:relative;z-index:1;flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;margin:${A(8)}mm -${A(7)}mm ${A(8)}mm;}
 .tom::before{content:'';position:absolute;left:10%;right:10%;top:10%;bottom:4%;border-radius:50%;background:radial-gradient(closest-side,${c.light ? 'rgba(184,146,74,.14)' : 'rgba(255,236,190,.10)'},transparent);z-index:-1}
 .tom .art{height:100%;aspect-ratio:1600/1198;max-width:${FRONT - 2 * A(6)}mm;-webkit-mask:url(${TOM_MASK}) center/contain no-repeat;mask:url(${TOM_MASK}) center/contain no-repeat;background:${c.light ? 'linear-gradient(135deg,#7d0f1f 0%,#b5283a 38.2%,#7d0f1f 61.8%,#5a0915 100%)' : 'linear-gradient(135deg,#f7e7b0 0%,#c9a24e 30%,#fff3c8 47%,#b08a3e 61.8%,#e8cd84 82%,#a98436 100%)'}}
@@ -250,18 +280,18 @@ ${KIEU === 'chuan' ? `/* 60-30-10: sọc trên dưới mỏng 1 bậc φ (2,13 m
 .band i:nth-child(1){flex:${PHI}}.band i:nth-child(2){background:var(--side)!important;flex:.35}.band i:nth-child(3){background:var(--gold)!important;flex:1}
 h2{color:var(--text)!important}
 .side b{color:var(--text)!important}
-ol li::before{background:transparent!important;box-shadow:inset 0 0 0 .25mm var(--gold);color:var(--text)!important}
+ol li::before{background:transparent!important;box-shadow:inset 0 0 0 .25mm var(--rule);color:var(--text)!important}
 .lot span{border-color:var(--rule)!important;color:var(--text)!important}
 .front{border-left:${A(6)}mm solid var(--gold);border-right:${A(6)}mm solid var(--gold);padding-left:${A(7)}mm;padding-right:${A(7)}mm}
 .frame{left:${A(8)}mm;right:${A(8)}mm}
 .ic-tem{gap:${A(7)}mm}.ic-tem .ic i{width:${A(5) * 1.08}mm!important;height:${A(5) * 1.08}mm!important}
-.only{letter-spacing:.12em!important;white-space:nowrap}
+.only{letter-spacing:.12em!important;white-space:${FRONT >= 58 ? 'nowrap' : 'normal'};text-wrap:balance}
 .ic span{letter-spacing:.14em}` : ''}
 :root{--sec:${(c.bg.match(/#[0-9a-f]{6}/gi) || ['#000', '#000'])[1]};--hole:var(--sec)}
 .ic-tem .tem-bg circle{stroke:var(--sec)}
 /* tem răng cưa đặc */
 .ic-tem{gap:${A(6)}mm}
-${KIEU === 'chuan' ? `.ic-tem{position:absolute;left:0;right:0;top:${BLEED + 62}mm;margin:0;justify-content:center}` : ''}
+${KIEU === 'chuan' ? `.ic-tem{position:absolute;left:0;right:0;top:${BLEED + H * 0.62}mm;margin:0;justify-content:center}` : ''}
 .ic-tem .ic i{position:relative;width:${A(5) * 1.3}mm;height:${A(5) * 1.3}mm;border:0;box-shadow:none;color:var(--gold)}
 .ic-tem .tem-bg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-8deg)}
 .ic-tem .ic i b{position:absolute;inset:19%;background:var(--sec);-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
@@ -307,7 +337,7 @@ ${KIEU === 'chuan' ? `.ic-tem{position:absolute;left:0;right:0;top:${BLEED + 62}
 
 function html(p, c) {
   return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${esc(p.ten)} – ${esc(c.ten)}</title><style>${css(c)}</style></head>
-<body><div class="sheet">${left(p)}${front(p, c)}${right(p)}${bands(c, 't')}${bands(c, 'b')}</div>
+<body><div class="sheet bleed">${left(p)}${front(p, c)}${right(p)}${bands(c, 't')}${bands(c, 'b')}</div>
 <script>
 window.__doFit=()=>{
 // Tên sản phẩm: to nhất có thể mà vừa bề ngang mặt trước (tối đa 2 dòng).
@@ -315,7 +345,8 @@ const n=document.querySelector('.name');let f=${(A(5) * (ICONS ? 1.2 : 0.9)).toF
 while((n.scrollWidth>n.clientWidth+1||n.getBoundingClientRect().height>${(A(4) * 1.5).toFixed(2)}*3.78)&&f>5){f-=0.2;n.style.setProperty('--nfs',f+'mm')}
 // Chữ mặt bên: lớn nhất có thể mà không tràn, không nhỏ hơn 1,62 mm (~4,6 pt).
 const res=[];for(const el of document.querySelectorAll('.fit')){let s=2.45;el.style.setProperty('--fs',s+'mm');while(el.scrollHeight>el.clientHeight+1&&s>1.62){s-=0.05;el.style.setProperty('--fs',s+'mm')}res.push({s:+s.toFixed(2),over:el.scrollHeight>el.clientHeight+1})}
-return {name:+f.toFixed(1),side:res};};
+const act=document.querySelector('.active'),tem=document.querySelector('.ic-tem');if(act&&tem){const gap=()=>tem.getBoundingClientRect().top-act.getBoundingClientRect().bottom;while(gap()<2*3.78&&f>4){f-=0.2;n.style.setProperty('--nfs',f+'mm')}res.gapTem=+(gap()/3.78).toFixed(1)}
+return {name:+f.toFixed(1),side:res,gap:res.gapTem};};
 document.fonts.ready.then(()=>{window.__fit=window.__doFit()});
 </script></body></html>`;
 }
@@ -324,15 +355,18 @@ document.fonts.ready.then(()=>{window.__fit=window.__doFit()});
   const { chromium } = require('playwright');
   fs.mkdirSync(OUT, { recursive: true });
   const only = opt('--chi');
-  const list = Object.entries(SET).filter(([k]) => !only || only.split(',').includes(k));
+  const list = KIEU === 'chuan'
+    ? data.san_pham.filter((p) => !only || only.split(',').includes(p.slug)).map((p) => [p.slug, { ...palOf(p), ic: 'tem', serif: true, slug: p.slug }])
+    : Object.entries(SET).filter(([k]) => !only || only.split(',').includes(k));
+  if (KIEU === 'chuan') fs.writeFileSync(path.join(OUT, 'mau.json'), JSON.stringify(Object.fromEntries(list.map(([k, c]) => [k, (c.bg.match(/#[0-9a-f]{6}/gi) || [])[1]])), null, 1));
   const browser = await chromium.launch();
   let bad = 0;
   for (const [code, c] of list) {
     const p = data.san_pham.find((x) => x.slug === c.slug);
-    const base = path.join(OUT, `${code}-${p.slug}`);
+    const base = path.join(OUT, KIEU === 'chuan' ? (process.env.TUI_COMPAT ? `${p.slug}-concept-t` : p.slug) : `${code}-${p.slug}`);
     fs.writeFileSync(base + '.html', html(p, c));
     const mm = 96 / 25.4;
-    const page = await browser.newPage({ viewport: { width: Math.round((W + 2 * BLEED) * mm), height: Math.round((H + 2 * BLEED) * mm) }, deviceScaleFactor: 300 / 96 });
+    const page = await browser.newPage({ viewport: { width: Math.round((W + 2 * BLEED) * mm), height: Math.round((H + 2 * BLEED) * mm) }, deviceScaleFactor: (+process.env.DPI || 300) / 96 });
     await page.goto(pathToFileURL(base + '.html').href);
     await page.evaluate(() => document.fonts.ready);
     const fit = await page.evaluate(() => window.__doFit());
@@ -343,7 +377,7 @@ document.fonts.ready.then(()=>{window.__fit=window.__doFit()});
     await page.close();
     const over = fit.side.some((s) => s.over);
     if (over) bad++;
-    console.log(`${over ? 'TRÀN' : 'ok  '} ${code} ${c.ten.padEnd(16)} ${p.ten.padEnd(14)} tên ${fit.name} mm · chữ bên ${fit.side.map((s) => s.s).join(' / ')} mm`);
+    console.log(`${over ? 'TRÀN' : 'ok  '} ${code} ${c.ten.padEnd(16)} ${p.ten.padEnd(14)} tên ${fit.name} mm · hở tem ${fit.gap ?? '-'} mm · chữ bên ${fit.side.map((s) => s.s).join(' / ')} mm`);
   }
   await browser.close();
   console.log(`${list.length} nhãn, ${bad} lỗi → ${path.relative(process.cwd(), OUT)}/`);

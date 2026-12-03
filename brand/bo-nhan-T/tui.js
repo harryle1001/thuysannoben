@@ -12,6 +12,7 @@ const data = JSON.parse(fs.readFileSync(DATA, 'utf8')).san_pham.filter((p) => p.
 const KT = JSON.parse(fs.readFileSync(path.join(D, 'kich-thuoc.json'), 'utf8'));
 const src = fs.readFileSync(path.join(N, 'build.js'), 'utf8');
 const grab = (a, b) => { const i = src.indexOf(a); return src.slice(i, src.indexOf(b, i) + b.length); };
+const MAUSP = process.env.MAU_JSON ? JSON.parse(fs.readFileSync(path.resolve(process.env.MAU_JSON), 'utf8')) : {}; // màu theo sản phẩm (bộ nhãn khác)
 const MAU = new Function(`${grab('const MAU_LOAI = {', '\n};')}\nreturn MAU_LOAI;`)();
 const LOAI = new Function(`${grab('const LOAI = {', '\n};')}\nreturn LOAI;`)();
 const NB_LOGO = fs.readFileSync(path.join(D, '..', '..', 'public', 'images', 'brand', 'logo-noben.svg'), 'utf8');
@@ -27,7 +28,7 @@ const groups = {};
 for (const p of data) { const d = dims(p); (groups[d.FW] = groups[d.FW] || []).push(p.slug); }
 const labDir = (fw) => path.join(OUT, '..', `nhan-tui-${fw}`);
 for (const [fw, slugs] of Object.entries(groups)) {
-  execFileSync('node', [path.join(N, 'build.js'), '--chi', slugs.join(','), '--concept', 't'], { stdio: 'ignore', env: { ...process.env, DATA, LABEL_H: '100', FRONT_W: fw, SIDE_W: '50', OUT_DIR: labDir(fw), DPI: process.env.DPI || '600' } });
+  execFileSync('node', process.env.BUILDER ? [path.resolve(process.env.BUILDER), '--chi', slugs.join(','), ...(process.env.BUILDER_ARGS || '').split(' ').filter(Boolean)] : [path.join(N, 'build.js'), '--chi', slugs.join(','), '--concept', 't'], { stdio: 'ignore', env: { ...process.env, DATA, LABEL_H: '100', FRONT_W: fw, SIDE_W: '50', OUT_DIR: labDir(fw), DPI: process.env.DPI || '600' } });
 }
 const sealCss = (col, d) => { const u = d.SEAL / 18; return `
 .seal{position:absolute;left:0;right:0;top:0;height:${d.SEAL}mm;background:${col}}
@@ -42,17 +43,18 @@ const seal = '<div class="seal"><div class="rib"></div></div><div class="tear"><
 (async () => {
   const b = await chromium.launch();
   for (const p of data) {
-    const d = dims(p), col = MAU[p.loai] || '#0c2a63', pxmm = 3000 / d.H, u = d.SEAL / 18;
+    const d = dims(p), col = MAUSP[p.slug] || MAU[p.loai] || '#0c2a63', pxmm = 3000 / d.H, u = d.SEAL / 18;
+    const ink = process.env.MAU_JSON ? col : '#0c2a63', nen = process.env.MAU_JSON ? '#f6f1e6' : '#fff'; // bộ nhãn chuẩn: tiêu đề màu sản phẩm, nền giấy kem
     const page = await b.newPage({ viewport: { width: Math.round(d.W * pxmm), height: 3000 } });
     const lab = `data:image/png;base64,${fs.readFileSync(path.join(labDir(d.FW), `${p.slug}-concept-t.png`)).toString('base64')}`;
     const LW = 100 + d.FW; // bề ngang nhãn (mm nhãn): 50 | FW | 50
-    const base = `*{margin:0;box-sizing:border-box}body{width:${d.W}mm;height:${d.H}mm;position:relative;background:#fff;font-family:BVP;color:#0c2a63;overflow:hidden;zoom:${pxmm / (96 / 25.4)}}${fonts}${sealCss(col, d)}`;
+    const base = `*{margin:0;box-sizing:border-box}body{width:${d.W}mm;height:${d.H}mm;position:relative;background:${nen};font-family:BVP;color:${ink};overflow:hidden;zoom:${pxmm / (96 / 25.4)}}${fonts}${sealCss(col, d)}`;
     const front = `<style>${base}.lab{position:absolute;left:0;top:${d.SEAL}mm;width:${d.W}mm;height:${d.CH}mm;background:url(${lab}) no-repeat;background-size:${LW / d.FW * 100}% 100%;background-position:50% 0}</style>${seal}<div class="lab"></div>`;
     // mặt sau: tiêu đề + hai cột (mỗi cột là một mặt bên 50 × 100 của nhãn), phóng lớn nhất có thể
     const m = d.W / PHI ** 6, hd = d.CH / PHI ** 4, gap = m;
     const colH = Math.min(d.CH - 2 * m - hd - m / PHI, (d.W - 2 * m - gap)), colW = colH / 2;
     const back = `<style>${base}
-.hd{position:absolute;left:${m}mm;right:${m}mm;top:${d.SEAL + m}mm;height:${hd}mm;display:flex;align-items:center;gap:${4.2 * u}mm;border-bottom:${0.35 * u}mm solid #0c2a63}
+.hd{position:absolute;left:${m}mm;right:${m}mm;top:${d.SEAL + m}mm;height:${hd}mm;display:flex;align-items:center;gap:${4.2 * u}mm;border-bottom:${0.35 * u}mm solid ${ink}}
 .hd svg{width:${hd * 0.62}mm;height:${hd * 0.62}mm;flex:none}.hd b{font-size:${hd * 0.34}mm;letter-spacing:-.02em;flex:1}
 .hd span{background:${col};color:#fff;font-weight:700;font-size:${2.4 * u}mm;letter-spacing:.06em;text-transform:uppercase;padding:${1.3 * u}mm ${2.6 * u}mm;border-radius:${u}mm;white-space:nowrap}
 .cols{position:absolute;left:0;right:0;top:${d.SEAL + m + hd + m / PHI}mm;display:flex;justify-content:center;gap:${gap}mm}

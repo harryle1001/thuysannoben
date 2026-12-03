@@ -72,3 +72,11 @@ Biến thể (03/12): `node sang/build.js --kieu icon` → `sang/out-icon/` (b�
 Biểu tượng trong tem: bộ riêng Noben kiểu khắc dấu linocut (Gemini, gốc `sang/anh-tom-gemini/icon-goc.png`, mặt nạ `sang/anh-tom/icon/*.png`) — KHÔNG dùng bộ nét mảnh của Thủy Sản Tím.
 Bộ biểu tượng mặc định giờ là `icon-mem` (mềm mại, hiền — Gemini, gốc `sang/anh-tom-gemini/icon-mem-goc.png`); bản khắc dấu: `--bo-icon icon` (lưu ở `sang/out-chuan-khacdau/`).
 Tỷ lệ màu bộ chuẩn (đo điểm ảnh bằng `sang/work/do-mau.py` + `do-ca-bo.cjs`): kem ~57–58% · màu chính ~31–32% · vàng ~10,6–11,2%. Khổ nhãn giữ φ: mặt bên 2×50 mm (61,8%) · mặt trước 61,8 mm (38,2%); dải vàng mép mặt trước 5,57 mm, sọc viền 2,13 mm (bậc φ).
+
+## BỘ NHÃN CHUẨN — ĐÃ CHỐT 03/12/2026
+`bash sang/lam-lai-chuan.sh` dựng lại cả 19 sản phẩm Sơn Hà theo bộ chuẩn → `sang/out-chuan/`:
+- Chai 1 lít: `<slug>.pdf` (in, tràn lề 3 mm), `.png`, `.html` (sửa chữ). 19 file (sản phẩm túi cũng có bản nhãn quấn để xem).
+- Chai 500 ml (MEGA CID NEW, 159,4 × 80 mm): `chai-500ml/`.
+- Túi bột theo khổ thật: ảnh `tui/<slug>-truoc|sau.png`, file in `in-tui/tui-<ngang>x<cao>mm/<slug>.pdf`.
+- Màu theo nhóm (`PAL_LOAI` trong `sang/build.js`), 5 mẫu đã duyệt giữ màu riêng (`PAL_SP`); màu dùng cho mép túi ở `mau.json`.
+- Mặt sau: Lưu ý (tách từ HDSD), Bảo quản, Cảnh báo, "Chỉ dùng trong nuôi trồng thủy sản"; HDSD; Mã số tiếp nhận + TCCS; HSD, Quy cách; Sản phẩm của (công ty + địa chỉ ... Việt Nam); Sản xuất tại; Hotline + Website; Số lô / NSX / HSD.
