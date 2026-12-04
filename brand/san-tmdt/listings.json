@@ -1,0 +1,536 @@
+{
+ "gia_rule": "NET = giá NET Noben giao Thủy Sản Tím (Thuysantim/nhan/gia-noi-bo.json, SP tương đương); giá sàn = NET x 4; giá lẻ làm tròn xuống đuôi 9.000; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 9.000); giá lẻ đuôi nghìn ngẫu nhiên 3/4/6/8; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 3/4/6/8)",
+ "chan_trang": "Sản phẩm dùng trong nuôi trồng thủy sản. Sản phẩm của Công ty TNHH No Ben, 228/9 Nguyễn Thị Lắng, Ấp Phú Lợi A, Xã Củ Chi, TP.HCM. Bảo quản nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em, đậy kín sau khi dùng.",
+ "items": [
+  {
+   "slug": "super-yucca",
+   "ten": "SUPER YUCCA Noben chai 1 lít - chiết xuất Yucca hấp thu khí độc NH3 ao nuôi tôm cá",
+   "quy_cach": "Chai 1 lít",
+   "ma_so": "02-020760",
+   "net": 90000,
+   "gia": 368000,
+   "kg": 1.15,
+   "kich_thuoc": [
+    10,
+    10,
+    26
+   ],
+   "mo_ta": [
+    "Hấp thu khí độc NH3 trong ao nuôi thủy sản.",
+    "Giúp làm sạch nước, cải thiện môi trường ao nuôi."
+   ],
+   "thanh_phan": [
+    "Saponin (dịch chiết cây Yucca schidigera) (min): 2%",
+    "Nước RO vừa đủ: 1 lít"
+   ],
+   "cach_dung": [
+    "Pha loãng với 20 lít nước rồi tạt đều xuống ao.",
+    "Định kỳ: 1 lít/4.000-6.000 m³ nước, 7 ngày/lần.",
+    "Khi khí độc cao: 1 lít/3.000-4.000 m³ nước."
+   ],
+   "net_theo": "VH-YUCCA C",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 chai",
+     "so": 1,
+     "don_gia": 368000,
+     "thanh_tien": 368000
+    },
+    {
+     "ten": "Thùng 16 chai",
+     "so": 16,
+     "don_gia": 333000,
+     "thanh_tien": 5328000
+    },
+    {
+     "ten": "2 thùng 32 chai",
+     "so": 32,
+     "don_gia": 326000,
+     "thanh_tien": 10432000
+    }
+   ]
+  },
+  {
+   "slug": "edta-99",
+   "ten": "EDTA 99 Noben gói 3kg - khử kim loại nặng, làm sạch nước ao nuôi tôm cá",
+   "quy_cach": "Gói 3 kg",
+   "ma_so": "02-002251",
+   "net": 90000,
+   "gia": 363000,
+   "kg": 3.1,
+   "kich_thuoc": [
+    30,
+    8,
+    40
+   ],
+   "mo_ta": [
+    "Khử kim loại nặng, phèn và dư lượng hóa chất tồn ở đáy ao.",
+    "Giúp làm sạch nguồn nước ao nuôi, giảm keo nhầy khi tảo tàn."
+   ],
+   "thanh_phan": [
+    "EDTA (min): 300 mg/kg",
+    "Độ ẩm (max): 10%",
+    "Chất đệm (Dextrose) vừa đủ: 1 kg"
+   ],
+   "cach_dung": [
+    "Khử kim loại nặng: 0,6-1 kg/1.000 m³ nước, định kỳ 7-10 ngày.",
+    "Giảm keo nhầy khi tảo tàn: 0,3-0,6 kg/1.000 m³ nước.",
+    "Hòa nước rồi tạt đều khắp ao."
+   ],
+   "net_theo": "EDTA 99",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 363000,
+     "thanh_tien": 363000
+    }
+   ]
+  },
+  {
+   "slug": "bacpower",
+   "ten": "BACPOWER Noben gói 227g - vi sinh Bacillus làm sạch đáy ao, giảm khí độc",
+   "quy_cach": "Gói 227 g",
+   "ma_so": "02-001536",
+   "net": 95000,
+   "gia": 384000,
+   "kg": 0.3,
+   "kich_thuoc": [
+    16,
+    4,
+    24
+   ],
+   "mo_ta": [
+    "Vi sinh Bacillus giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo, chất thải tích tụ ở đáy ao.",
+    "Giảm khí NH3, H2S, giảm mùi hôi, cải thiện môi trường ao nuôi.",
+    "Hỗ trợ làm sạch nhớt bạt, nhớt nước."
+   ],
+   "thanh_phan": [
+    "Bacillus spp (min): 1x10^9 cfu/kg (B. licheniformis, B. megaterium, B. mesentericus)",
+    "Chất đệm (dextrose) vừa đủ: 1 kg"
+   ],
+   "cach_dung": [
+    "Chuẩn bị ao: 454 g/2.000-2.500 m³ nước.",
+    "Định kỳ: 454 g/3.000-5.000 m³ nước, 5-7 ngày/lần.",
+    "Có thể ủ sục khí trên 12 giờ trước khi dùng."
+   ],
+   "net_theo": "CLEAR 12H / ROVAZYME 227g",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 384000,
+     "thanh_tien": 384000
+    },
+    {
+     "ten": "Thùng 30 gói",
+     "so": 30,
+     "don_gia": 334000,
+     "thanh_tien": 10020000
+    }
+   ]
+  },
+  {
+   "slug": "prawnzyme",
+   "ten": "PRAWNZYME Noben gói 227g - vi sinh xử lý đáy ao, giảm khí độc NH3 H2S",
+   "quy_cach": "Gói 227 g",
+   "ma_so": "02-001539",
+   "net": 95000,
+   "gia": 383000,
+   "kg": 0.3,
+   "kich_thuoc": [
+    16,
+    4,
+    24
+   ],
+   "mo_ta": [
+    "Vi sinh Bacillus giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo ở đáy ao.",
+    "Giảm khí NH3, H2S, giảm mùi hôi.",
+    "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi."
+   ],
+   "thanh_phan": [
+    "Bacillus spp (min): 1x10^9 cfu/kg (B. licheniformis, B. megaterium, B. mesentericus)",
+    "Chất đệm (dextrose) vừa đủ: 1 kg"
+   ],
+   "cach_dung": [
+    "Chuẩn bị ao: 454 g/2.000-2.500 m³ nước.",
+    "Định kỳ: 454 g/3.000-5.000 m³ nước, 5-7 ngày/lần."
+   ],
+   "net_theo": "CLEAR 12H / ROVAZYME 227g",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 383000,
+     "thanh_tien": 383000
+    },
+    {
+     "ten": "Thùng 30 gói",
+     "so": 30,
+     "don_gia": 334000,
+     "thanh_tien": 10020000
+    }
+   ]
+  },
+  {
+   "slug": "bio-premix",
+   "ten": "BIO PREMIX Noben gói 5kg - khoáng tạt ao giúp tôm lột xác, cứng vỏ",
+   "quy_cach": "Gói 5 kg",
+   "ma_so": "02-026749",
+   "net": 45000,
+   "gia": 186000,
+   "kg": 5.2,
+   "kich_thuoc": [
+    35,
+    10,
+    50
+   ],
+   "mo_ta": [
+    "Bổ sung khoáng chất cần thiết vào môi trường ao nuôi.",
+    "Giúp tôm lột xác đúng chu kỳ, vỏ cứng, thịt săn chắc."
+   ],
+   "thanh_phan": [
+    "P (CaHPO4) (min): 2.500 mg/kg",
+    "Mg (MgO) (min): 1.200 mg/kg",
+    "Ca (CaCO3) (min): 2.500 mg/kg",
+    "Chất đệm (Dextrose) vừa đủ: 1 kg"
+   ],
+   "cach_dung": [
+    "Trước khi thả giống: 5 kg/3.000 m³ nước.",
+    "Định kỳ: 5 kg/5.000 m³ nước.",
+    "Hòa nước sạch rồi tạt đều xuống ao."
+   ],
+   "net_theo": "MIX 79 gói 5kg",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 186000,
+     "thanh_tien": 186000
+    }
+   ]
+  },
+  {
+   "slug": "kia-c-tat",
+   "ten": "KIA C TẠT Noben 5kg - vitamin C và canxi tạt ao, giúp tôm cá giảm stress",
+   "quy_cach": "5 kg",
+   "ma_so": "02-028279",
+   "net": 70000,
+   "gia": 284000,
+   "kg": 5.4,
+   "kich_thuoc": [
+    30,
+    30,
+    30
+   ],
+   "mo_ta": [
+    "Bổ sung vitamin C và canxi vào môi trường ao nuôi.",
+    "Hỗ trợ tôm cá giảm stress khi thời tiết, môi trường thay đổi."
+   ],
+   "thanh_phan": [
+    "Vitamin C 35% (min): 250 mg/kg",
+    "Ca (CaCO3) (min): 1.000 mg/kg",
+    "Chất đệm (Dextrose) vừa đủ: 1 kg"
+   ],
+   "cach_dung": [
+    "Khi thời tiết thay đổi: 5 kg/3.000 m³ nước, tạt sáng sớm hoặc chiều mát.",
+    "Khi tôm cá stress: 5 kg/2.000 m³ nước.",
+    "Mở quạt nước để sản phẩm phân tán đều."
+   ],
+   "net_theo": "VITA C TAT NEW 5kg",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 284000,
+     "thanh_tien": 284000
+    }
+   ]
+  },
+  {
+   "slug": "pro-aq",
+   "ten": "PRO AQ Noben 500g - lợi khuẩn Bacillus trộn thức ăn, giúp tôm cá tiêu hóa tốt",
+   "quy_cach": "500 g",
+   "ma_so": "01-028280",
+   "net": 65000,
+   "gia": 266000,
+   "kg": 0.65,
+   "kich_thuoc": [
+    12,
+    12,
+    12
+   ],
+   "mo_ta": [
+    "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ thức ăn tốt.",
+    "Hỗ trợ đường ruột khỏe, giảm hệ số FCR."
+   ],
+   "thanh_phan": [
+    "Bacillus spp (min): 1x10^9 cfu/kg (B. subtilis, B. licheniformis, B. megaterium, B. mesentericus)",
+    "Chất đệm (dextrose) vừa đủ: 1 kg"
+   ],
+   "cach_dung": [
+    "Trộn 5 g/kg thức ăn, 2 lần/ngày, suốt vụ nuôi.",
+    "Hòa nước sạch rồi trộn đều vào thức ăn."
+   ],
+   "net_theo": "NB BIOBEST 500g",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 266000,
+     "thanh_tien": 266000
+    },
+    {
+     "ten": "Thùng 30 gói",
+     "so": 30,
+     "don_gia": 223000,
+     "thanh_tien": 6690000
+    }
+   ]
+  },
+  {
+   "slug": "prozym",
+   "ten": "PROZYM Noben 500g - enzyme Amylase Protease trộn thức ăn tôm cá",
+   "quy_cach": "500 g",
+   "ma_so": "01-002234",
+   "net": 65000,
+   "gia": 266000,
+   "kg": 0.65,
+   "kich_thuoc": [
+    13,
+    13,
+    11
+   ],
+   "mo_ta": [
+    "Bổ sung enzyme tiêu hóa Amylase, Protease vào thức ăn.",
+    "Giúp tôm cá tiêu hóa, hấp thụ thức ăn nhanh, giảm hệ số FCR."
+   ],
+   "thanh_phan": [
+    "Amylase (min): 30.000 IU/kg",
+    "Protease (min): 35.000 IU/kg",
+    "Chất đệm (dextrose) vừa đủ: 1.000 g"
+   ],
+   "cach_dung": [
+    "Trộn 5 g/kg thức ăn, 2 lần/ngày, suốt vụ nuôi.",
+    "Hòa nước sạch rồi trộn đều vào thức ăn."
+   ],
+   "net_theo": "PROZYM 500g",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 gói",
+     "so": 1,
+     "don_gia": 266000,
+     "thanh_tien": 266000
+    },
+    {
+     "ten": "Thùng 30 gói",
+     "so": 30,
+     "don_gia": 223000,
+     "thanh_tien": 6690000
+    }
+   ]
+  },
+  {
+   "slug": "aqua-biotic",
+   "ten": "AQUA BIOTIC Noben chai 1 lít - lợi khuẩn dạng nước trộn thức ăn tôm cá",
+   "quy_cach": "Chai 1 lít",
+   "ma_so": "01-001540",
+   "net": 85000,
+   "gia": 346000,
+   "kg": 1.15,
+   "kich_thuoc": [
+    9,
+    9,
+    25
+   ],
+   "mo_ta": [
+    "Bổ sung lợi khuẩn Bacillus dạng nước vào thức ăn.",
+    "Giúp tôm cá tiêu hóa, hấp thụ thức ăn tốt, đường ruột khỏe, giảm FCR."
+   ],
+   "thanh_phan": [
+    "Bacillus spp (min): 2x10^9 cfu/lít",
+    "Dung môi (nước) vừa đủ: 1 lít"
+   ],
+   "cach_dung": [
+    "Trộn 5 ml/kg thức ăn, 2 lần/ngày, suốt vụ nuôi.",
+    "Hòa nước sạch rồi trộn đều vào thức ăn."
+   ],
+   "net_theo": "BIOTIC 99 1 lít",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 chai",
+     "so": 1,
+     "don_gia": 346000,
+     "thanh_tien": 346000
+    },
+    {
+     "ten": "Thùng 16 chai",
+     "so": 16,
+     "don_gia": 314000,
+     "thanh_tien": 5024000
+    },
+    {
+     "ten": "2 thùng 32 chai",
+     "so": 32,
+     "don_gia": 308000,
+     "thanh_tien": 9856000
+    }
+   ]
+  },
+  {
+   "slug": "aminovit",
+   "ten": "AMINOVIT Noben chai 1 lít - đạm cá, acid amin trộn thức ăn giúp tôm cá ăn khỏe",
+   "quy_cach": "Chai 1 lít",
+   "ma_so": "01-001544",
+   "net": 85000,
+   "gia": 343000,
+   "kg": 1.15,
+   "kich_thuoc": [
+    9,
+    9,
+    25
+   ],
+   "mo_ta": [
+    "Bổ sung đạm cá, acid amin thiết yếu cho tôm cá.",
+    "Giúp tôm cá ham ăn, bắt mồi nhanh nhờ mùi tanh hấp dẫn, hấp thụ dinh dưỡng tốt."
+   ],
+   "thanh_phan": [
+    "Protein (đạm cá) (min): 25%",
+    "Dung môi (nước) vừa đủ: 1 lít"
+   ],
+   "cach_dung": [
+    "Trộn 3-5 ml/kg thức ăn, 3 lần/ngày, suốt vụ nuôi.",
+    "Hòa nước vừa đủ, trộn đều, để ráo trước khi cho ăn."
+   ],
+   "net_theo": "AMIN CARE 1 lít",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 chai",
+     "so": 1,
+     "don_gia": 343000,
+     "thanh_tien": 343000
+    },
+    {
+     "ten": "Thùng 16 chai",
+     "so": 16,
+     "don_gia": 318000,
+     "thanh_tien": 5088000
+    },
+    {
+     "ten": "2 thùng 32 chai",
+     "so": 32,
+     "don_gia": 298000,
+     "thanh_tien": 9536000
+    }
+   ]
+  },
+  {
+   "slug": "hepaliver-fs",
+   "ten": "HEPALIVER-FS Noben chai 1 lít - bổ sung Sorbitol, Methionine, Betaine cho tôm cá",
+   "quy_cach": "Chai 1 lít",
+   "ma_so": "01-002233",
+   "net": 80000,
+   "gia": 324000,
+   "kg": 1.15,
+   "kich_thuoc": [
+    9,
+    9,
+    25
+   ],
+   "mo_ta": [
+    "Bổ sung sorbitol, methionine, betaine vào thức ăn hằng ngày.",
+    "Hỗ trợ chức năng gan tụy, giúp tôm cá tiêu hóa tốt, hấp thụ thức ăn nhanh."
+   ],
+   "thanh_phan": [
+    "Sorbitol (min): 10.000 mg/lít",
+    "Methionine (min): 1.500 mg/lít",
+    "Betain (min): 3.000 mg/lít",
+    "Dung môi (nước) vừa đủ: 1 lít"
+   ],
+   "cach_dung": [
+    "Trộn 7-10 ml/kg thức ăn, 3-4 lần/ngày, suốt vụ nuôi.",
+    "Hòa nước vừa đủ, trộn đều, để ráo trước khi cho ăn."
+   ],
+   "net_theo": "LIVER-MAX 1 lít",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 chai",
+     "so": 1,
+     "don_gia": 324000,
+     "thanh_tien": 324000
+    },
+    {
+     "ten": "Thùng 16 chai",
+     "so": 16,
+     "don_gia": 293000,
+     "thanh_tien": 4688000
+    },
+    {
+     "ten": "2 thùng 32 chai",
+     "so": 32,
+     "don_gia": 286000,
+     "thanh_tien": 9152000
+    }
+   ]
+  },
+  {
+   "slug": "ben-iq",
+   "ten": "BEN IQ Noben chai 1 lít - PVP Iodine xử lý nguồn nước ao nuôi thủy sản",
+   "quy_cach": "Chai 1 lít",
+   "ma_so": "02-008940",
+   "net": 120000,
+   "gia": 486000,
+   "kg": 1.15,
+   "kich_thuoc": [
+    9,
+    9,
+    26
+   ],
+   "mo_ta": [
+    "Sát trùng nguồn nước, giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật trong môi trường nước ao nuôi.",
+    "Dùng khi chuẩn bị ao và định kỳ trong vụ nuôi."
+   ],
+   "thanh_phan": [
+    "PVP Iodine (min): 120 g/lít (tương đương I-ốt 1%)",
+    "Dung môi (nước RO) vừa đủ: 1 lít"
+   ],
+   "cach_dung": [
+    "Chuẩn bị ao: 1 lít/3.000 m³ nước.",
+    "Định kỳ: 1 lít/6.000-9.000 m³ nước, 10-15 ngày/lần.",
+    "Tạt vào lúc chiều mát. Ngưng sử dụng trước thu hoạch 7-10 ngày. Lắc đều trước khi dùng."
+   ],
+   "net_theo": "VH-DIO 99 (PVP Iodine) 1 lít",
+   "bac_gia": [
+    {
+     "ten": "Lẻ 1 chai",
+     "so": 1,
+     "don_gia": 486000,
+     "thanh_tien": 486000
+    },
+    {
+     "ten": "Thùng 16 chai",
+     "so": 16,
+     "don_gia": 444000,
+     "thanh_tien": 7104000
+    },
+    {
+     "ten": "2 thùng 32 chai",
+     "so": 32,
+     "don_gia": 428000,
+     "thanh_tien": 13696000
+    }
+   ]
+  }
+ ],
+ "chua_dang": {
+  "MEGA CID NEW": "ảnh có sẵn là gói, sản phẩm là chai 500 ml: cần ảnh thật",
+  "VH-LIVER PRO": "chưa có ảnh thật",
+  "PREMIX ORA": "chưa có ảnh thật",
+  "khong_ban_san": [
+   "SUPER AQUA 80",
+   "VH-GLUBENCO PRO",
+   "DE-ZOO",
+   "PRO ALGA NEW"
+  ]
+ }
+}
