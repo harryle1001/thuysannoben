@@ -15,7 +15,7 @@ const THREE_JS = path.join(__dirname, '..', '..', 'public', 'js', 'vendor', 'thr
 function scene() {
   /* global THREE, TEX, CFG */
   THREE.ColorManagement.legacyMode = false;
-  const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, alpha: !!CFG.alpha });
   r.setPixelRatio(1); r.setSize(CFG.W, CFG.H);
   r.outputEncoding = THREE.sRGBEncoding; r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.95;
   r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap; r.physicallyCorrectLights = true;
@@ -28,6 +28,7 @@ function scene() {
   const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(env, 0.035).texture;
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(2000, 2000), new THREE.MeshStandardMaterial({ color: BG, roughness: 0.92, envMapIntensity: 0.25 }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; s.add(floor);
+  if (CFG.alpha) { s.background = null; s.fog = null; floor.visible = false; } // ALPHA=1: nền trong suốt để ghép banner
   s.add(new THREE.HemisphereLight(0xffffff, 0xd6d9de, 0.55));
   const key = new THREE.DirectionalLight(0xfffaf4, 1.6); key.position.set(-140, 110, 120); key.castShadow = false;
   key.shadow.mapSize.set(4096, 4096); key.shadow.radius = 40; key.shadow.bias = -0.0004;
@@ -74,10 +75,29 @@ function scene() {
     const seal = (x, y, w2, h2, vertical) => { for (let k = 0; k < (vertical ? w2 : h2); k += 6) { bc.fillStyle = k % 12 < 6 ? '#b0b0b0' : '#505050'; vertical ? bc.fillRect(x + k, y, 6, h2) : bc.fillRect(x, y + k, w2, 6); } };
     const topH = 2048 * 0.08, botH = 2048 * 0.03, sideW = 1024 * 0.035;
     seal(0, 0, 1024, topH, true); seal(0, 2048 - botH, 1024, botH, true); seal(0, 0, sideW, 2048, false); seal(1024 - sideW, 0, sideW, 2048, false);
+    if (CFG.silver) { // nếp nhăn màng nhôm: nhiều nếp gãy ngắn, ngẫu nhiên nhưng cố định
+      let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
+      bc.filter = 'blur(2px)';
+      for (let k = 0; k < 520; k++) { const x = rnd() * 1024, y = rnd() * 2048, L = 30 + rnd() * 160, an = rnd() * Math.PI; bc.strokeStyle = rnd() < 0.5 ? 'rgba(170,170,170,.55)' : 'rgba(80,80,80,.5)'; bc.lineWidth = 2 + rnd() * 5; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
+      bc.filter = 'none';
+    }
     const bump = new THREE.CanvasTexture(bcv);
     const film = { roughness: 0.58, clearcoat: 0.18, clearcoatRoughness: 0.55, sheen: 0.25, sheenRoughness: 0.6, envMapIntensity: 0.75, bumpMap: bump, bumpScale: 0.05 };
-    g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, ...film })));
-    g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xf3f4f6, ...film })));
+    if (CFG.silver) {
+      // SILVER=1: túi bạc có sẵn (màng kim loại), decal giấy dán mặt trước. Vùng ít bão hòa màu = bạc (kim loại), còn lại = decal.
+      const mc = document.createElement('canvas'); mc.width = 512; mc.height = Math.round(512 * img.height / img.width);
+      const mx = mc.getContext('2d'); mx.drawImage(img, 0, 0, mc.width, mc.height);
+      const d = mx.getImageData(0, 0, mc.width, mc.height), px = d.data;
+      for (let i = 0; i < px.length; i += 4) { const m = px[i + 3] >= 253 ? 255 : 0; px[i] = px[i + 1] = px[i + 2] = m; px[i + 3] = 255; } // alpha 255 = màng bạc, 250 = decal giấy (tui_tex.py)
+      mx.putImageData(d, 0, 0);
+      const mt = new THREE.CanvasTexture(mc);
+      const foil = { ...film, bumpScale: 0.09, roughness: 0.26, clearcoat: 0.35, clearcoatRoughness: 0.3, sheen: 0, envMapIntensity: 1.25 };
+      g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, metalness: 0.55, metalnessMap: mt, ...foil, envMapIntensity: 1.6 })));
+      g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xeef0f3, metalness: 0.55, ...foil, envMapIntensity: 1.6 })));
+    } else {
+      g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, ...film })));
+      g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xf3f4f6, ...film })));
+    }
     // tựa nghiêng ra sau như túi đứng trên kệ
     g.rotation.x = 0;
     return { g, D };
@@ -96,7 +116,7 @@ function scene() {
     g.position.set(cx, 0.4, 0); g.rotation.y = CFG.shot === 'angle' ? -0.42 : 0;
     s.add(g); placed.push(it);
     const c = new THREE.Mesh(new THREE.PlaneGeometry(it.w * 1.25, D * 3.2), new THREE.MeshBasicMaterial({ map: sh, transparent: true, depthWrite: false }));
-    c.rotation.x = -Math.PI / 2; c.position.set(cx, 0.03, 0); s.add(c);
+    c.rotation.x = -Math.PI / 2; c.position.set(cx, 0.03, 0); if (!CFG.alpha) s.add(c);
   });
   const maxH = Math.max(...CFG.items.map((it) => it.h));
   if (CFG.shot === 'single' || CFG.shot === 'angle') { cam.position.set(0, maxH * 0.5, maxH * 3.3); cam.lookAt(0, maxH * 0.5, 0); }
@@ -114,7 +134,7 @@ function scene() {
   await page.addScriptTag({ path: THREE_JS });
   const data = ITEMS.map((it) => 'data:image/png;base64,' + fs.readFileSync(it.f).toString('base64'));
   await page.evaluate(async (T) => { window.TEX = await Promise.all(T.map((src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; }))); }, data);
-  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ W, H, shot: SHOT, items: ITEMS.map(({ w, h }) => ({ w, h })) })}; return (${scene.toString()})(); })()`);
+  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', silver: process.env.SILVER === '1', W, H, shot: SHOT, items: ITEMS.map(({ w, h }) => ({ w, h })) })}; return (${scene.toString()})(); })()`);
   fs.writeFileSync(OUT, Buffer.from(url.split(',')[1], 'base64'));
   console.log('saved', OUT, W + '×' + H);
   await browser.close();

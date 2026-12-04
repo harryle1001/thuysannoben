@@ -1,0 +1,30 @@
+BỘ NHÃN NOBEN – 18 SẢN PHẨM – FILE CHỈNH SỬA ĐƯỢC (04/12/2026)
+================================================================
+
+1. CÀI FONT TRƯỚC KHI MỞ FILE (bắt buộc)
+   Vào thư mục FONT, chọn hết các file .ttf → chuột phải → "Install for all users".
+   - Be Vietnam Pro (Regular, Medium, SemiBold, Bold): chữ thường, bảng thành phần.
+   - Cormorant Garamond (Bold…): tên sản phẩm, số thể tích/khối lượng.
+   Hai font đều miễn phí, dùng thương mại được (giấy phép OFL kèm theo).
+   Không cài font thì phần mềm sẽ thay bằng font khác và chữ bị lệch.
+
+2. MỞ FILE
+   - Adobe Illustrator: File > Open → chọn file trong thư mục PDF hoặc SVG. Chữ là chữ thật, sửa được.
+   - CorelDRAW: File > Import → chọn file .svg (hoặc .pdf).
+   - Inkscape / Figma: mở file .svg.
+   Thư mục SVG: mỗi mặt nhãn một file (túi có "-mat-truoc" và "-mat-sau").
+   Thư mục PDF: mỗi sản phẩm một file, kèm 00-TAT-CA-NHAN-NOBEN.pdf (gộp cả bộ).
+
+3. LƯU Ý KHI SỬA
+   - Lớp "DUONG-CAT-thanh-pham" (khung nét đứt màu hồng, chỉ có trong SVG) là đường cắt thành phẩm.
+     Ngoài khung này là phần tràn lề 3 mm. Xoá hoặc ẩn lớp này trước khi xuất file in.
+   - Chữ giãn khoảng (VD "SÁT TRÙNG NƯỚC") có thể bị tách thành từng cụm. Muốn sửa câu dài thì
+     xoá cụm cũ, gõ lại cả dòng bằng đúng font và cỡ chữ.
+   - Bóng mờ sau tên sản phẩm là một ảnh nhỏ. Nếu sau khi sửa tên thấy lệch hoặc có viền mờ thì xoá đi.
+   - Màu trong file là RGB. Khi in, nhà in chuyển sang CMYK và gửi bản in thử.
+   - Ô Số lô / NSX / HSD để trống cho in phun hoặc đóng dấu.
+
+4. NỘI DUNG NHÃN
+   Thành phần, công dụng, liều dùng, hạn dùng, quy cách, mã số tiếp nhận phải đúng hồ sơ TCCS của công ty.
+   Đổi nội dung kỹ thuật thì đối chiếu TCCS trước khi sửa.
+   PRO ALGA NEW chưa có trong bộ vì còn thiếu mã số tiếp nhận.
