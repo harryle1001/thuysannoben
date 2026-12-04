@@ -11,6 +11,8 @@
 
 - 2026-12-04: "Cùng nguyên liệu" với hàng thương hiệu khác (Thủy Sản Tím) không thay được hồ sơ TCCS của Noben — nhãn mang tên + mã Noben thì thành phần phải khớp TCCS Noben. Lấy giá tham khảo thì được, lấy thành phần thì phải có tờ TCCS gốc. Ảnh nặng (3-4 MB/ảnh, ~500 file) nên để ngoài repo web.
 
+- 2026-12-05: Lỗi nhãn chưa sửa sẽ "lây" sang mọi kênh sinh tự động (nhãn → ảnh 3D → banner Shopee/TikTok). Chặn ở nguồn: SP có cờ lệch TCCS thì script banner/listing phải bỏ qua cho đến khi có tờ gốc. Lên sàn thì nội dung là cam kết công khai — sai thành phần dễ bị báo cáo, gỡ gian hàng.
+
 ## Thị trường
 - Xuất khẩu tôm 9T/2026 ~3,7 tỷ USD, +11% (VASEP qua VOV); VN chịu áp lực giá (Vietnam Seafood Summit 11/11/2026, Tiền Phong). Giá tôm thẻ tháng 11/2026 theo size: vẫn chưa có số.
 - Miền Nam 11–3 là mùa bệnh tôm (dự thảo KH PCDB 2026, Cục Thủy sản/Cà Mau, 3/2026) — giả thuyết nguồn, chưa mở bản gốc.

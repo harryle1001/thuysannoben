@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-05 — NGÀY
+- 5 commit chỉ `brand/` (370 file, +163k dòng): ảnh 3D/JPG 18 SP, SVG chỉnh sửa, gói nhà in, banner Shopee/TikTok 12 SP (`brand/san-tmdt/`). Không đụng src/content → web ĐẠT, 0,6 s; không thấy khóa bí mật.
+- CẦN SỬA trước khi đăng sàn: `brand/san-tmdt/listings.json:215` KIA C TẠT vẫn thành phần theo "VITA C TAT NEW" (Thủy Sản Tím, lệch nêu 04/12) + đã có banner `out/shopee/kia-c-tat-1200x1200.jpg`.
+- Banner `vh-liver-pro-*` dùng tên cũ (đã đổi HEPAPLUS) — chờ tờ TCCS 90:2021. `listings.json:478` BEN IQ và `:293` PROZYM có trong listing dù README ghi "không làm".
+- Repo phình thêm: PNG 4-7 MB/ảnh trong `sang/out-chuan/ANH-SAN-PHAM/`.
+
 ## 2026-12-04 — NGÀY
 - 6 commit tự lưu: chỉ `brand/bo-nhan-T/` (bộ nhãn 19 SP Sơn Hà, ~520 ảnh/PDF), không đụng src/content web → web ĐẠT, không thấy khóa bí mật.
 - CẦN SỬA (nhãn, chưa in): `brand/bo-nhan-T/nhan/san-pham-son-ha.json:92` BEN IQ, `:393` KIA C TẠT, `:680` MEGA CID NEW lấy thành phần theo SP Thủy Sản Tím; kho TCCS Noben chưa có tờ gốc (MEGA CID NEW đánh dấu lệch ở `38 TCCS-TA tccs/Doi chieu bao gia - TCCS.html:205`).
