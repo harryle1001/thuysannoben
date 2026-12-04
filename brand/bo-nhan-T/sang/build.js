@@ -138,6 +138,7 @@ function fontFaces() {
   for (const [sub, r] of [['latin', LA], ['vietnamese', VI]]) {
     for (const w of [600, 700]) out.push(face('Cormorant', `cormorant-garamond-${sub}-${w}-normal.woff2`, w, 'normal', r));
     out.push(face('Cormorant', `cormorant-garamond-${sub}-500-italic.woff2`, 500, 'italic', r));
+    for (const [fam, file] of [['Playfair', 'playfair-display'], ['Fraunces', 'fraunces']]) out.push(face(fam, `${file}-${sub}-700-normal.woff2`, 700, 'normal', r));
     for (const w of [400, 500, 600, 700]) out.push(face('BVP', `be-vietnam-pro-${sub}-${w}-normal.woff2`, w, 'normal', r));
   }
   return out.join('\n');
@@ -206,7 +207,8 @@ function right(p) {
 }
 
 function css(c) {
-  const nameFont = c.serif ? "Cormorant,'Times New Roman',serif" : 'BVP,sans-serif';
+  // FONT_TEN: font chữ tên sản phẩm (Cormorant = giống Thủy Sản Tím; Playfair / Fraunces = riêng Noben).
+  const nameFont = c.serif ? `${process.env.FONT_TEN || 'Cormorant'},'Times New Roman',serif` : 'BVP,sans-serif';
   return `${fontFaces()}
 @page{size:${W + 2 * BLEED}mm ${H + 2 * BLEED}mm;margin:0}
 :root{--phi:${PHI};--gold:${c.gold};--ink:${c.ink};--sub:${c.sub};--head:${c.head};--text:${c.text};--rule:${c.rule};--side:${c.side}}

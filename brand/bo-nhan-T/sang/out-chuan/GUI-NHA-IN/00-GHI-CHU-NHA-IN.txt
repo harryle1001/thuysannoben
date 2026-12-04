@@ -1,0 +1,14 @@
+NHÃN SẢN PHẨM CÔNG TY TNHH NOBEN – FILE IN (04/12/2026)
+
+Nội dung
+- 00-TAT-CA-NHAN-NOBEN.pdf: tất cả nhãn trong 1 file (25 trang, có mục lục theo sản phẩm).
+- 01 → 18: mỗi sản phẩm 1 file; tên file ghi loại và khổ thành phẩm (rộng x cao, mm).
+
+Khổ và cách dựng file
+- Nhãn chai 1 lít: 161,8 x 100 mm (nhãn quấn quanh chai: mặt trước ở giữa, 2 mặt bên). Tràn lề 3 mm mỗi cạnh.
+- Nhãn chai 500 ml (MEGA CID NEW): 159,4 x 80 mm. Tràn lề 3 mm.
+- Túi: 170 x 220 / 180 x 260 / 310 x 390 mm, mỗi túi 2 trang (trang 1 mặt trước, trang 2 mặt sau). Tràn lề 3 mm, có dấu xén.
+- Mỗi trang đã đặt sẵn TrimBox (khổ thành phẩm) và BleedBox (tràn lề) trong PDF.
+- Chữ và hình là vector, nền có vân giấy dạng ảnh 600 dpi. Màu trong file là RGB: nhờ nhà in chuyển CMYK theo máy và gửi bản in thử (proof) trước khi chạy số lượng.
+
+Ô "Số lô / NSX / HSD" để trống, in phun hoặc đóng dấu sau.
