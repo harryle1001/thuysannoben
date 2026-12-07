@@ -56,6 +56,7 @@ const card = (i) => `<article class="sp" style="--c:${i.mau}">
   <div class="gia">
     <div><span>Giá lẻ</span><b>${money(i.le)}</b><em>đ/${i.dv}</em></div>
     <div class="le"><span>Giá sỉ · thùng ${i.thung} ${i.dv}</span><b>${money(i.si)}</b><em>đ/thùng</em></div>
+    ${GIAM ? `<div class="giam"><span>Giảm ${GIAM}%</span><p class="tru">− ${money(Math.round(i.si * GIAM / 100))} đ</p><p class="con">Còn <b>${money(i.si - Math.round(i.si * GIAM / 100))}</b><em>đ/thùng</em></p></div>` : ''}
   </div>
 </article>`;
 
@@ -86,7 +87,8 @@ li::before{content:"";position:absolute;left:0;top:1.9mm;width:1.5mm;height:1.5m
 .gia{display:grid;gap:2.5mm}.gia div{border:1.5px solid var(--c);border-radius:8px;padding:2.4mm 3mm;text-align:right}
 .gia span{display:block;text-align:left;font-size:7.4pt;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--c)}
 .gia b{font-family:PF;font-size:13pt;color:#0b2347}.gia em{font-style:normal;font-size:7.4pt;color:#4a5b78;margin-left:1mm}
-.gia .le{background:var(--c)}.gia .le span,.gia .le b,.gia .le em{color:#fff}
+.gia .le{background:var(--c)}
+.gia .giam{border:1.5px dashed #b4232c;background:#fff5f5}.gia .giam span{color:#b4232c}.gia .giam .tru{font-size:10pt;font-weight:600;color:#b4232c}.gia .giam .con{font-size:8pt;color:#4a5b78}.gia .giam .con b{font-size:13pt;color:#b4232c}.gia .le span,.gia .le b,.gia .le em{color:#fff}
 .uu{margin-top:2.5mm;font-size:10pt;color:#0b2347}.uu b{color:#b4232c;font-size:11pt}
 .note{margin-top:4mm;font-size:8pt;color:#4a5b78;background:#f4f7fb;border-radius:8px;padding:3.5mm 4mm}.note b{color:#0b2347}
 .ft{position:absolute;left:14mm;right:14mm;bottom:8mm;display:flex;justify-content:space-between;font-size:8pt;color:#4a5b78;border-top:1px solid #d6deea;padding-top:2mm}.ft b{color:#0b2347}
