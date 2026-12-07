@@ -616,6 +616,12 @@ const CERT_SLIDES = [
   ['chung-nhan-san-pham-thuc-an-thuy-san-thuc-an-bo-sung-7', 'Bản công bố hợp quy số 01/2021: sản phẩm xử lý môi trường', 2, 4],
   ['chung-nhan-san-pham-thuc-an-thuy-san-thuc-an-bo-sung-8', 'Bản công bố hợp quy số 01/2021: sản phẩm xử lý môi trường', 3, 4],
   ['chung-nhan-san-pham-thuc-an-thuy-san-thuc-an-bo-sung-9', 'Bản công bố hợp quy số 01/2021: sản phẩm xử lý môi trường', 4, 4],
+  ['chung-nhan-ket-qua-thu-nghiem-vinacert-2026-1', 'Kết quả thử nghiệm VinaCert 11/2026: HEPATOL-V'],
+  ['chung-nhan-ket-qua-thu-nghiem-vinacert-2026-2', 'Kết quả thử nghiệm VinaCert 11/2026: G7'],
+  ['chung-nhan-ket-qua-thu-nghiem-vinacert-2026-3', 'Kết quả thử nghiệm VinaCert 11/2026: AMIN CARE'],
+  ['chung-nhan-ket-qua-thu-nghiem-vinacert-2026-4', 'Kết quả thử nghiệm VinaCert 11/2026: BZT-V'],
+  ['chung-nhan-ket-qua-thu-nghiem-vinacert-2026-5', 'Kết quả thử nghiệm VinaCert 11/2026: YUCCA 99'],
+  ['chung-nhan-ket-qua-thu-nghiem-vinacert-2026-6', 'Kết quả thử nghiệm VinaCert 11/2026: BETA 1.3-1.6 GLUCAN'],
 ];
 function certSlides() {
   const bySrc = Object.fromEntries(c.gallery.certificates.map((g) => [g.src.replace(/^.*\/|\.webp$/g, ''), g]));
