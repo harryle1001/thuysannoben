@@ -1,4 +1,4 @@
-BỘ NHÃN NOBEN – 18 SẢN PHẨM – FILE CHỈNH SỬA ĐƯỢC (04/12/2026)
+BỘ NHÃN NOBEN – 19 SẢN PHẨM – FILE CHỈNH SỬA ĐƯỢC (cập nhật 08/12/2026)
 ================================================================
 
 1. CÀI FONT TRƯỚC KHI MỞ FILE (bắt buộc)
@@ -27,4 +27,4 @@ BỘ NHÃN NOBEN – 18 SẢN PHẨM – FILE CHỈNH SỬA ĐƯỢC (04/12/2026
 4. NỘI DUNG NHÃN
    Thành phần, công dụng, liều dùng, hạn dùng, quy cách, mã số tiếp nhận phải đúng hồ sơ TCCS của công ty.
    Đổi nội dung kỹ thuật thì đối chiếu TCCS trước khi sửa.
-   PRO ALGA NEW chưa có trong bộ vì còn thiếu mã số tiếp nhận.
+   PRO ALGA NEW: dòng "Mã số tiếp nhận" đang ghi 09:2026/NOBEN (trùng số TCCS) theo yêu cầu công ty 08/12/2026.

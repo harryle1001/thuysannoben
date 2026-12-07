@@ -1,0 +1,90 @@
+KIỂM TRA FILE IN – NHÃN NOBEN · 08/12/2026
+
+ĐẠT  01-SUPER-AQUA-80-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  02-VH-GLUBENCO-PRO-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 9 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  03-BEN-IQ-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  04-DE-ZOO-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 9 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  05-PRO-ALGA-NEW-tui-170x220mm.pdf
+   trang 1: khổ 170.0 × 220.0 mm, tràn lề 3.0 mm, trang PDF 188.0 × 238.2 mm
+   trang 2: khổ 170.0 × 220.0 mm, tràn lề 3.0 mm, trang PDF 188.0 × 238.2 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 319×319 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  06-EDTA-99-tui-310x390mm.pdf
+   trang 1: khổ 310.0 × 390.0 mm, tràn lề 3.0 mm, trang PDF 328.1 × 408.2 mm
+   trang 2: khổ 310.0 × 390.0 mm, tràn lề 3.0 mm, trang PDF 328.1 × 408.2 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 580×582 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  07-BACPOWER-tui-170x220mm.pdf
+   trang 1: khổ 170.0 × 220.0 mm, tràn lề 3.0 mm, trang PDF 188.0 × 238.2 mm
+   trang 2: khổ 170.0 × 220.0 mm, tràn lề 3.0 mm, trang PDF 188.0 × 238.2 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 319×319 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  08-PRAWNZYME-tui-170x220mm.pdf
+   trang 1: khổ 170.0 × 220.0 mm, tràn lề 3.0 mm, trang PDF 188.0 × 238.2 mm
+   trang 2: khổ 170.0 × 220.0 mm, tràn lề 3.0 mm, trang PDF 188.0 × 238.2 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 319×319 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  09-SUPER-YUCCA-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  10-BIO-PREMIX-tui-310x390mm.pdf
+   trang 1: khổ 310.0 × 390.0 mm, tràn lề 3.0 mm, trang PDF 328.1 × 408.2 mm
+   trang 2: khổ 310.0 × 390.0 mm, tràn lề 3.0 mm, trang PDF 328.1 × 408.2 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 580×582 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  11-KIA-C-TAT-tui-310x390mm.pdf
+   trang 1: khổ 310.0 × 390.0 mm, tràn lề 3.0 mm, trang PDF 328.1 × 408.2 mm
+   trang 2: khổ 310.0 × 390.0 mm, tràn lề 3.0 mm, trang PDF 328.1 × 408.2 mm
+   phông: 9 (nhúng đủ) · ảnh: 1 (lớn nhất 580×582 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  12-PRO-AQ-tui-180x260mm.pdf
+   trang 1: khổ 180.0 × 260.0 mm, tràn lề 3.0 mm, trang PDF 198.3 × 278.3 mm
+   trang 2: khổ 180.0 × 260.0 mm, tràn lề 3.0 mm, trang PDF 198.3 × 278.3 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 389×390 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  13-PROZYM-tui-180x260mm.pdf
+   trang 1: khổ 180.0 × 260.0 mm, tràn lề 3.0 mm, trang PDF 198.3 × 278.3 mm
+   trang 2: khổ 180.0 × 260.0 mm, tràn lề 3.0 mm, trang PDF 198.3 × 278.3 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 389×390 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  14-AQUA-BIOTIC-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  15-AMINOVIT-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  16-HEPALIVER-FS-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 9 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  17-HEPAPLUS-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  18-PREMIX-ORA-chai-1lit-161.8x100mm.pdf
+   trang 1: khổ 161.8 × 100.0 mm, tràn lề 3.0 mm, trang PDF 167.9 × 105.8 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 173×174 px) · hệ màu ảnh: /DeviceRGB
+
+ĐẠT  19-MEGA-CID-NEW-chai-500ml-159.4x80mm.pdf
+   trang 1: khổ 159.4 × 80.0 mm, tràn lề 3.0 mm, trang PDF 165.4 × 86.1 mm
+   phông: 8 (nhúng đủ) · ảnh: 1 (lớn nhất 151×152 px) · hệ màu ảnh: /DeviceRGB
+
+Tổng: 19 file, 0 file lỗi.
+Lưu ý chung: màu trong file là RGB → nhà in chuyển CMYK theo máy và gửi bản in thử (proof) trước khi chạy số lượng.
+Mã vạch EAN-13: chưa có trong dữ liệu sản phẩm (trống cả 19 SP) → nhãn chưa in mã vạch.
+PRO ALGA NEW: dòng Mã số tiếp nhận ghi 09:2026/NOBEN (trùng số TCCS) theo yêu cầu công ty 08/12/2026; Danh mục 101 SP chưa có mã số Cục cấp (ghi chú KT CHẤT LƯỢNG).

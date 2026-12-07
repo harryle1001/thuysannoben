@@ -43,7 +43,7 @@ Mở trên máy: phục vụ thư mục `xoay-360/` qua một máy chủ web b�
 
 - Kích thước bao bì thật nằm trong `kich-thuoc.json` (túi 227/250 g: 17 × 22 cm; 500 g: 18 × 26 cm; 3 kg và 5 kg: 31 × 39 cm; chai 1 lít Ø86 × 238 mm; chai 500 ml Ø79 × 165 mm). Đổi khổ thì sửa file này rồi chạy lại.
 - Dấu hợp quy CR là bản vẽ lại để xem; bản in dùng file gốc của VinaCert.
-- PRO ALGA NEW chưa có mã số tiếp nhận, PROZYM chưa có quy cách: đang để `[ĐIỀN]`.
+- PRO ALGA NEW: mã số tiếp nhận ghi 09:2026/NOBEN (trùng số TCCS) theo yêu cầu công ty 08/12/2026, Danh mục 101 SP chưa có mã Cục cấp.
 
 ## Bộ 14 sản phẩm Noben nhượng (giá net)
 

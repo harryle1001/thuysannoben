@@ -1,0 +1,21 @@
+BỘ FILE IN NHÃN – CÔNG TY TNHH NOBEN (08/12/2026)
+Liên hệ: 0934 246 420
+
+TRONG BỘ NÀY
+1-FILE-IN/          19 file in (mỗi sản phẩm 1 file) + 00-TAT-CA-NHAN-NOBEN.pdf (tất cả trong 1 file).
+2-TO-DUYET-MAU.pdf  Mỗi trang nhãn 1 tờ A4 có ô ký duyệt. In ra, khách hàng và nhà in ký trước khi chạy số lượng.
+3-BANG-DAT-IN.xlsx  Khổ, số mặt in, chất liệu và gia công đề xuất cho từng sản phẩm. Điền cột Số lượng.
+4-KIEM-TRA-FILE.txt Kết quả kiểm tra kỹ thuật từng file (khổ, tràn lề, phông, ảnh).
+
+THÔNG SỐ FILE
+- Khổ thành phẩm ghi trong tên file (rộng × cao, mm). Tràn lề 3 mm mỗi cạnh. TrimBox/BleedBox đã đặt trong PDF.
+- Nhãn chai 1 lít 161,8 × 100 mm (chai Ø86 × 238 mm); nhãn chai 500 ml 159,4 × 80 mm (chai Ø79 × 165 mm).
+- Túi 170 × 220 / 180 × 260 / 310 × 390 mm: trang 1 mặt trước, trang 2 mặt sau.
+- Chữ và hình vector, phông đã nhúng; nền vân giấy là ảnh 600 dpi.
+- Màu: RGB. Nhờ nhà in chuyển CMYK theo máy, gửi bản in thử màu (proof) để duyệt.
+- Ô "Số lô / NSX / HSD" để trống: in phun hoặc đóng dấu sau.
+
+NHỜ NHÀ IN
+1. Gửi bản vẽ khuôn bế thật của chai/túi nếu khác khổ trên, bên tôi chỉnh file.
+2. Báo giá theo chất liệu đề xuất trong bảng đặt in (hoặc đề xuất chất liệu khác phù hợp hàng thủy sản: chống nước, chống dầu).
+3. Gửi bản in thử màu trước khi in số lượng.
