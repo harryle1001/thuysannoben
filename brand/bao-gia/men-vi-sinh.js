@@ -9,7 +9,7 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const ROOT = path.join(__dirname, '..', '..');
-const OUT = path.join(__dirname, 'out');
+const OUT = process.env.OUT_DIR ? path.resolve(process.env.OUT_DIR) : path.join(__dirname, 'out');
 fs.mkdirSync(OUT, { recursive: true });
 const MIME = { '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg' };
 const data = (f) => `data:${MIME[path.extname(f)]};base64,${fs.readFileSync(f).toString('base64')}`;
@@ -32,6 +32,10 @@ const items = NHOM.flatMap(([nhom, mau, slugs]) => slugs.map((s) => {
   return { s, nhom, mau, ten: t.ten, qc: t.quy_cach, dv: DON_VI[t.quy_cach] || 'gói', ma: t.ma_so, tccs: t.tccs,
     cd: t.cong_dung.map((x) => x.replace(/[.\s]+$/, '')), tp: t.thanh_phan, le: net * 3, thung: THUNG[DON_VI[t.quy_cach] || 'gói'], si: net * 3 * THUNG[DON_VI[t.quy_cach] || 'gói'], img: path.join(ROOT, 'brand/san-tmdt/anh-moi', s + '.jpg') };
 }));
+// Báo giá riêng cho một khách: KHACH="anh Văn Lộc" GIAM=30 OUT_DIR=... node brand/bao-gia/men-vi-sinh.js
+// (file khách riêng không lưu vào kho vì kho web công khai)
+const KHACH = process.env.KHACH || '';
+const GIAM = +process.env.GIAM || 0;
 const today = new Date();
 const ngay = `${String(today.getDate()).padStart(2, '0')}/${String(today.getMonth() + 1).padStart(2, '0')}/${today.getFullYear()}`;
 
@@ -83,18 +87,20 @@ li::before{content:"";position:absolute;left:0;top:1.9mm;width:1.5mm;height:1.5m
 .gia span{display:block;text-align:left;font-size:7.4pt;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--c)}
 .gia b{font-family:PF;font-size:13pt;color:#0b2347}.gia em{font-style:normal;font-size:7.4pt;color:#4a5b78;margin-left:1mm}
 .gia .le{background:var(--c)}.gia .le span,.gia .le b,.gia .le em{color:#fff}
+.uu{margin-top:2.5mm;font-size:10pt;color:#0b2347}.uu b{color:#b4232c;font-size:11pt}
 .note{margin-top:4mm;font-size:8pt;color:#4a5b78;background:#f4f7fb;border-radius:8px;padding:3.5mm 4mm}.note b{color:#0b2347}
 .ft{position:absolute;left:14mm;right:14mm;bottom:8mm;display:flex;justify-content:space-between;font-size:8pt;color:#4a5b78;border-top:1px solid #d6deea;padding-top:2mm}.ft b{color:#0b2347}
 </style></head><body>
 ${pages.map((ps, k) => `<section class="page">${head(k + 1, pages.length)}
-${k === 0 ? `<div class="title"><p>Báo giá</p><h1>Men vi sinh, lợi khuẩn Noben</h1><span>Vi sinh xử lý nước, đáy ao và lợi khuẩn, men tiêu hóa trộn thức ăn cho tôm, cá. Bộ nhãn mới 2026.</span></div>` : '<div style="height:6mm"></div>'}
+${k === 0 ? `<div class="title"><p>${KHACH ? 'Báo giá gửi ' + esc(KHACH) : 'Báo giá'}</p><h1>Men vi sinh, lợi khuẩn Noben</h1><span>Vi sinh xử lý nước, đáy ao và lợi khuẩn, men tiêu hóa trộn thức ăn cho tôm, cá. Bộ nhãn mới 2026.</span></div>` : '<div style="height:6mm"></div>'}
 ${ps.map(card).join('')}
-${k === pages.length - 1 ? `<div class="note"><b>Ghi chú.</b> Giá tính bằng đồng Việt Nam, chưa gồm phí vận chuyển. <b>Giá lẻ</b> tính theo từng chai, gói. <b>Giá sỉ</b> tính theo thùng: chai 1 lít 16 chai/thùng, gói 30 gói/thùng. Liều dùng, cách dùng theo hướng dẫn in trên nhãn từng sản phẩm. Giá có thể thay đổi, vui lòng liên hệ để xác nhận trước khi đặt hàng.</div>` : ''}
+${k === pages.length - 1 ? `<div class="note"><b>Ghi chú.</b> Giá tính bằng đồng Việt Nam, chưa gồm phí vận chuyển. <b>Giá lẻ</b> tính theo từng chai, gói. <b>Giá sỉ</b> tính theo thùng: chai 1 lít 16 chai/thùng, gói 30 gói/thùng. Liều dùng, cách dùng theo hướng dẫn in trên nhãn từng sản phẩm. Giá có thể thay đổi, vui lòng liên hệ để xác nhận trước khi đặt hàng.${GIAM && KHACH ? `<p class="uu">Ưu đãi riêng: <b>giảm ${GIAM}%</b> trên giá báo trên cho ${esc(KHACH)}.</p>` : ''}</div>` : ''}
 ${foot}</section>`).join('')}
 </body></html>`;
 
 (async () => {
-  const f = path.join(OUT, 'BAO-GIA-MEN-VI-SINH-NOBEN');
+  const ten = KHACH ? 'BAO-GIA-GUI-' + KHACH.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'D').toUpperCase().replace(/[^A-Z0-9]+/g, '-') : 'BAO-GIA-MEN-VI-SINH-NOBEN';
+  const f = path.join(OUT, ten);
   fs.writeFileSync(f + '.html', html);
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 794, height: 1123 }, deviceScaleFactor: 2 });
