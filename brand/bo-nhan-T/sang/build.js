@@ -202,6 +202,7 @@ function right(p) {
   <p class="mfr"><b>Sản phẩm của:</b> <span class="k">${esc(sx.ten)}</span><br>${esc(vn(sx.dia_chi))}</p>
   <p class="mfr"><b>Sản xuất tại:</b> ${esc(vn(sx.dia_chi))}</p>
   <p class="row hot"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span><span class="k"><b>Website:</b> ${esc(data.phan_phoi.web)}</span></p>
+  ${p.email ? `<p class="row hot"><span class="k"><b>Email:</b> ${esc(p.email)}</span></p>` : ''}
   <div class="lotlines"><p><b>Số lô:</b></p><p><b>NSX:</b></p><p><b>HSD:</b></p></div>
   </div></section>`;
 }
