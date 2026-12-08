@@ -3,7 +3,7 @@
 # chai 1 lít, chai 500 ml (MEGA CID NEW), 8 túi bột (ảnh + file in PDF), ảnh 3D.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-export PLAYWRIGHT_BROWSERS_PATH="${PLAYWRIGHT_BROWSERS_PATH:-D:\ai-cache\ms-playwright}"
+[ -d "D:/ai-cache/ms-playwright" ] && export PLAYWRIGHT_BROWSERS_PATH="D:\ai-cache\ms-playwright" || true
 O=sang/out-chuan
 DPI=600 node sang/build.js --kieu chuan
 LABEL_H=80 SIDE_W=55 OUT_DIR=$O/chai-500ml DPI=600 node sang/build.js --kieu chuan --chi mega-cid-new
