@@ -5,7 +5,7 @@
 #   4-KIEM-TRA-FILE.txt   kiểm tra kỹ thuật từng PDF (khổ, tràn lề, phông nhúng, hệ màu, ảnh)
 #   00-DOC-TRUOC.txt      ghi chú gửi nhà in
 # Chạy: uv run --with pypdf --with reportlab --with openpyxl python sang/bo-nha-in.py [thư mục ra]
-import io, json, re, shutil, sys, datetime
+import io, os, json, re, shutil, sys, datetime
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 from pypdf import PdfReader, PdfWriter, Transformation, PageObject
@@ -28,8 +28,10 @@ data = json.loads((BO / "nhan" / "san-pham-son-ha.json").read_text(encoding="utf
 SP = {s["slug"]: s for s in data["san_pham"]}
 SX = data["san_xuat"]
 KT = json.loads((BO / "kich-thuoc.json").read_text(encoding="utf-8"))
-pdfmetrics.registerFont(TTFont("A", r"C:\Windows\Fonts\arial.ttf"))
-pdfmetrics.registerFont(TTFont("AB", r"C:\Windows\Fonts\arialbd.ttf"))
+_W = r"C:\Windows\Fonts"
+_F = (_W + r"\arial.ttf", _W + r"\arialbd.ttf") if os.path.exists(_W) else ("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf")
+pdfmetrics.registerFont(TTFont("A", _F[0]))
+pdfmetrics.registerFont(TTFont("AB", _F[1]))
 ngay = datetime.date.today().strftime("%d/%m/%Y")
 
 files = sorted(f for f in SRC.glob("[0-9][0-9]-*.pdf") if not f.name.startswith("00-"))
