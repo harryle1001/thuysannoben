@@ -12,7 +12,11 @@
   "hotline": "0934 246 420",
   "email": "thuocthuysannoben@gmail.com",
   "zalo": "0934246420",
-  "facebook": "",
+  "facebook": "https://www.facebook.com/107785190995978",
+  "social": [
+    { "name": "Facebook", "url": "https://www.facebook.com/107785190995978" },
+    { "name": "TikTok", "url": "https://www.tiktok.com/@thuysannoben" }
+  ],
   "founded_years": "22",
   "founded_year": "2002",
   "vision": "Phát triển Noben thành nhà sản xuất và cung cấp thuốc thủy sản chuyên nghiệp, có chất lượng và uy tín hàng đầu tại Việt Nam.",
