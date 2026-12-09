@@ -494,9 +494,9 @@ const TOPIC_TITLE = {
   'tin-tuc': 'Tin tức thủy sản: giá tôm, xuất khẩu, vụ nuôi – Noben',
   'dai-ly': 'Mở đại lý thuốc thủy sản, gia công nhãn riêng – Noben',
 };
-function renderPostList(res, { title, intro, list, path, description }) {
+function renderPostList(res, { title, metaTitle, intro, list, path, description }) {
   res.render('pages/posts', {
-    meta: { title: `${title} – Thủy sản Noben`, description },
+    meta: { title: `${metaTitle || title} – Thủy sản Noben`, description },
     heading: title,
     intro,
     list,
@@ -529,6 +529,7 @@ router.get('/ky-thuat-nuoi/:topic', (req, res, next) => (c.topicBySlug[req.param
 router.get('/tin-tuc', (req, res) =>
   renderPostList(res, {
     title: 'Tin tức',
+    metaTitle: 'Tin tức nhà máy và hoạt động Công ty Noben',
     intro: 'Hoạt động của Công ty TNHH Noben, nhà máy và đội ngũ.',
     description: 'Tin tức, hình ảnh nhà máy và hoạt động của đội ngũ Công ty TNHH Noben, nhà sản xuất thuốc thủy sản, men vi sinh, khoáng cho tôm tại Củ Chi, TP.HCM.',
     list: c.posts.filter((p) => p.category === 'cong-ty' || p.category === 'tin-tuc'),
@@ -710,7 +711,7 @@ router.get('/video', (req, res) =>
 router.get('/lien-he', (req, res) => {
   const product = c.productBySlug[req.query['san-pham']];
   res.render('pages/contact', {
-    meta: { title: 'Liên hệ – Thủy sản Noben', description: `Liên hệ Thủy sản Noben: gọi ${c.company.hotline}, Zalo hoặc để lại lời nhắn, kỹ thuật viên gọi lại tư vấn miễn phí về thuốc thủy sản, đặt hàng và làm đại lý.` },
+    meta: { title: 'Liên hệ mua thuốc thủy sản, làm đại lý – Thủy sản Noben', description: `Liên hệ Thủy sản Noben: gọi ${c.company.hotline}, Zalo hoặc để lại lời nhắn, kỹ thuật viên gọi lại tư vấn miễn phí về thuốc thủy sản, đặt hàng và làm đại lý.` },
     prefill: { product: product ? product.name : '', need: product ? 'Mua sản phẩm' : String(req.query['nhu-cau'] || '') },
     needs: leads.NEEDS,
     sent: req.query.da_gui === '1',
@@ -757,7 +758,7 @@ router.post('/lien-he', async (req, res, next) => {
       if (wantsJson) return res.status(422).json({ ok: false, errors });
       if (req.body.lang === 'en') return res.redirect(303, '/en/contact');
       return res.status(422).render('pages/contact', {
-        meta: { title: 'Liên hệ – Thủy sản Noben', noindex: true },
+        meta: { title: 'Liên hệ mua thuốc thủy sản, làm đại lý – Thủy sản Noben', noindex: true },
         prefill: {},
         needs: leads.NEEDS,
         sent: false,
