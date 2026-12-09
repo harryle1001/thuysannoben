@@ -1461,7 +1461,7 @@ RK5CYII="/>
 <path transform="matrix(.24,0,0,.24,52.8,198)" d="M55.810064 89.739498H744.6923V1027.9718H55.810064Z" clip-rule="evenodd"/>
 </clipPath>
 <clipPath id="clip_96">
-<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M129 30H176V31H129Z"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M126 29H176V30H126Z"/>
 </clipPath>
 <g id="mask_97_contents">
 <rect x="0" y="0" width="100%" height="100%" fill="white"/>
@@ -1474,16 +1474,17 @@ RK5CYII="/>
 <path transform="matrix(.24,0,0,.24,52.8,198)" d="M55 89H745V1028H55Z" clip-rule="evenodd"/>
 </clipPath>
 <g clip-path="url(#clip_99)">
-<image x="183" y="228" width="49" height="2" xlink:href="data:image/png;base64,
-iVBORw0KGgoAAAANSUhEUgAAADEAAAACCAYAAADxcjQfAAAACXBIWXMAAA7EAAAO
-xAGVKw4bAAABTklEQVR4nFXPoa8BAQDA4SuKQlEUAoVwAoVAIJhAMJvZboLZzGaz
-mc1sNhPMBBPMTDBBuAkmCCaYQCBQCATKFRcoivLzJry99/0Hn8CP9/vN6/Xi+Xyi
-qiqKonC73bhcLpxOJw6HA7vdjs1mw2q1YrFYMJvNmE6njMdjRqMRw+GQfr9Pt9ul
-3W7TbDap1+tUq1XK5TLFYpF8Pk82myWdTpNMJkkkEsRiMSKRCKFQiEAggM/nw+Px
-4HK5cDgc2O12rFYrZrMZo9GIwWBAr9ej1WrRaDQIgoDwN/F4PLjf79/E9XrlfD5z
-PB7Z7/dst1vW6zXL5ZL5fP5NTCYTZFn+JgaDAb1ej06nQ6vVotFoUKvVqFQqlEol
-CoUCuVyOTCZDKpVCkiTi8TjRaJRwOEwwGMTv9+P1enG73TidTkRRxGazYbFYMJlM
-vwmdTvcv8QEVPfQn0fnHrgAAAABJRU5ErkJggg=="/>
+<image x="180" y="227" width="52" height="2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAADQAAAACCAYAAAAXW/9bAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAABeklEQVR4nB3PMYsxAACAYcMZGNzA4AYGBgYGBgYGNzAwSElJSUlJ
+SUlJSckgyaDrMkgySDJIl+EGGRgYGBgYzsDA4AaGMzC89333/INHwD/3+52fnx8u
+lwvn85nj8ch+v+fr64vNZsNqtWKxWDCbzZhMJoxGIz4/P/n4+KDf79Ptdmm32zSb
+Ter1Ou/v71SrVcrlMsVikXw+TzabJZ1Ok0wmicfjRKNRwuEwwWAQv9+P1+vF7Xbj
+dDqx2+3YbDYsFgsmkwmDwYBOp0Oj0aBSqVAoFMjlcqRSKRKJBJFIxNPTEwKBAMH/
+0OPx4Ha7cb1e+f7+5nQ6cTgc2O12bLdb1us1y+WS+XzOdDplPB7/hYbDIYPBgF6v
+R6fTodVq0Wg0qNVqvL29UalUKJVKFAoFcrkcmUyGVCpFIpEgFosRiUQIhUIEAgF8
+Ph8ejweXy4XD4eD19RWr1YrZbMZoNKLX69FqtajVapRKJS8vL8hkMp6fnxGLxQiF
+wr/QL3eLAyH8G9/AAAAAAElFTkSuQmCC"/>
 </g>
 </g>
 </g>
@@ -1495,7 +1496,7 @@ vwmdTvcv8QEVPfQn0fnHrgAAAABJRU5ErkJggg=="/>
 <path transform="matrix(.24,0,0,.24,52.8,198)" d="M55 89H745V1028H55Z" clip-rule="evenodd"/>
 </clipPath>
 <clipPath id="clip_101">
-<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M80 125H176V126H80Z"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M79 139H176V140H79Z"/>
 </clipPath>
 <g id="mask_102_contents">
 <rect x="0" y="0" width="100%" height="100%" fill="white"/>
@@ -1508,21 +1509,21 @@ vwmdTvcv8QEVPfQn0fnHrgAAAABJRU5ErkJggg=="/>
 <path transform="matrix(.24,0,0,.24,52.8,198)" d="M55 89H745V1028H55Z" clip-rule="evenodd"/>
 </clipPath>
 <g clip-path="url(#clip_104)">
-<image x="134" y="325" width="98" height="2" xlink:href="data:image/png;base64,
-iVBORw0KGgoAAAANSUhEUgAAAGIAAAACCAYAAACjUQlUAAAACXBIWXMAAA7EAAAO
-xAGVKw4bAAACPElEQVR4nJXR70ejAQDA8YlEzMgSM7LENFliNlOalFVKyiqlLVvT
-9ENLpZZKSZJJkiRJkiQzSTIziZRllpJNpERKJMaMSOR718M9b+7Fuc+/8JHw2/f3
-N19fX3x+fvLx8UEqlSKZTJJIJHh/f+ft7Y3X11een595enri8fGR+/t77u7uuL29
-JRaLcXNzw9XVFdFolEgkQjgc5uzsjNPTU05OTgiFQgSDQQKBAIeHhxwcHLC/v4/f
-72dvb4/d3V12dnbY2tpic3OTjY0N1tbWWF1dZWVlhaWlJRYXF1lYWGB+fp65uTlm
-Z2eZnp5mcnKS8fFxPB4PIyMjDA0NMTAwQH9/P729vXR3d9PV1UVnZyd2ux2bzUZ7
-ezutra00NzdjsVhoaGigvr6e2tpaqqurMZvNVFRUUF5eTllZGSUlJRiNRvR6PTqd
-juLiYrRaLYWFhRQUFKBWq8nPz0elUpGbm4tSqUShUJCTk4NcLicrKwuZTIZUKiUz
-M5OMjAzS09NJS0tDIpEg+Z+Il5cXMeLh4UGMiMfjQsT19TWXl5dCxMXFBefn52LE
-8fGxkPETcXR0JGT8ifD5fGLE9va2GLG+vi5GLC8vCxk/EV6vV8j4iZiZmWFqaoqJ
-iQnGxsYYHR1leHiYwcFB3G43fX199PT04HK5cDqdOBwOOjo6sFqttLW10dLSQlNT
-E42NjUJEXV0dNTU1VFVVUVlZKUSYTCZKS0uFCIPBIEYUFRUJERqNRozIy8v7KyI7
-O/ufEb8A0dnnPPvfztEAAAAASUVORK5CYII="/>
+<image x="133" y="339" width="99" height="2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAGMAAAACCAYAAABMk2JqAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAACTUlEQVR4nG3RbSuzYQCA4bWSEqmlRLLUItFKJJJFmrw0iYaYaCwm
+8hKWCa0laUmSJElLS2tJa0lLkkhEmpRItBIpKdFqKZ3Ps+vD/YXjLxwy/vv5+eH7
++5twOEwoFOLr64uPjw/e3995e3vj9fWVl5cXnp6eCAaDPD4+cn9/z93dHTc3N1xf
+X3N1dcXl5SUXFxecnZ1xcnLC8fExh4eHHBwcsLe3h9/vZ3d3F5/Ph9frZXt7G4/H
+g9vtZnNzE5fLhdPpZH19nbW1NVZWVlheXmZpaYmFhQXm5+eZm5vD4XAwMzPD9PQ0
+drudqakpJiYmsFqtWCwWRkZGGBoaYmBggL6+Pnp6euju7sZkMtHR0UF7ezutra20
+tLTQ1NREQ0MD9fX11NbWUlNTQ3V1NZWVlZSXl1NWVkZpaSkajYaioiIKCwvJz88n
+Ly+PnJwc1Go12dnZZGZmkpGRgUqlIi0tDaVSSUpKCsnJySQmJpKQkIBCoSA+Pp64
+uDhiYmKIjo4mKioKuVyOTCZD9lfG5+fnr4zn52cp4+HhQWTc3t5KGYFAQGScn59z
+enoqMo6OjkTG/v6+lLGzsyNlbG1tSRmRiI2NDZERiVhdXZUyFhcXpYxIxOzsrMiI
+RNhsNiYnJxkfH2dsbIzR0VGGh4cZHBykv7+f3t5ezGYzXV1ddHZ2YjQaaWtrw2Aw
+0NzcTGNjI3q9nrq6OpGh0+moqqqioqICrVYrMkpKSiguLhYZBQUFIiM3N1fKyMrK
+Ehnp6elSRmpqqshISkr6lREbG/tnxj8zPexwbk8UPwAAAABJRU5ErkJggg=="/>
 </g>
 </g>
 </g>
@@ -1952,7 +1953,7 @@ QmCC"/>
 <path transform="matrix(.24,0,0,.24,270.72,198)" d="M55 89H745V1121H55Z" clip-rule="evenodd"/>
 </clipPath>
 <clipPath id="clip_190">
-<path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" d="M44 152H176V153H44Z"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" d="M44 150H176V151H44Z"/>
 </clipPath>
 <g id="mask_191_contents">
 <rect x="0" y="0" width="100%" height="100%" fill="white"/>
@@ -1965,23 +1966,23 @@ QmCC"/>
 <path transform="matrix(.24,0,0,.24,270.72,198)" d="M55 89H745V1121H55Z" clip-rule="evenodd"/>
 </clipPath>
 <g clip-path="url(#clip_193)">
-<image x="315" y="352" width="135" height="2" xlink:href="data:image/png;base64,
+<image x="315" y="350" width="135" height="2" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAIcAAAACCAYAAAByms9hAAAACXBIWXMAAA7EAAAO
-xAGVKw4bAAACkUlEQVR4nKXS+SsrAADA8UmSJGFJ0pKcSVrCnEmS+0xyzLmNlvu+
-JUmSJEnSkiRJkiRJch9J0mKuJElyJkla8n0vv71ej9X71vc/+Aj43efnJx8fH2i1
-Wt7f33l7e+P19ZWXlxeen595enri8fGR+/t7bm9vubm54fr6mqurKy4vL7m4uOD8
-/JyzszNOT085Pj5Go9FwcHCAWq1mf3+fvb09dnd32dnZYXt7m62tLTY2NlhbW2Nl
-ZYWlpSUWFxdZWFhgfn6eubk5ZmdnmZmZYXp6mqmpKSYnJ5mYmGB8fJyxsTFGR0cZ
-GRn5enh4mKGhIVQqFYODgwwMDNDf309fXx+9vb309PTQ3d1NV1cXnZ2ddHR00N7e
-TltbG62trbS0tNDc3ExjYyMNDQ3U1dVRU1NDVVUVFRUVlJWVUVJSQlFREQUFBSiV
-SvLz88nLy0Mul5Obm0t2djaZmZlIpVLS0tJISUkhOTmZpKQkEhMTSUhIIC4ujpiY
-GKKiooiIiCAsLIzQ0FBCQkIIDg4mKCiIwMBAAgIC8PPzw8fHB29vbzw9PfHw8EAs
-FuPu7o6bmxuurq64uLjg7OyMo6Mj9vb22NnZYWtri0gkwsbGBmtra6ysrLC0tEQo
-FGJhYYGZmRmmpqaYmJhgbGyMkZERhoaGGBgYoK+vj56eHgKBAIGuOB4eHri7u/sR
-x8nJCUdHRxweHn6LY3Nzk/X1dVZXV1leXv4vHD/B0BVHU1PTF476+npqa2uprq6m
-srKS8vJySktLKS4uprCw8A8cCoUCmUxGTk4OWVlZZGRkkJ6eTmpq6l844uPjiY2N
-JTo6msjISMLDw/+Jw9/fH19fXyQSCV5eXt/icHJywsHBQScc5ubmOuP4BbwDn/4d
-pqfKAAAAAElFTkSuQmCC"/>
+xAGVKw4bAAACm0lEQVR4nKXS9yssAADA8ZMkSTKSLkn2JUk6myTZzkri7J2990iS
+JEmSJEmXdEmSJEn2SJeks5N0ScZJkiT5vpcf3i/vhXrf+v4HHwG/+/j44P39nbe3
+N15fX3l5eeH5+ZmnpyceHx95eHhArVZzd3fHzc0N19fXXF1doVKpuLy85OLigvPz
+c87Ozjg9PeX4+JjDw0OUSiX7+/vs7e2xu7uLQqFgZ2eH7e1ttra22NjYYG1tjZWV
+FZaWllhcXGRhYYH5+Xnm5uaYnZ1lZmaG6elppqammJycZGJiArlczvj4OGNjY8hk
+ss9HR0cZGRlheHiYoaEhBgcHGRgYoL+/n76+Pnp7e+np6aG7u5uuri46Ozvp6Oig
+vb2dtrY2WltbaWlpoampicbGRurr66mtraW6uprKykrKy8spLS2luLiYwsJC8vPz
+ycvLIzc3l+zsbDIzM0lPTyc1NZXk5GSkUikJCQnEx8cTFxdHbGwsMTExREVFIZFI
+CA8PJzQ0lODgYAIDAwkICMDf3x8/Pz98fX3x8fHBy8sLDw8P3NzcEIvFuLi44Ozs
+jJOTE46Ojjg4OCASibC3t8fW1hZra2ssLS2xsLDA3NwcMzMzhEIhpqammJiYYGxs
+jJGREQYGBujr66Onp4euri46Ojpoa2ujpaWFpqYmGhoaCAQCBD/FcX9/z+3t7bc4
+Tk5OODo64uDg4Escm5ubrK+vs7q6yvLy8n/h+A7GT3E0Nzd/4mhoaKCuro6amhqq
+qqqoqKigrKyMkpISioqKKCgo+IMjJyeHrKwsMjIySEtLIyUlhaSkJBITE//CER0d
+TWRkJBEREYSFhRESEkJQUNA/cXh7e+Pp6Ym7uzuurq5f4rCzs8PGxgYrK6tvcRga
+Gv4Yxy+2kJ/1Sy++SwAAAABJRU5ErkJggg=="/>
 </g>
 </g>
 </g>
@@ -1993,7 +1994,7 @@ pqfKAAAAAElFTkSuQmCC"/>
 <path transform="matrix(.24,0,0,.24,270.72,198)" d="M55 89H745V1121H55Z" clip-rule="evenodd"/>
 </clipPath>
 <clipPath id="clip_195">
-<path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" d="M63 218H176V219H63Z"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" d="M63 216H176V217H63Z"/>
 </clipPath>
 <g id="mask_196_contents">
 <rect x="0" y="0" width="100%" height="100%" fill="white"/>
@@ -2006,22 +2007,22 @@ pqfKAAAAAElFTkSuQmCC"/>
 <path transform="matrix(.24,0,0,.24,270.72,198)" d="M55 89H745V1121H55Z" clip-rule="evenodd"/>
 </clipPath>
 <g clip-path="url(#clip_198)">
-<image x="334" y="419" width="116" height="2" xlink:href="data:image/png;base64,
+<image x="334" y="417" width="116" height="2" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAHQAAAACCAYAAACJ4fj7AAAACXBIWXMAAA7EAAAO
-xAGVKw4bAAACdklEQVR4nI3R+UcrAADA8UkSSVKSZEnSYZIOSadJ65C1LumUah26
-Dx3bSpIkmSRJkkySZGaSJNMhySpJh2TKTFKSRDL59uyHsdd79PkXPgL++Pr6wmq1
-8vn5ycfHB+/v77y9vfH6+srLywtPT088Pj7y8PCAxWLBbDZzd3eHyWTi9vaWm5sb
-rq6uuLi44Pz8nLOzM05OTjAajRwdHXF4eMjBwQF7e3vs7OxgMBjY3t5mc3OTjY0N
-1tfX0ev16HQ6tFota2trrK6usrKywtLSEhqNhsXFRRYWFpifn2dubo7Z2VlmZmaY
-mppicnIStVrNxMQE4+PjjI2NMTo6ysjICMPDwwwODqJSqVAoFPT19dHT00NXVxcd
-HR20tbXR0tJCU1MTDQ0N1NXVUVtbS3V1NVVVVVRUVFBWVkZJSQnFxcUUFhaSn5+P
-TCZDKpWSk5NDVlYWGRkZpKenk5aWhlgsJiUlhaSkJBISEoiPjycuLo6YmBiioqKI
-jIwkIiICkUhEWFgYISEhBAcHExQURGBgIEKhEH9/f/z8/PD19cXHxwcvLy88PT3x
-8PDA3d0dNzc3XF1dcXFxwdnZGScnJwQCAYLfhD4/P/8Ivb+/dwi9vr7m8vLSHnp6
-esrx8bFD6P7+Pru7u/bQra0te+r/QpeXl+2p/wqdnp7+kfp36NDQEAMDAyiVSvr7
-++nt7aW7u5vOzk7a29tpbW2lubmZxsZG6uvrkcvl1NTU2EIrKyspLy+ntLTUFlpU
-VERBQQF5eXnk5ubaQrOzs8nMzEQikdhDU1NTSU5OJjEx0R4aGxtLdHS0Q2h4eDih
-oaEOoQEBAT9Cvb29fxX6DYShQVeVvNUCAAAAAElFTkSuQmCC"/>
+xAGVKw4bAAACcElEQVR4nI3RaysrAACA4SVJSRJpSdNawpLkkhZmSa5p7omZyV3a
+MHInSZIkSZIkaUmStCRJYkuSkZZIEmlJJEktSa+TD6sd55TnLzwC/vj8/OTj44P3
+93fsdjtvb2+8vr7y8vLC8/Mzj4+PPDw8cH9/j81m4+7ujpubG66vr7m6uuLy8pLz
+83POzs6wWq2cnp5yfHzM0dERh4eHHBwcsL+/j8lkYnd3l52dHba3t9nc3GRjY4P1
+9XWMRiNra2usrq6ysrLC8vIyS0tLGAwGFhYWmJ+fZ25ujtnZWWZmZpienmZqaoqJ
+iQnGx8cZGxtjdHSUkZERhoeHGRoaYnBwkIGBAfr6+ujp6aGrq4uOjg7a2tpoaWmh
+ubmZxsZGtFotDQ0N1NXVUVNTQ1VVFRUVFWg0GtRqNSqViuLiYoqKiigoKCAvL4+c
+nByUSiVZWVlkZGSQlpZGSkoKycnJJCUlkZiYSEJCAnFxcchkMmJjY4mOjiYyMpKI
+iAjCw8MJCwsjNDSU4OBggoKCkEgkiMViRCIRAQEB+Pv7IxQK8fPzw8fHB29vb7y8
+vPD09MTDwwN3d3fc3NxwdXXFxcUFgUCA4DehT09PP0Jvb2+dQi8uLpxCT05OsFgs
+TqFms5m9vT1H6NbWliP1f6GLi4uO1H+FTk5O/kj9O7S/v5/e3l66u7vp7Oykvb2d
+1tZW9Ho9TU1N6HS679D6+npqa2uprq6msrKS8vJyysrKKC0tpaSk5Du0sLCQ/Px8
+cnNzyc7O/g7NzMwkPT2d1NRUR6hCoUAulxMfH+8IjYmJISoqyilUKpUSEhLiFBoY
+GPgj1NfX91ehX3Y3QU60hETIAAAAAElFTkSuQmCC"/>
 </g>
 </g>
 </g>
@@ -3836,136 +3837,141 @@ PzQaEJw3A4x5AAAAAElFTkSuQmCC"/>
 </g>
 </g>
 <g clip-path="url(#clip_95)">
-<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 58H176V59H13Z" fill="#f2c14e" fill-opacity=".55"/>
-<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 84H176V85H13Z" fill="#f2c14e" fill-opacity=".55"/>
-<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 111H176V112H13Z" fill="#f2c14e" fill-opacity=".55"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.95" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="32" x="13 19.559433 26.483979 33.70221 40.76169 47.686235 50.62619 57.13005">TH&#x00c0;NH PH</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.95" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="32" x="64.054599">&#x1ea6;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.95" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="32" x="71.27283">N</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="6.84" font-family="BeVietnamPro-Medium, 'Be Vietnam Pro Medium'" font-weight="500"><tspan y="32" x="84.390628 87.42229 90.36519 92.891178 97.29524 101.24866 105.67325 107.2437 109.97493 111.54538 115.143268 119.567859">(trong 1 kg)</tspan></text>
+<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 57H176V58H13Z" fill="#f2c14e" fill-opacity=".55"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 83H176V84H13Z" fill="#f2c14e" fill-opacity=".55"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 99H176V100H13Z" fill="#f2c14e" fill-opacity=".55"/>
+<path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 125H176V126H13Z" fill="#f2c14e" fill-opacity=".55"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.75" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="32" x="13 19.402298 26.161087 33.206636 40.097185 46.855974 49.724245 56.07228">TH&#x00c0;NH PH</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.75" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="32" x="62.83107">&#x1ea6;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.75" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="32" x="69.87662">N</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="6.66" font-family="BeVietnamPro-Medium, 'Be Vietnam Pro Medium'" font-weight="500"><tspan y="32" x="82.828128 85.78346 88.65227 91.114917 95.40814 99.262058 103.57526 105.10617 107.76865 109.29956 112.807209 117.12041">(trong 1 kg)</tspan></text>
 <g clip-path="url(#clip_96)">
 <g mask="url(#mask_97)">
 <g clip-path="url(#clip_100)">
-<image x="183" y="228" width="49" height="2" xlink:href="data:image/png;base64,
-iVBORw0KGgoAAAANSUhEUgAAADEAAAACCAYAAADxcjQfAAAACXBIWXMAAA7EAAAO
-xAGVKw4bAAAAHElEQVR4nGP4eNDv/1DGDCAw0I6gBD/d4QX2BACw9B+XUf0qZAAA
-AABJRU5ErkJggg=="/>
+<image x="180" y="227" width="52" height="2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAADQAAAACCAYAAAAXW/9bAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAAF0lEQVR4nGP4eNDv/3DBDCAw0I6gtocAAN8xqifVpEMAAAAASUVO
+RK5CYII="/>
 </g>
 </g>
 </g>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="49" x="13 17.960144 22.6848 27.19603 29.13887 31.015488 32.892107 37.05745 40.79596 42.488588 46.227098 51.025346 55.823595 57.51622 60.746934 67.318759 69.2616 73.478458">Bacillus spp (min)</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="51.453126" x="128.95313 132.12497 136.59941 139.77126">1x10</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="6.14" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="48" x="144.9375">9</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="51.453126" x="149.23438 150.927 155.55599 158.67647 163.00373 166.98509 171.10587"> cfu/kg</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="68" x="13">G</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="68" x="18.762299">&#x1ed3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="68" x="23.560547 30.13237 31.824997 36.336229 41.14183 45.65306 47.345689 51.85692">m c&#x00e1;c ch</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="68" x="56.14737">&#x1ee7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="68" x="60.49669 64.71355 69.44556 71.13818 76.09833 80.82298 85.33421 87.277057 89.15367 91.03029 95.19563 98.93414 100.62677 102.50339 104.44623 108.95746 113.24791 117.65611 121.87297 123.81581 126.435398 131.16005 134.04488 140.6167 142.55954 146.29805">ng Bacillus licheniformis,</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="79" x="13 17.960144 22.6848 27.19603 29.13887 31.015488 32.892107 37.05745 40.79596 42.488588 49.06041 53.431764 58.016374 62.593629 65.59599 70.004199 73.03642 74.97926 79.14461 85.71643 87.94629 89.638919 94.59906 99.323719 103.834949 105.77779 107.6544 109.53102 113.696369 117.434879 119.1275 125.699329 130.10753 133.77234 138.18054 142.25 145.25237 149.66057 152.6928 154.63564 159.14687 163.31221">Bacillus megaterium, Bacillus mesentericus</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="13 18.70343">Ch</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="22.993882">&#x1ea5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="27.799485 30.94925">t </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="32.641878 37.661119">&#x0111;&#x1ec7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="42.142915 48.714738 50.407365 53.638078 58.436326 62.62343 66.73726 69.887027 72.47705 77.201709 80.866519 85.27472 86.96735 93.53917 98.263828 102.48068 107.20534 111.27469 115.30719 120.10544 122.695468 127.27272 130.27509 134.68329 137.914 139.60663">m (dextrose monohydrate) v</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="143.84557">&#x1eeb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="95" x="148.19489">a</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="105" x="13 17.871842">&#x0111;&#x1ee7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="95" x="163.8125 166.98435 171.10512">1kg</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.95" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="128" x="13 20.305542 27.99208 35.05156 42.436479 45.376436">C&#x00d4;NG D</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.95" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="128" x="52.451799">&#x1ee4;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.95" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="128" x="59.487474 66.54695">NG</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="49" x="13 17.833847 22.438187 26.834549 28.72792 30.556748 32.385576 36.444856 40.088167 41.7377 45.381013 50.057069 54.733125 56.38266 59.531114 65.93559 67.828968 71.938449">Bacillus spp (min)</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="51.390626" x="130.15625 133.24733 137.60784 140.69892">1x10</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="5.98" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="48" x="145.73438">9</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="51.390626" x="149.92188 151.57141 156.08252 159.1235 163.34056 167.22054 171.23647"> cfu/kg</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="67" x="13">G</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="67" x="18.61557">&#x1ed3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="67" x="23.291626 29.696106 31.345643 35.742006 40.425233 44.821596 46.47113 50.867494">m c&#x00e1;c ch</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="67" x="55.04869">&#x1ee7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="67" x="59.287263 63.396745 68.008258 69.65779 74.49164 79.09598 83.49234 85.38571 87.21454 89.043369 93.102649 96.74596 98.39549 100.22432 102.11769 106.51405 110.69525 114.991199 119.10068 120.99405 123.547 128.15134 130.9627 137.36719 139.26056 142.90387 145.07695 146.72649 151.56034 156.16468 160.56104 162.4544 164.28324 166.11206 170.17134">ng Bacillus licheniformis, Bacillus</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="77" x="13 19.40448 23.66452 28.132431 32.59317 35.519136 39.81508 42.77005 44.66342 48.722703 55.127183 57.300264 58.9498 63.783647 68.387989 72.78435 74.67772 76.506549 78.33537 82.39465 86.037967 87.6875 94.09198 98.387928 101.95944 106.25539 110.22127 113.14723 117.44318 120.39815 122.29152 126.68788 130.74716">megaterium, Bacillus mesentericus</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="93" x="13 18.651429">&#x0110;&#x1ed9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="93" x="23.327485"> </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="93" x="24.97702">&#x1ea9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="93" x="29.660248 36.064729 37.714265 40.862718 47.267198 51.871538 55.880617">m (max)</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="93" x="161.60938 164.70046 169.72077">10%</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="13 18.558197">Ch</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="22.739396">&#x1ea5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="27.422623 30.492188">t </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="32.141725 37.033098">&#x0111;&#x1ec7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="41.400774 47.805253 49.45479 52.60324 57.279298 61.359849 65.36893 68.43849 70.96266 75.567 79.13852 83.43446 85.084 91.48848 96.09282 100.2023 104.80664 108.772449 112.70235 117.3784 119.90257 124.36331 127.289279 131.58522 134.73368 136.38321">m (dextrose monohydrate) v</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="140.5142">&#x1eeb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="109" x="144.75278">a</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="120" x="13 17.747773">&#x0111;&#x1ee7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="109" x="164.125 167.21608 171.23201">1kg</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.75" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="142" x="13 20.130799 27.63359 34.52414 41.732439 44.600709">C&#x00d4;NG D</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.75" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="142" x="51.50676">&#x1ee4;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.75" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="142" x="58.374055 65.2646">NG</tspan></text>
 <g clip-path="url(#clip_101)">
 <g mask="url(#mask_102)">
 <g clip-path="url(#clip_105)">
-<image x="134" y="325" width="98" height="2" xlink:href="data:image/png;base64,
-iVBORw0KGgoAAAANSUhEUgAAAGIAAAACCAYAAACjUQlUAAAACXBIWXMAAA7EAAAO
-xAGVKw4bAAAAHklEQVR4nGP4eNDv/ygeQHzI7z8DCAy4Q0Y6hkYEACuLRV/WUlJw
-AAAAAElFTkSuQmCC"/>
+<image x="133" y="339" width="99" height="2" xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAGMAAAACCAYAAABMk2JqAAAACXBIWXMAAA7EAAAO
+xAGVKw4bAAAAHUlEQVR4nGP4eNDv/ygeYHzI7z8DCAy4Q0YxPDIAmMhLXRqFk8gA
+AAAASUVORK5CYII="/>
 </g>
 </g>
 </g>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="21.46875 27.231049 29.17389 33.52321 38.321458 40.014085 44.812334 49.102785 53.908388 58.125246 59.81787">Gi&#x00fa;p ph&#x00e2;n h</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="64.10832">&#x1ee7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="68.45764 72.74809 74.44072 81.01254 85.36186 89.57872 91.27135 96.032749 100.83835 102.530979">y m&#x00f9;n b&#x00e3; h</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="106.82143">&#x1eef;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="111.170749 115.33609 117.02872">u c</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="121.53995">&#x01a1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="126.2646 128.49446 130.18709 133.33686">, th</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="137.6273">&#x1ee9;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="141.97663 146.48786">c </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="148.18048">&#x0103;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="142" x="152.98609">n</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="21.46875 24.618515">th</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="28.908967">&#x1eeb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="33.258287 37.98294 40.2128 41.905427 45.798158 50.60376 55.11499 56.807619">a, x&#x00e1;c t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="59.957384">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="64.762989 69.48764 71.18027 74.18263 78.988239 83.20509 85.43495 87.12758 91.92583 96.21628 101.02188 105.23874 106.931369 109.93373 114.73198 121.3038 122.99643 126.146198 128.17736 132.68859 136.97904 138.67166">o t&#x00e0;n, ph&#x00e2;n t&#x00f4;m t&#x00ed;ch t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="141.82143">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="146.17075"> </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="147.86338">&#x1edf;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="152.66162"> </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="154.35425">&#x0111;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="153" x="159.22609 163.92115">&#x00e1;y</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="163" x="21.46875 26.193406 30.91806">ao.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.777729,338.57563)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="21.46875 27.231049">Gi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="29.17389">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="33.979494 40.551317 42.243944 46.32834 50.61879 52.64995">m kh&#x00ed; </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="54.342576 59.361818">&#x0111;&#x1ed9;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="64.160068 68.671298 70.36392 75.7509 81.26341 86.12053 88.35039 90.043018 95.33443 100.125308 104.79845 107.028308 108.72093">c NH3, H2S, c</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="113.23216">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="118.037769 119.980609 121.67323 124.823 129.11345">i thi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="131.05629">&#x1ec7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="135.53809 139.75495 141.44757 145.9588">n ch</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="150.24925">&#x1ea5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="176" x="155.05486">t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="21.46875">l</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="23.345368 27.694855">&#x01b0;&#x1ee3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="32.493104 36.70996 41.44197 43.134599 49.70642 54.50467 56.44751 58.140138 61.2899">ng m&#x00f4;i tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="64.17473 68.524219">&#x01b0;&#x1edd;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="73.322467 77.53932 82.27133 83.96396 88.688617 93.41327 95.105899 99.322757 103.4881 108.28635 110.22919 112.459049 114.15167 118.88368">ng ao nu&#x00f4;i, gi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="120.82652">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="187" x="125.632129 132.20395 133.89658 140.4684 144.81772 146.76056 148.45319 152.74364 157.54189 159.48473">m m&#x00f9;i h&#x00f4;i.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.777729,373.062)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="21.46875">H</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="26.686463">&#x1ed7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="31.48471 33.177339 36.327104"> tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="39.21193">&#x1ee3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="44.010179 45.702806 47.579423 52.385026 58.95685 60.649477"> l&#x00e0;m s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="64.387989">&#x1ea1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="69.19359 73.70482 77.99527 79.6879 83.904758">ch nh</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="88.195209">&#x1edb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="92.993457 96.14322 97.835849">t b</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="102.634098">&#x1ea1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="107.4397 110.58946 112.81932 114.51195 118.728809">t, nh</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="123.01926">&#x1edb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="127.817508 130.96727 132.6599">t n</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="136.87676 141.22624">&#x01b0;&#x1edb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="200" x="146.02449 150.53572 152.22835 156.953">c ao</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="211" x="21.46875 25.685608 29.850953 34.6492 36.59204">nu&#x00f4;i.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.777729,397.40538)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="21.46875">H</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="26.686463">&#x1ed7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="31.48471 33.177339 36.327104"> tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="39.21193">&#x1ee3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="44.010179 45.702806 47.579423 52.385026 58.95685 60.649477 65.381488"> l&#x00e0;m gi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="67.324329">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="72.12993 78.70175 80.39438">m t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="83.54414">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="88.34975 93.0744">o </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="94.76703 99.78627">&#x0111;&#x1ed9;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="104.58452 109.09575 111.32561 113.018238">c, h</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="117.308689">&#x1ed7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="122.10693 123.79956 126.949329"> tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="129.83415">&#x1ee3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="134.6324 136.32503"> c</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="140.83626">&#x1eaf;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="145.64186 148.79163 150.48426">t t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="153.63402">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="224" x="158.43962">o</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.37" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="234" x="21.46875 25.766129 30.490784 35.289033 37.16565 41.890306 46.688554 48.38118 53.105836 57.83049 59.523118 63.739976 67.90532 72.70357 74.64641">Lablab ao nu&#x00f4;i.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.777729,421.74867)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="21.25 26.86557 28.758942 32.997514 37.67357 39.323106 43.99916 48.18036 52.863588 56.97307 58.622606">Gi&#x00fa;p ph&#x00e2;n h</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="62.803804">&#x1ee7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="67.04237 71.22357 72.87311 79.27759 83.51616 87.62564 89.27518 93.91533 98.59856 100.24809">y m&#x00f9;n b&#x00e3; h</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="104.42929">&#x1eef;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="108.66786 112.72714 114.37668">u c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="118.77304">&#x01a1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="123.37738 125.55046 127.2 130.26956">, th</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="134.45076">&#x1ee9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="138.68933 143.0857">c </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="144.73523">&#x0103;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="149.41846 153.52794 155.17748 158.24704">n th</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="162.42824">&#x1eeb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="155" x="166.66681 171.27115">a,</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="21.25 25.043686 29.726914 34.123277 35.77281">x&#x00e1;c t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="38.842378">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="43.525606 48.129945 49.77948 52.705446 57.38867 61.498155 63.671236 65.32077 69.996829 74.178028 78.86125 82.97073 84.62027 87.546237 92.22229 98.62677 100.276309 103.34587 105.3253 109.721668 113.90286 115.5524">o t&#x00e0;n, ph&#x00e2;n t&#x00f4;m t&#x00ed;ch t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="118.62196">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="122.860538"> </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="124.51007">&#x1edf;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="129.18613"> </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="130.83567">&#x0111;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="135.58344 140.15897 144.34017 145.9897 150.59404 155.19838">&#x00e1;y ao.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.7381,351.778)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="21.25 26.86557">Gi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="28.758942">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="33.44217 39.84665 41.496187 45.476579 49.657777 51.637208">m kh&#x00ed; </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="53.286745 58.178117">&#x0111;&#x1ed9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="62.85417 67.250537 68.90007 74.14987 79.52193 84.255359 86.42844 88.07797 93.23462 97.9035 102.45764 104.63072 106.28026">c NH3, H2S, c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="110.67662">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="115.35985 117.25322 118.902759 121.97232 126.15352">i thi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="128.04689">&#x1ec7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="132.41457 136.52405 138.17359 142.56995">n ch</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="146.75115">&#x1ea5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="151.43437 154.50394 156.15348">t l</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="157.9823 162.221">&#x01b0;&#x1ee3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="179" x="166.89705 171.00653">ng</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="189" x="21.25 27.65448 32.330537 34.223909 35.873445 38.94301">m&#x00f4;i tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="189" x="41.75438 45.993074">&#x01b0;&#x1edd;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="189" x="50.66913 54.77861 59.39012 61.039659 65.644 70.24834 71.89787 76.007358 80.066638 84.74269 86.63606 88.80914 90.45868 95.07019">ng ao nu&#x00f4;i, gi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="189" x="96.96356">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="189" x="101.64679 108.05127 109.700809 116.105289 120.34386 122.23723 123.886768 128.06797 132.74402 134.63739">m m&#x00f9;i h&#x00f4;i.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.7381,375.10704)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="21.25">H</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="26.334855">&#x1ed7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="31.01091 32.660448 35.73001"> tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="38.54138">&#x1ee3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="43.217439 44.866975 46.6958 51.37903 57.78351 59.433046"> l&#x00e0;m s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="63.076356">&#x1ea1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="67.75958 72.155948 76.33714 77.98668 82.09616">ch nh</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="86.27736">&#x1edb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="90.953418 94.02298 95.672519">t b</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="100.34857">&#x1ea1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="105.0318 108.101367 110.274448 111.92398 116.03346">t, nh</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="120.21466">&#x1edb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="124.89072 127.96028 129.60982">t n</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="133.7193 137.958">&#x01b0;&#x1edb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="202" x="142.63405 147.03041 148.67995 153.28429">c ao</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="212" x="21.25 25.359482 29.418763 34.09482 35.98819">nu&#x00f4;i.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.7381,398.43608)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="21.25">H</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="26.334855">&#x1ed7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="31.01091 32.660448 35.73001"> tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="38.54138">&#x1ee3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="43.217439 44.866975 46.6958 51.37903 57.78351 59.433046 64.044559"> l&#x00e0;m gi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="65.93793">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="70.621158 77.025638 78.67517">m t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="81.744739">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="86.42796 91.0323">o </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="92.68184 97.57321">&#x0111;&#x1ed9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="102.24927 106.64563 108.81871 110.46825">c, h</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="114.649448">&#x1ed7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="119.3255 120.97504 124.0446"> tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="126.85597">&#x1ee3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="131.53203 133.18157"> c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="137.57793">&#x1eaf;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="142.26116 145.33072 146.98026">t t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="150.04982">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="225" x="154.73305">o</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 53.008447 198.23708)" font-size="7.18" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="235" x="21.25 25.43805 30.042389 34.718446 36.54727 41.15161 45.827669 47.477205 52.081544 56.685884 58.33542 62.4449 66.50418 71.18024 73.07361">Lablab ao nu&#x00f4;i.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,68.7381,422.7794)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
 </g>
 <path transform="matrix(1.0143051,0,0,1.0143051,53.008447,198.23708)" d="M13 251H176V252H13Z" fill="#f2c14e"/>
 <g clip-path="url(#clip_106)">
@@ -4458,64 +4464,64 @@ bAS4SwAAAABJRU5ErkJggg=="/>
 </g>
 </g>
 </g>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="155" x="13">L</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="155" x="18.103959">&#x01af;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="155" x="23.879044 29.602005 32.01497">U &#x00dd;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="153" x="13">L</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="153" x="18.103959">&#x01af;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="153" x="23.879044 29.602005 32.01497">U &#x00dd;</tspan></text>
 <g clip-path="url(#clip_190)">
 <g mask="url(#mask_191)">
 <g clip-path="url(#clip_194)">
-<image x="315" y="352" width="135" height="2" xlink:href="data:image/png;base64,
+<image x="315" y="350" width="135" height="2" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAIcAAAACCAYAAAByms9hAAAACXBIWXMAAA7EAAAO
 xAGVKw4bAAAAIklEQVR4nGP4eNDv/ygexcj4w2H//wwgMNAOGcWDD8MSBwC2FyMm
 FoyjcQAAAABJRU5ErkJggg=="/>
 </g>
 </g>
 </g>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="221" x="13">B</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="221" x="18.533997">&#x1ea2;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="221" x="24.458939 30.76831 33.181276 39.477617">O QU</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="221" x="45.200578">&#x1ea2;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="221" x="51.12552">N</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="219" x="13">B</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="219" x="18.533997">&#x1ea2;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="219" x="24.458939 30.76831 33.181276 39.477617">O QU</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="219" x="45.200578">&#x1ea2;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.53" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="219" x="51.12552">N</tspan></text>
 <g clip-path="url(#clip_195)">
 <g mask="url(#mask_196)">
 <g clip-path="url(#clip_199)">
-<image x="334" y="419" width="116" height="2" xlink:href="data:image/png;base64,
+<image x="334" y="417" width="116" height="2" xlink:href="data:image/png;base64,
 iVBORw0KGgoAAAANSUhEUgAAAHQAAAACCAYAAACJ4fj7AAAACXBIWXMAAA7EAAAO
 xAGVKw4bAAAAH0lEQVR4nGP4eNDv/yge+vjDYf//DCAw0A4ZxdSNUACEPLE9pP8H
 GQAAAABJRU5ErkJggg=="/>
 </g>
 </g>
 </g>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="13">N</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="17.414887">&#x01a1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="21.286972 22.879227 24.266419 27.61377 31.130005 35.062395 36.889863 38.277055 40.858446 44.37468 48.216569 52.154985 55.6109 59.489015 61.316484 62.703676 65.285068 67.40773 71.346149 74.80206 78.3183 79.70549 83.643909 87.09982 90.61606 92.00325">i kh&#x00f4;, tho&#x00e1;ng, tr&#x00e1;nh &#x00e1;nh n</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="95.45917">&#x1eaf;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="99.39758 102.8535 106.73161 108.118808 110.700199">ng tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="113.06445">&#x1ef1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="116.62894 120.32611 121.7133 124.29469">c ti</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="125.88695">&#x1ebf;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="233" x="129.56 133.49239">p.</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="245" x="13">C</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="245" x="17.704392">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="245" x="21.703125 25.30983 28.976853 30.364045 34.362733 38.397706 42.366289">nh b&#x00e1;o:</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="44.390626"> </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="45.777818 50.530458">&#x0110;&#x1ead;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="54.468873 57.985109 59.3723 62.71965 64.38428 67.840198 69.22739">y k&#x00ed;n s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="72.291278">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="76.22969 79.68561 81.0728 85.00519">n ph</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="88.52142">&#x1ea9;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="92.45984 97.845767 99.232959 102.23645 106.108539 109.52223 110.909427 114.256778 117.77301 119.365268 120.75246">m sau khi s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="123.816349">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="127.38083 128.76802"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="132.70041">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="136.2649 139.72081 143.59893 145.32387">ng. </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="146.71106 151.4637">&#x0110;&#x1ec3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="245" x="155.13675 156.52394 159.71422"> xa</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="253" x="13">t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="253" x="15.58139">&#x1ea7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="253" x="19.519806 24.905732 26.292923 28.75351 32.53499 36.051225 37.438417 40.019807">m tay tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="253" x="42.384065">&#x1ebb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="253" x="46.057115 47.444307 51.057039 56.442964"> em.</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="13">N</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="17.414887">&#x01a1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="21.286972 22.879227 24.266419 27.61377 31.130005 35.062395 36.889863 38.277055 40.858446 44.37468 48.216569 52.154985 55.6109 59.489015 61.316484 62.703676 65.285068 67.40773 71.346149 74.80206 78.3183 79.70549 83.643909 87.09982 90.61606 92.00325">i kh&#x00f4;, tho&#x00e1;ng, tr&#x00e1;nh &#x00e1;nh n</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="95.45917">&#x1eaf;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="99.39758 102.8535 106.73161 108.118808 110.700199">ng tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="113.06445">&#x1ef1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="116.62894 120.32611 121.7133 124.29469">c ti</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="125.88695">&#x1ebf;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="230" x="129.56 133.49239">p.</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="242" x="13">C</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="242" x="17.704392">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="242" x="21.703125 25.30983 28.976853 30.364045 34.362733 38.397706 42.366289">nh b&#x00e1;o:</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="44.390626"> </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="45.777818 50.530458">&#x0110;&#x1ead;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="54.468873 57.985109 59.3723 62.71965 64.38428 67.840198 69.22739">y k&#x00ed;n s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="72.291278">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="76.22969 79.68561 81.0728 85.00519">n ph</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="88.52142">&#x1ea9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="92.45984 97.845767 99.232959 102.23645 106.108539 109.52223 110.909427 114.256778 117.77301 119.365268 120.75246">m sau khi s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="123.816349">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="127.38083 128.76802"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="132.70041">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="136.2649 139.72081 143.59893 145.32387">ng. </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="146.71106 151.4637">&#x0110;&#x1ec3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="242" x="155.13675 156.52394 159.71422"> xa</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="251" x="13">t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="251" x="15.58139">&#x1ea7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="251" x="19.519806 24.905732 26.292923 28.75351 32.53499 36.051225 37.438417 40.019807">m tay tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="251" x="42.384065">&#x1ebb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="251" x="46.057115 47.444307 51.057039 56.442964"> em.</tspan></text>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="42" x="25.84375 30.119919 34.02211 37.894197 39.281389">H&#x00f2;a v</tspan></text>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="42" x="42.7554">&#x1edb;</tspan></text>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="42" x="46.68779 48.280046 49.667238">i n</tspan></text>
@@ -4624,100 +4630,98 @@ GQAAAABJRU5ErkJggg=="/>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="5.03" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="125" x="79.1875">3</tspan></text>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="82.5 83.88719"> n</tspan></text>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="87.34311 90.90773">&#x01b0;&#x1edb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="94.84012 98.53729">c.</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="94.84012 98.53729 100.26224 101.64943">c. S</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="105.479297">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="109.04378 110.43097"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="114.36336">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="117.92784 121.38376 125.26187 126.64906 130.57543 131.96262 135.41854 139.17584 143.02365 146.53989 147.92708 149.46506 151.05731 154.73036 158.18628 159.57347">ng 2 ng&#x00e0;y li&#x00ea;n t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="162.15486">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="128.01563" x="165.71935">c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="25.84375">v</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="29.317765">&#x1edb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="33.250154 34.842409 36.2296 37.76758">i li</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="39.359834">&#x1ec1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="43.032884 46.44658 47.83377 51.28969">u nh</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="54.805925">&#x01b0;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="137" x="58.279939 59.66713 62.24852 64.371189 68.044239 71.50015"> tr&#x00ea;n.</tspan></text>
 <path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#f2c14e" d="M13.5 117.09375V116.90625C13.499999 116.61692 13.52822 116.330379 13.584663 116.046619 13.641107 115.762859 13.724687 115.487339 13.835403 115.22004 13.94612 114.95274 14.081847 114.698818 14.242584 114.45826 14.403321 114.217708 14.585979 113.99514 14.790559 113.79056 14.995137 113.585979 15.217707 113.40331 15.458266 113.24258 15.698826 113.08183 15.952753 112.946109 16.220049 112.835399 16.487343 112.72468 16.76287 112.6411 17.04663 112.58466 17.33039 112.52822 17.61693 112.5 17.90625 112.5H18.09375C18.383069 112.5 18.669608 112.52822 18.953366 112.58466 19.237126 112.6411 19.512654 112.72468 19.779948 112.835399 20.047244 112.946109 20.30117 113.08183 20.54173 113.24258 20.782292 113.40331 21.00486 113.585979 21.209439 113.79056 21.414017 113.99514 21.596674 114.217708 21.757412 114.45826 21.918148 114.698818 22.053875 114.95274 22.164593 115.22004 22.27531 115.487339 22.35889 115.76286 22.415333 116.04662 22.471777 116.33038 22.5 116.61692 22.5 116.90625V117.09375C22.5 117.383068 22.471779 117.6696 22.415335 117.95336 22.35889 118.23712 22.27531 118.51265 22.164595 118.779949 22.053877 119.04724 21.91815 119.30116 21.757412 119.54172 21.596674 119.78228 21.414017 120.00485 21.209439 120.209438 21.00486 120.41402 20.782292 120.59667 20.54173 120.7574 20.30117 120.91814 20.047244 121.05386 19.779948 121.16458 19.512654 121.2753 19.237126 121.35888 18.953366 121.41533 18.669608 121.47177 18.383069 121.49999 18.09375 121.5H17.90625C17.61693 121.49999 17.33039 121.47177 17.04663 121.41533 16.76287 121.35888 16.487343 121.2753 16.220049 121.16459 15.952753 121.05387 15.698825 120.918148 15.458265 120.75741 15.217706 120.59667 14.995137 120.41402 14.790559 120.209438 14.585979 120.00485 14.403321 119.78228 14.242584 119.54172 14.081847 119.301158 13.94612 119.04723 13.835403 118.77994 13.724687 118.51264 13.641107 118.23712 13.584663 117.95336 13.52822 117.6696 13.499999 117.383068 13.5 117.09375Z"/>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="5.29" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="119" x="16.09375">5</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="25.84375">S</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="29.673615">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="33.2381 34.62529"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="38.55768">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="42.12216 45.57808 49.456193 50.843385 54.769746 56.156938 59.612855 63.370164 67.21797 70.73421 72.1214 73.65938 75.25163 78.92468 82.3806 83.76779">ng 2 ng&#x00e0;y li&#x00ea;n t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="86.34918">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="89.913669 93.61084 94.99803">c v</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="98.472049">&#x1edb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="102.404438 103.99669 105.38388 106.92186">i li</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="108.514118">&#x1ec1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="112.187168 115.60086 116.98805 120.44397">u nh</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="123.960208">&#x01b0;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="139" x="127.43422 128.82141 131.4028 133.52547 137.19852 140.65444"> tr&#x00ea;n.</tspan></text>
-<path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" stroke-width="1" stroke-linecap="butt" stroke-miterlimit="4" stroke-linejoin="miter" fill="none" stroke="#f2c14e" d="M13.5 139.09375V138.90625C13.499999 138.61693 13.52822 138.33039 13.584663 138.04662 13.641107 137.76285 13.724687 137.48732 13.835403 137.22003 13.94612 136.95275 14.081847 136.69882 14.242584 136.45827 14.403321 136.21772 14.585979 135.99514 14.790559 135.79056 14.995137 135.58599 15.217707 135.40332 15.458266 135.24259 15.698826 135.08185 15.952753 134.94612 16.220049 134.83539 16.487343 134.72467 16.76287 134.6411 17.04663 134.58466 17.33039 134.52822 17.61693 134.5 17.90625 134.5H18.09375C18.383069 134.5 18.669608 134.52822 18.953366 134.58466 19.237126 134.6411 19.512654 134.72469 19.779948 134.8354 20.047244 134.94612 20.30117 135.08185 20.54173 135.24259 20.782292 135.40332 21.00486 135.58599 21.209439 135.79056 21.414017 135.99514 21.596674 136.21772 21.757412 136.45827 21.918148 136.69882 22.053875 136.95275 22.164593 137.22003 22.27531 137.48732 22.35889 137.76285 22.415333 138.04662 22.471777 138.33039 22.5 138.61693 22.5 138.90625V139.09375C22.5 139.38306 22.471779 139.66959 22.415335 139.95336 22.35889 140.23712 22.27531 140.51265 22.164595 140.77994 22.053877 141.04723 21.91815 141.30117 21.757412 141.54172 21.596674 141.78227 21.414017 142.00485 21.209439 142.20943 21.00486 142.414 20.782292 142.59667 20.54173 142.75739 20.30117 142.91814 20.047244 143.05387 19.779948 143.16458 19.512654 143.2753 19.237126 143.35887 18.953366 143.41532 18.669608 143.47176 18.383069 143.49999 18.09375 143.5H17.90625C17.61693 143.49999 17.33039 143.47176 17.04663 143.41532 16.76287 143.35887 16.487343 143.2753 16.220049 143.16458 15.952753 143.05387 15.698825 142.91814 15.458265 142.7574 15.217706 142.59667 14.995137 142.414 14.790559 142.20943 14.585979 142.00485 14.403321 141.78227 14.242584 141.54172 14.081847 141.30117 13.94612 141.04723 13.835403 140.77994 13.724687 140.51265 13.641107 140.23712 13.584663 139.95336 13.52822 139.66959 13.499999 139.38306 13.5 139.09375Z"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="5.29" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="140" x="16.046875">6</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="19.953125">S</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="23.78299">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="27.347474 28.734665"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="32.667055">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="36.231538 39.687456 43.565568 44.95276 48.649934 52.16617 56.038255 57.425447">ng cho c</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="61.12262">&#x1eaf;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="65.061038 67.642429 69.02962">t t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="71.61101">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="75.54942 79.42151 81.24898 82.63617 86.51428">o, gi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="88.10654">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="92.04495 97.43088 98.81807">m t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="101.39946">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="105.337879 109.20996 110.59715 114.05307 117.72612 121.18204 122.56923">o n&#x00ea;n s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="125.63312">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="129.1976 130.5848"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="134.51718">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="166" x="138.08167 141.53759 145.4157 146.80289 150.1561 154.09452 157.9666 159.35379 160.89177 164.45626">ng v&#x00e0;o l&#x00fa;c</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="175" x="19.953125 22.275162 26.35231 30.019333 32.34137 36.26773 37.654924 41.533037">10-12 gi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="175" x="43.12529">&#x1edd;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="175" x="47.05768"> </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="175" x="48.44487">&#x0111;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="175" x="52.437578 56.110628 61.49655">&#x00ea;m.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,286.33543,363.0371)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="19.953125 24.627366 28.559754 29.946946 32.528337">C&#x00f3; th</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="36.04457">&#x1ec3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="39.71762"> </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="41.104814">&#x1ee7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="44.669298 46.056489"> s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="49.120378">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="52.68486 56.382036 57.769227 61.116579 64.63281 66.29744 67.68463 70.26602">c kh&#x00ed; tr</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="72.63028 76.1949">&#x01b0;&#x1edb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="80.12729 83.82446 85.211658 88.559009 92.07524 93.667499 95.05469">c khi s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="98.118579">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="101.68306 103.07025"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="107.00264">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="110.56712 114.02304 117.90115 119.288349">ng t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="121.869739">&#x1eeb;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="125.43422 126.82141 129.4028 131.52547 135.19852 138.65444 140.04163 142.36367 146.29003 147.67722 150.2586"> tr&#x00ea;n 12 ti</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="151.85086">&#x1ebf;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="155.52391 158.97983 162.85794">ng </tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="186" x="164.24514 168.35865">&#x0111;&#x1ec3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="19.953125">t</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="22.534516">&#x0103;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="26.47293 29.928849 33.80696 35.194154 38.71039">ng hi</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="40.302644">&#x1ec7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="43.975694 47.38939 48.77658 52.70897">u qu</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="56.122667">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="60.06108 61.448274"> s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="64.51216">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="68.076648 69.46384"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="73.396228">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="76.96071 80.416629 84.29474 85.68193">ng c</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="89.379108">&#x1ee7;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="92.94359 96.815677 98.202869">a s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="101.266757">&#x1ea3;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="105.20517 108.66109 110.04828 113.98067">n ph</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="117.4969">&#x1ea9;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="194" x="121.43532 126.82124">m.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,286.33543,383.32325)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="19.953125 24.090577">Th</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="27.757599">&#x1edd;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="31.726181 33.511445 34.898637">i h</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="38.56566">&#x1ea1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="42.564393 46.171098 47.55829">n s</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="50.79709">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="54.42189 55.809083"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="59.837968">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="205" x="63.46277 67.03323 71.00784">ng:</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="73.03125 74.41844"> S</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="78.24831">&#x1eed;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="81.81279 83.19998"> d</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="87.13237">&#x1ee5;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="90.69685 94.15277 98.03088 99.418079 101.999469 104.12213 107.99422 111.450138 115.32825 116.71544 119.77933">ng trong su</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="123.19302">&#x1ed1;</tspan></text>
-<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="205" x="127.12541 129.7068 131.094 135.02639 138.44008 142.3785 143.76569 146.34708 148.83214 150.49677 153.95269 157.46892 158.85611 162.31203 165.72573 169.65811 171.25037">t qu&#x00e1; tr&#x00ec;nh nu&#x00f4;i.</tspan></text>
-<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,286.33543,402.59504)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="19.953125">S</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="23.78299">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="27.347474 28.734665"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="32.667055">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="36.231538 39.687456 43.565568 44.95276 48.649934 52.16617 56.038255 57.425447">ng cho c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="61.12262">&#x1eaf;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="65.061038 67.642429 69.02962">t t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="71.61101">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="75.54942 79.42151 81.24898 82.63617 86.51428">o, gi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="88.10654">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="92.04495 97.43088 98.81807">m t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="101.39946">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="105.337879 109.20996 110.59715 114.05307 117.72612 121.18204 122.56923">o n&#x00ea;n s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="125.63312">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="129.1976 130.5848"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="134.51718">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="164" x="138.08167 141.53759 145.4157 146.80289 150.1561 154.09452 157.9666 159.35379 160.89177 164.45626">ng v&#x00e0;o l&#x00fa;c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="173" x="19.953125 22.275162 26.35231 30.019333 32.34137 36.26773 37.654924 41.533037">10-12 gi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="173" x="43.12529">&#x1edd;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="173" x="47.05768"> </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="173" x="48.44487">&#x0111;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="173" x="52.437578 56.110628 61.49655">&#x00ea;m.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,286.33543,361.0085)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="19.953125 24.627366 28.559754 29.946946 32.528337">C&#x00f3; th</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="36.04457">&#x1ec3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="39.71762"> </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="41.104814">&#x1ee7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="44.669298 46.056489"> s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="49.120378">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="52.68486 56.382036 57.769227 61.116579 64.63281 66.29744 67.68463 70.26602">c kh&#x00ed; tr</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="72.63028 76.1949">&#x01b0;&#x1edb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="80.12729 83.82446 85.211658 88.559009 92.07524 93.667499 95.05469">c khi s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="98.118579">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="101.68306 103.07025"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="107.00264">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="110.56712 114.02304 117.90115 119.288349">ng t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="121.869739">&#x1eeb;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="125.43422 126.82141 129.4028 131.52547 135.19852 138.65444 140.04163 142.36367 146.29003 147.67722 150.2586"> tr&#x00ea;n 12 ti</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="151.85086">&#x1ebf;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="155.52391 158.97983 162.85794">ng </tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="183" x="164.24514 168.35865">&#x0111;&#x1ec3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="19.953125">t</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="22.534516">&#x0103;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="26.47293 29.928849 33.80696 35.194154 38.71039">ng hi</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="40.302644">&#x1ec7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="43.975694 47.38939 48.77658 52.70897">u qu</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="56.122667">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="60.06108 61.448274"> s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="64.51216">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="68.076648 69.46384"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="73.396228">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="76.96071 80.416629 84.29474 85.68193">ng c</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="89.379108">&#x1ee7;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="92.94359 96.815677 98.202869">a s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="101.266757">&#x1ea3;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="105.20517 108.66109 110.04828 113.98067">n ph</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="117.4969">&#x1ea9;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="192" x="121.43532 126.82124">m.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,286.33543,381.29463)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="19.953125 24.090577">Th</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="27.757599">&#x1edd;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="31.726181 33.511445 34.898637">i h</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="38.56566">&#x1ea1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="42.564393 46.171098 47.55829">n s</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="50.79709">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="54.42189 55.809083"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="59.837968">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="203" x="63.46277 67.03323 71.00784">ng:</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="73.03125 74.41844"> S</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="78.24831">&#x1eed;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="81.81279 83.19998"> d</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="87.13237">&#x1ee5;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="90.69685 94.15277 98.03088 99.418079 101.999469 104.12213 107.99422 111.450138 115.32825 116.71544 119.77933">ng trong su</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="123.19302">&#x1ed1;</tspan></text>
+<text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.04" font-family="BeVietnamPro-Regular, 'Be Vietnam Pro'" font-weight="400"><tspan y="203" x="127.12541 129.7068 131.094 135.02639 138.44008 142.3785 143.76569 146.34708 148.83214 150.49677 153.95269 157.46892 158.85611 162.31203 165.72573 169.65811 171.25037">t qu&#x00e1; tr&#x00ec;nh nu&#x00f4;i.</tspan></text>
+<path transform="matrix(.71722206,.71722206,-.71722206,.71722206,286.33543,400.5664)" d="M0 0H3V3H0Z" fill="#f2c14e"/>
 </g>
 <path transform="matrix(1.0143051,0,0,1.0143051,270.8514,198.23708)" d="M13 305H176V306H13Z" fill="#f2c14e"/>
 <text fill="#25231d" xml:space="preserve" transform="matrix(1.0143051 0 0 1.0143051 270.8514 198.23708)" font-size="6.99" font-family="BeVietnamPro-Bold, 'Be Vietnam Pro'" font-weight="700"><tspan y="280" x="13 19.160264 23.79097 25.3974">M&#x00e3; s</tspan></text>
