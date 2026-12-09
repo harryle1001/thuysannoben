@@ -1,6 +1,6 @@
 // Báo giá men vi sinh Noben (bộ nhãn mới mẫu T): ảnh, công dụng, thành phần (theo hồ sơ TCCS), giá sỉ, giá lẻ.
 // Giá lẻ = 3 × giá nhập (giá net công ty giao), tính theo chai, gói.
-// Giá sỉ = giá lẻ × số lượng một thùng (anh chủ dặn 07/12/2026): chai 16 chai/thùng, gói 30 gói/thùng.
+// Giá sỉ = giá lẻ × số lượng một thùng (anh chủ dặn 07/12/2026): chai 20 chai/thùng, gói 30 gói/thùng (quy cách anh chốt 09/12/2026).
 // Giá net lấy từ brand/san-tmdt/listings.json (bảng giá sàn bên máy tính làm, cột "net").
 // Chạy: node brand/bao-gia/men-vi-sinh.js  → brand/bao-gia/out/BAO-GIA-MEN-VI-SINH-NOBEN.pdf (+ PNG từng trang)
 'use strict';
@@ -26,7 +26,7 @@ const NHOM = [
   ['Lợi khuẩn, men tiêu hóa (trộn thức ăn)', '#9a6a1f', ['aqua-biotic', 'pro-aq', 'prozym']],
 ];
 const DON_VI = { 'Chai 1 lít': 'chai', 'Gói 227 g': 'gói', 'Gói 500 g': 'gói' };
-const THUNG = { chai: 16, 'gói': 30 };
+const THUNG = { chai: 20, 'gói': 30 };
 const items = NHOM.flatMap(([nhom, mau, slugs]) => slugs.map((s) => {
   const t = tccs[s], net = lst[s].net;
   return { s, nhom, mau, ten: t.ten, qc: t.quy_cach, dv: DON_VI[t.quy_cach] || 'gói', ma: t.ma_so, tccs: t.tccs,
@@ -96,7 +96,7 @@ li::before{content:"";position:absolute;left:0;top:1.9mm;width:1.5mm;height:1.5m
 ${pages.map((ps, k) => `<section class="page">${head(k + 1, pages.length)}
 ${k === 0 ? `<div class="title"><p>${KHACH ? 'Báo giá gửi ' + esc(KHACH) : 'Báo giá'}</p><h1>Men vi sinh, lợi khuẩn Noben</h1><span>Vi sinh xử lý nước, đáy ao và lợi khuẩn, men tiêu hóa trộn thức ăn cho tôm, cá. Bộ nhãn mới 2026.</span></div>` : '<div style="height:6mm"></div>'}
 ${ps.map(card).join('')}
-${k === pages.length - 1 ? `<div class="note"><b>Ghi chú.</b> Giá tính bằng đồng Việt Nam, chưa gồm phí vận chuyển. <b>Giá lẻ</b> tính theo từng chai, gói. <b>Giá sỉ</b> tính theo thùng: chai 1 lít 16 chai/thùng, gói 30 gói/thùng. Liều dùng, cách dùng theo hướng dẫn in trên nhãn từng sản phẩm. Giá có thể thay đổi, vui lòng liên hệ để xác nhận trước khi đặt hàng.${GIAM && KHACH ? `<p class="uu">Ưu đãi riêng: <b>giảm ${GIAM}%</b> trên giá báo trên cho ${esc(KHACH)}.</p>` : ''}</div>` : ''}
+${k === pages.length - 1 ? `<div class="note"><b>Ghi chú.</b> Giá tính bằng đồng Việt Nam, chưa gồm phí vận chuyển. <b>Giá lẻ</b> tính theo từng chai, gói. <b>Giá sỉ</b> tính theo thùng: chai 1 lít 20 chai/thùng, gói 30 gói/thùng. Liều dùng, cách dùng theo hướng dẫn in trên nhãn từng sản phẩm. Giá có thể thay đổi, vui lòng liên hệ để xác nhận trước khi đặt hàng.${GIAM && KHACH ? `<p class="uu">Ưu đãi riêng: <b>giảm ${GIAM}%</b> trên giá báo trên cho ${esc(KHACH)}.</p>` : ''}</div>` : ''}
 ${foot}</section>`).join('')}
 </body></html>`;
 

@@ -1,5 +1,5 @@
 {
- "gia_rule": "NET = giá NET Noben giao Thủy Sản Tím (Thuysantim/nhan/gia-noi-bo.json, SP tương đương); giá sàn = NET x 4; giá lẻ làm tròn xuống đuôi 9.000; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 9.000); giá lẻ đuôi nghìn ngẫu nhiên 3/4/6/8; sỉ: thùng 16 chai -6%, 32 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 3/4/6/8)",
+ "gia_rule": "NET = giá NET Noben giao Thủy Sản Tím (Thuysantim/nhan/gia-noi-bo.json, SP tương đương); giá sàn = NET x 4; giá lẻ làm tròn xuống đuôi 9.000; sỉ: thùng 20 chai -6%, 40 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 9.000); giá lẻ đuôi nghìn ngẫu nhiên 3/4/6/8; sỉ: thùng 20 chai -6%, 40 chai -10%, thùng 30 gói -10% (đơn giá cũng đuôi 3/4/6/8)",
  "chan_trang": "Sản phẩm dùng trong nuôi trồng thủy sản. Sản phẩm của Công ty TNHH No Ben, 228/9 Nguyễn Thị Lắng, Ấp Phú Lợi A, Xã Củ Chi, TP.HCM. Bảo quản nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em, đậy kín sau khi dùng.",
  "items": [
   {
@@ -37,16 +37,16 @@
      "thanh_tien": 368000
     },
     {
-     "ten": "Thùng 16 chai",
-     "so": 16,
+     "ten": "Thùng 20 chai",
+     "so": 20,
      "don_gia": 333000,
-     "thanh_tien": 5328000
+     "thanh_tien": 6660000
     },
     {
-     "ten": "2 thùng 32 chai",
-     "so": 32,
+     "ten": "2 thùng 40 chai",
+     "so": 40,
      "don_gia": 326000,
-     "thanh_tien": 10432000
+     "thanh_tien": 13040000
     }
    ]
   },
@@ -127,6 +127,13 @@
      "so": 30,
      "don_gia": 334000,
      "thanh_tien": 10020000
+    },
+    {
+     "ten": "Thùng 50 gói",
+     "so": 50,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -169,6 +176,13 @@
      "so": 30,
      "don_gia": 334000,
      "thanh_tien": 10020000
+    },
+    {
+     "ten": "Thùng 50 gói",
+     "so": 50,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -207,6 +221,13 @@
      "so": 1,
      "don_gia": 186000,
      "thanh_tien": 186000
+    },
+    {
+     "ten": "Thùng 6 bao",
+     "so": 6,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -244,6 +265,13 @@
      "so": 1,
      "don_gia": 284000,
      "thanh_tien": 284000
+    },
+    {
+     "ten": "Thùng 6 bao",
+     "so": 6,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -364,16 +392,16 @@
      "thanh_tien": 346000
     },
     {
-     "ten": "Thùng 16 chai",
-     "so": 16,
+     "ten": "Thùng 20 chai",
+     "so": 20,
      "don_gia": 314000,
-     "thanh_tien": 5024000
+     "thanh_tien": 6280000
     },
     {
-     "ten": "2 thùng 32 chai",
-     "so": 32,
+     "ten": "2 thùng 40 chai",
+     "so": 40,
      "don_gia": 308000,
-     "thanh_tien": 9856000
+     "thanh_tien": 12320000
     }
    ]
   },
@@ -411,16 +439,16 @@
      "thanh_tien": 343000
     },
     {
-     "ten": "Thùng 16 chai",
-     "so": 16,
+     "ten": "Thùng 20 chai",
+     "so": 20,
      "don_gia": 318000,
-     "thanh_tien": 5088000
+     "thanh_tien": 6360000
     },
     {
-     "ten": "2 thùng 32 chai",
-     "so": 32,
+     "ten": "2 thùng 40 chai",
+     "so": 40,
      "don_gia": 298000,
-     "thanh_tien": 9536000
+     "thanh_tien": 11920000
     }
    ]
   },
@@ -460,16 +488,16 @@
      "thanh_tien": 324000
     },
     {
-     "ten": "Thùng 16 chai",
-     "so": 16,
+     "ten": "Thùng 20 chai",
+     "so": 20,
      "don_gia": 293000,
-     "thanh_tien": 4688000
+     "thanh_tien": 5860000
     },
     {
-     "ten": "2 thùng 32 chai",
-     "so": 32,
+     "ten": "2 thùng 40 chai",
+     "so": 40,
      "don_gia": 286000,
-     "thanh_tien": 9152000
+     "thanh_tien": 11440000
     }
    ]
   },
@@ -508,16 +536,16 @@
      "thanh_tien": 486000
     },
     {
-     "ten": "Thùng 16 chai",
-     "so": 16,
+     "ten": "Thùng 20 chai",
+     "so": 20,
      "don_gia": 444000,
-     "thanh_tien": 7104000
+     "thanh_tien": 8880000
     },
     {
-     "ten": "2 thùng 32 chai",
-     "so": 32,
+     "ten": "2 thùng 40 chai",
+     "so": 40,
      "don_gia": 428000,
-     "thanh_tien": 13696000
+     "thanh_tien": 17120000
     }
    ]
   }

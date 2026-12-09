@@ -11,3 +11,9 @@ Khai báo biến --phi: 1.61803 trong CSS/code để dùng thống nhất.
 
 # Quy tắc nội dung sản phẩm: theo hồ sơ TCCS
 Từ 20/11/2026, mọi nội dung về sản phẩm (thành phần, công dụng, liều dùng, hạn dùng, quy cách, mã số tiếp nhận) trên nhãn, web và tài liệu phải lấy đúng theo hồ sơ TCCS của công ty (kho `harryle1001/CONG-TY-NOBEN`, thư mục `TCCS- XỬ LÝ MÔI TRƯỜNG (62SP)`, `38 TCCS-TA tccs`, `TCCS-7-SAN-PHAM-MOI`). Khi hồ sơ TCCS khác với danh mục, web hay nhãn cũ thì theo TCCS và báo lại chỗ lệch. Sản phẩm chưa có hồ sơ TCCS thì không tự điền, hỏi lại.
+
+# Quy cách thùng (anh chốt 09/12/2026, áp dụng cho Noben và Thủy Sản Tím)
+- Chai 1 lít: 20 chai/thùng. Chai 500 ml: 30 chai/thùng.
+- Gói/bao 227 g: 2 loại thùng, 30 gói hoặc 50 gói. Gói/bao 500 g: 30 gói/thùng.
+- Bao 3 kg (EDTA): 10 bao/thùng. Bao 5 kg khoáng: 6 bao/thùng.
+- Giá sỉ thùng = đơn giá thùng × số trong thùng. Quy cách khác chưa có ở đây thì hỏi lại.
