@@ -118,7 +118,7 @@ router.get('/en/oem-manufacturing', (req, res) =>
 );
 router.get('/en/contact', (req, res) =>
   res.render('en/contact', {
-    meta: { title: 'Contact Noben – Aquaculture manufacturer in Vietnam', description: `Contact NOBEN CO., LTD for quotations, distribution and OEM manufacturing. Phone/WhatsApp/Zalo ${c.company.hotline}, email ${c.company.email}.` },
+    meta: { title: 'Contact Noben – Aquaculture manufacturer in Vietnam', description: `Contact NOBEN CO., LTD for quotations, distribution and OEM manufacturing. Phone ${c.company.hotline}, WhatsApp/Zalo ${c.company.zalo_display}, email ${c.company.email}.` },
     sent: req.query.sent === '1',
     product: en.productBySlug[req.query.product] ? en.productBySlug[req.query.product].name : '',
     jsonld: [crumbs([['Contact', '/en/contact']])],

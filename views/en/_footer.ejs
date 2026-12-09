@@ -14,7 +14,7 @@
       <h2 class="site-footer__title">Contact</h2>
       <ul class="contact-list">
         <li><svg class="ico"><use href="#i-pin"/></svg><span>228/9 Nguyen Thi Lang St., Group 5, Phu Loi A Hamlet, Cu Chi Commune, Ho Chi Minh City, Vietnam</span></li>
-        <li><svg class="ico"><use href="#i-phone"/></svg><span>Hotline / WhatsApp / Zalo <a href="<%= tel(company.hotline) %>"><%= intl(company.hotline) %></a><br>Sales <% company.phones.forEach((p, i) => { %><a href="<%= tel(p) %>"><%= intl(p) %></a><%= i < company.phones.length - 1 ? ', ' : '' %><% }) %></span></li>
+        <li><svg class="ico"><use href="#i-phone"/></svg><span>Hotline <a href="<%= tel(company.hotline) %>"><%= intl(company.hotline) %></a><br>WhatsApp / Zalo <a href="<%= zaloUrl %>" target="_blank" rel="noopener"><%= intl(company.zalo_display) %></a><br>Sales <% company.phones.forEach((p, i) => { %><a href="<%= tel(p) %>"><%= intl(p) %></a><%= i < company.phones.length - 1 ? ', ' : '' %><% }) %></span></li>
         <li><svg class="ico"><use href="#i-mail"/></svg><a href="mailto:<%= company.email %>"><%= company.email %></a></li>
         <% if ((company.social || []).length) { %><li><svg class="ico"><use href="#i-chat"/></svg><span class="social-links">Follow us <% company.social.forEach((s, i) => { %><a href="<%= s.url %>" target="_blank" rel="noopener"><%= s.name %></a><%= i < company.social.length - 1 ? ' · ' : '' %><% }) %></span></li><% } %>
       </ul>
@@ -56,7 +56,7 @@
 
 
 <div class="float-chat" role="group" aria-label="Message Noben">
-  <a class="float-chat__btn float-chat__btn--zalo" href="<%= zaloUrl %>" target="_blank" rel="noopener" aria-label="Chat with Noben on Zalo, <%= intl(company.hotline) %>">
+  <a class="float-chat__btn float-chat__btn--zalo" href="<%= zaloUrl %>" target="_blank" rel="noopener" aria-label="Chat with Noben on Zalo, <%= intl(company.zalo_display) %>">
     <span class="float-chat__zalo" aria-hidden="true">Zalo</span>
     <span class="float-chat__tip" aria-hidden="true">Chat on Zalo</span>
   </a>
