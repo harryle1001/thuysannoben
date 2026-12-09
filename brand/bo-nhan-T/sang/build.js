@@ -195,7 +195,7 @@ function cty(p) {
   return `<div class="cty">
   <div class="cty-hd"><div class="cty-logo">${LOGO}</div><b class="cty-ten">${esc(sx.ten)}</b></div>
   <p><b>Địa chỉ:</b> ${esc(vn(sx.dia_chi))}</p>
-  <p class="row"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span><span class="k"><b>Website:</b> ${esc(data.phan_phoi.web)}</span>${p.email ? `<span class="k"><b>Email:</b> ${esc(p.email)}</span>` : ''}</p>
+  <p class="row"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span>${data.phan_phoi.zalo ? `<span class="k"><b>Zalo:</b> ${esc(data.phan_phoi.zalo)}</span>` : ''}<span class="k"><b>Website:</b> ${esc(data.phan_phoi.web)}</span>${p.email ? `<span class="k"><b>Email:</b> ${esc(p.email)}</span>` : ''}</p>
   <p><b>Sản phẩm được ${dg} tại:</b> ${esc(vn(sx.dia_chi))}</p>
   </div>`;
 }
