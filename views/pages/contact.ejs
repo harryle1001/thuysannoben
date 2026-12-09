@@ -18,7 +18,7 @@
       <p class="contact__hint">Hotline tư vấn kỹ thuật và đặt hàng</p>
       <dl class="contact__list">
         <div><dt>Phòng kinh doanh</dt><dd><% company.phones.forEach((p, i) => { %><a href="<%= tel(p) %>"><%= p %></a><%= i < company.phones.length - 1 ? ', ' : '' %><% }) %></dd></div>
-        <div><dt>Zalo</dt><dd><a href="<%= zaloUrl %>" target="_blank" rel="noopener">Nhắn tin Zalo <%= company.hotline %></a></dd></div>
+        <div><dt>Zalo</dt><dd><a href="<%= zaloUrl %>" target="_blank" rel="noopener">Nhắn tin Zalo <%= company.zalo_display %></a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:<%= company.email %>"><%- ef('company.email', company.email) %></a></dd></div>
         <div><dt>Địa chỉ</dt><dd><%- ef('company.address', company.address) %></dd></div>
       </dl>

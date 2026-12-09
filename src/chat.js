@@ -83,7 +83,7 @@ Người hỏi thường là bà con nuôi tôm, cá hoặc đại lý thuốc t
 - Không hỏi hay lưu số tài khoản, mật khẩu hay giấy tờ cá nhân của khách.
 
 ## Liên hệ
-- Hotline / Zalo kỹ thuật: ${co.hotline} (Zalo: https://zalo.me/${co.zalo})
+- Hotline kỹ thuật: ${co.hotline}. Zalo: ${co.zalo_display} (https://zalo.me/${co.zalo})
 - Điện thoại khác: ${co.phones.join(', ')}
 - Email: ${co.email}
 - Trang liên hệ: /lien-he
@@ -144,7 +144,7 @@ function offlineAnswer(question) {
   const co = c.company;
   const q = fold(question);
   const words = q.split(/[^a-z0-9]+/).filter((w) => w.length > 2 && !STOP.has(w));
-  const contact = `Dạ, anh/chị cần tư vấn ngay thì gọi giúp em **${co.hotline}**, nhắn [Zalo ${co.hotline}](https://zalo.me/${co.zalo}) hoặc để lại thông tin tại [trang liên hệ](/lien-he). Kỹ thuật viên Noben hỗ trợ miễn phí ạ.`;
+  const contact = `Dạ, anh/chị cần tư vấn ngay thì gọi giúp em **${co.hotline}**, nhắn [Zalo ${co.zalo_display}](https://zalo.me/${co.zalo}) hoặc để lại thông tin tại [trang liên hệ](/lien-he). Kỹ thuật viên Noben hỗ trợ miễn phí ạ.`;
 
   if (/^(xin )?chao|^hello|^hi\b|^alo/.test(q.trim()) && q.length < 30) {
     return `Dạ, em chào anh/chị ạ! Dạo này ao nuôi của mình sao rồi anh/chị? Anh/chị cứ kể em nghe tình trạng ao (tuổi tôm, triệu chứng, màu nước) hoặc hỏi về sản phẩm Noben, em gợi ý liền ạ.\n\n${contact}`;
