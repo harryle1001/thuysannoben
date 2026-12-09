@@ -183,26 +183,32 @@ const luuY = (p) => hdsd(p).filter((x) => LUU_Y.test(x.trim())).map((x) => x.tri
 function left(p) {
   const rows = p.thanh_phan.map((t) => t.replace(/1 lit/g, '1 lít')).map((t) => { const m = t.split(/:\s*(?=[^:]*$)/); return m.length > 1 ? `<div class="row"><span>${rich(m[0])}</span><b>${rich(m[1])}</b></div>` : `<div class="row one"><span>${rich(t)}</span></div>`; }).join('');
   return `<section class="side left"><div class="fit">
-  <h2>Công dụng</h2><ul>${p.cong_dung.map((s) => `<li>${lead(cau(s))}</li>`).join('')}</ul>
   <h2>Thành phần <em>(trong ${p.dang === 'chai' ? '1 lít' : '1 kg'})</em></h2><div class="tbl">${rows}</div>
-  ${luuY(p).length ? `<h2>Lưu ý</h2><ul>${luuY(p).map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ul>` : ''}
-  <h2>Bảo quản</h2><p>${esc(cau(String(p.bao_quan).replace(/\s*Để xa tầm tay trẻ em\.?/i, '')))}</p>
-  <p class="cb"><b>Cảnh báo:</b> Đậy kín sản phẩm sau khi sử dụng. Để xa tầm tay trẻ em.</p>
-  </div><p class="only-sau">Chỉ dùng trong nuôi trồng thủy sản</p></section>`;
+  <h2>Công dụng</h2><ul>${p.cong_dung.map((s) => `<li>${lead(cau(s))}</li>`).join('')}</ul>
+  </div>${cty(p)}</section>`;
+}
+
+// Khối công ty kiểu "nhà phân phối": logo + tên, địa chỉ, liên hệ, nơi phối trộn / san chiết và đóng gói.
+function cty(p) {
+  const sx = data.san_xuat;
+  const dg = p.dang === 'chai' ? 'san chiết và đóng gói' : 'phối trộn và đóng gói';
+  return `<div class="cty">
+  <div class="cty-hd"><div class="cty-logo">${LOGO}</div><b class="cty-ten">${esc(sx.ten)}</b></div>
+  <p><b>Địa chỉ:</b> ${esc(vn(sx.dia_chi))}</p>
+  <p class="row"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span>${data.phan_phoi.zalo ? `<span class="k"><b>Zalo:</b> ${esc(data.phan_phoi.zalo)}</span>` : ''}<span class="k"><b>Website:</b> ${esc(data.phan_phoi.web)}</span>${p.email ? `<span class="k"><b>Email:</b> ${esc(p.email)}</span>` : ''}</p>
+  <p><b>Sản phẩm được ${dg} tại:</b> ${esc(vn(sx.dia_chi))}</p>
+  </div>`;
 }
 
 function right(p) {
-  const sx = data.san_xuat;
   return `<section class="side right"><div class="fit">
   <h2>Hướng dẫn sử dụng</h2><ol>${hdsd(p).filter((x) => !LUU_Y.test(x.trim())).map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ol>
+  ${luuY(p).length ? `<h2>Lưu ý</h2><ul>${luuY(p).map((x) => `<li>${lead(cau(x))}</li>`).join('')}</ul>` : ''}
+  <h2>Bảo quản</h2><p>${esc(cau(String(p.bao_quan).replace(/\s*Để xa tầm tay trẻ em\.?/i, '')))}</p>
+  <p class="cb"><b>Cảnh báo:</b> Đậy kín sản phẩm sau khi sử dụng. Để xa tầm tay trẻ em.</p>
   </div><div class="legal">
-  <p class="row ma"><span class="k"><b>Mã số tiếp nhận:</b> ${esc(p.ma_so)}</span><span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span></p>
+  <p class="row ma"><span class="k"><b>Mã số tiếp nhận:</b> ${esc(p.ma_so)}</span><span class="k"><b>TCCS:</b> ${esc(p.tccs)}</span><span class="k"><b>Quy cách:</b> ${esc(p.quy_cach)}</span></p>
   <div class="rule"></div>
-  <p class="row"><span class="k"><b>HSD:</b> ${esc(p.hsd)}</span><span class="k"><b>Quy cách:</b> ${esc(p.quy_cach)}</span></p>
-  <p class="mfr"><b>Sản phẩm của:</b> <span class="k">${esc(sx.ten)}</span><br>${esc(vn(sx.dia_chi))}</p>
-  <p class="mfr"><b>Sản xuất tại:</b> ${esc(vn(sx.dia_chi))}</p>
-  <p class="row hot"><span class="k"><b>Hotline:</b> ${esc(data.phan_phoi.hotline)}</span><span class="k"><b>Website:</b> ${esc(data.phan_phoi.web)}</span></p>
-  ${p.email ? `<p class="row hot"><span class="k"><b>Email:</b> ${esc(p.email)}</span></p>` : ''}
   <div class="lotlines"><p><b>Số lô:</b></p><p><b>NSX:</b></p><p><b>HSD:</b></p></div>
   </div></section>`;
 }
@@ -253,6 +259,12 @@ b{font-weight:700;color:var(--head)}
 .mfr,.hot{font-size:1.75mm}
 .only-sau{text-wrap:balance;margin-top:${A(8)}mm;padding-top:${A(8)}mm;border-top:.3mm solid var(--rule);font-size:1.95mm;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--text);line-height:1.5}
 .cb{margin-top:.6em}
+.cty{margin-top:${A(8)}mm;padding-top:${A(8)}mm;border-top:.3mm solid var(--rule);font-size:1.75mm;line-height:1.42}
+.cty p{margin-bottom:.32em}.cty .row{display:flex;flex-wrap:wrap;column-gap:${A(7)}mm}
+.side.right .legal{margin-top:${A(8)}mm}.side.right .lotlines{margin-top:${A(8)}mm;flex-direction:row;flex-wrap:wrap;row-gap:.9mm}.side.right .lotlines p{flex:1 0 50%}.side.right .lotlines p:first-child{flex-basis:100%}.cty .k{white-space:nowrap}
+.cty-hd{display:flex;align-items:center;gap:1.6mm;margin-bottom:.6em}
+.cty-logo{width:${A(6)}mm;height:${A(6)}mm;flex:none}.cty-logo svg{width:100%;height:100%}
+.cty-ten{font-size:2.1mm;letter-spacing:.06em}
 /* mặt trước */
 .front{position:relative;width:${FRONT}mm;height:100%;background:${c.bg};color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;padding:${BLEED + A(6)}mm ${A(6)}mm ${BLEED + A(5)}mm;overflow:hidden}
 ${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:.16;mix-blend-mode:multiply;background:url(${HAT_GIAY}) repeat;background-size:9mm 9mm}
