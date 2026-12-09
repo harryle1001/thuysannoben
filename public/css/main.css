@@ -750,6 +750,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @keyframes float-ring { 0% { transform: scale(1); opacity: 0.7; } 70%, 100% { transform: scale(1.45); opacity: 0; } }
 body.menu-open .float-chat { display: none; }
 @media (prefers-reduced-motion: reduce) { .float-chat__btn, .float-chat__btn--zalo::after { animation: none; } }
+/* Nút Zalo tách khỏi cụm bên phải, nằm riêng góc trái dưới: hai vòng sóng lặp + rung nhẹ định kỳ để mời bấm */
+.float-chat__btn--zalo { position: fixed; left: calc(16px + env(safe-area-inset-left, 0px)); bottom: calc(24px + env(safe-area-inset-bottom, 0px)); }
+.float-chat__btn--zalo::before { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #0068ff; animation: float-ring 2.513s ease-out 2.513s infinite; pointer-events: none; }
+.float-chat__btn--zalo .float-chat__zalo { display: inline-block; animation: zalo-nudge 4.112s cubic-bezier(.618, 0, .382, 1) 1.571s infinite; }
+.float-chat__btn--zalo .float-chat__tip { right: auto; left: calc(100% + 10px); }
+@keyframes zalo-nudge { 0%, 78%, 100% { transform: none; } 81% { transform: rotate(-14deg) scale(1.12); } 84% { transform: rotate(12deg) scale(1.12); } 87% { transform: rotate(-8deg) scale(1.06); } 90% { transform: rotate(4deg); } 93% { transform: none; } }
+@media (max-width: 760px) { .float-chat__btn--zalo { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); } }
+@media (prefers-reduced-motion: reduce) { .float-chat__btn--zalo::before, .float-chat__btn--zalo .float-chat__zalo { animation: none; } }
 
 /* =========================================================
    Premium layer: top bar, trust badges, solutions, stages,
@@ -2259,3 +2267,7 @@ html.has-sunrise body { background: transparent; }
   .prodtabs__tabs::-webkit-scrollbar, .filters__radios::-webkit-scrollbar, .filters__chips::-webkit-scrollbar, .finder__chips::-webkit-scrollbar { display: none; }
   .prodtabs__tab, .filters__radios .radio, .filters__chips .chip, .finder__chips .chip { flex: none; white-space: nowrap; scroll-snap-align: start; }
 }
+
+/* Báo giá nhường góc trái cho nút Zalo */
+.quote-badge { left: calc(16px + 56px + 12px + env(safe-area-inset-left, 0px)); }
+@media (max-width: 760px) { .quote-badge { left: calc(16px + 52px + 10px + env(safe-area-inset-left, 0px)); } }
