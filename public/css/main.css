@@ -740,6 +740,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (max-width: 760px) { .float-chat__btn--call { display: grid; } }
 .float-chat__btn--messenger { background: linear-gradient(160deg, #00b2ff, #006aff 60%, #a033ff); animation-delay: 79ms; }
 .float-chat__btn--messenger svg { width: 30px; height: 30px; fill: #fff; }
+.float-chat__btn--whatsapp { background: #25d366; animation-delay: 157ms; }
+.float-chat__btn--whatsapp svg { width: 30px; height: 30px; fill: #fff; }
 .float-chat__zalo { font-family: var(--font-display); font-stretch: 90%; font-weight: 800; font-size: 0.95rem; letter-spacing: 0.01em; }
 /* A soft ring on Zalo, the channel most farmers use, so the button is noticed without moving the page. */
 .float-chat__btn--zalo::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #0068ff; animation: float-ring 2.513s ease-out 1.257s infinite; pointer-events: none; }
