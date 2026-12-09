@@ -127,6 +127,13 @@
      "so": 30,
      "don_gia": 334000,
      "thanh_tien": 10020000
+    },
+    {
+     "ten": "Thùng 50 gói",
+     "so": 50,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -169,6 +176,13 @@
      "so": 30,
      "don_gia": 334000,
      "thanh_tien": 10020000
+    },
+    {
+     "ten": "Thùng 50 gói",
+     "so": 50,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -207,6 +221,13 @@
      "so": 1,
      "don_gia": 186000,
      "thanh_tien": 186000
+    },
+    {
+     "ten": "Thùng 6 bao",
+     "so": 6,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
@@ -244,6 +265,13 @@
      "so": 1,
      "don_gia": 284000,
      "thanh_tien": 284000
+    },
+    {
+     "ten": "Thùng 6 bao",
+     "so": 6,
+     "don_gia": null,
+     "thanh_tien": null,
+     "ghi_chu": "Liên hệ"
     }
    ]
   },
