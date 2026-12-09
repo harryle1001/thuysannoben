@@ -4,7 +4,7 @@
       <h2 id="qc-title" class="h2"><%= locals.title || 'Looking for a reliable aquaculture supplier?' %></h2>
       <p class="lead">Distributors, importers and brand owners: tell us what you need and we will reply with prices, specifications and documents within one working day.</p>
       <a class="phone-big" href="<%= tel(company.hotline) %>"><svg class="ico"><use href="#i-phone"/></svg>+84 <%= company.hotline.replace(/^0/, '') %></a>
-      <p class="quick-contact__alt">WhatsApp / Zalo <a href="<%= zaloUrl %>" target="_blank" rel="noopener">+84 <%= company.zalo_display.replace(/^0/, '') %></a>, or email <a href="mailto:<%= company.email %>"><%= company.email %></a></p>
+      <p class="quick-contact__alt">WhatsApp / Zalo <a href="https://wa.me/<%= company.whatsapp %>" target="_blank" rel="noopener"><svg class="vn-flag" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true" style="display:inline-block;vertical-align:-1px;border-radius:2px;margin-right:4px"><rect width="30" height="20" fill="#DA251D"/><polygon fill="#FFFF00" points="15,4 16.76,9.57 22.6,9.57 17.9,13 19.7,18.6 15,15.2 10.3,18.6 12.1,13 7.4,9.57 13.24,9.57"/></svg><%= company.whatsapp_display %></a>, or email <a href="mailto:<%= company.email %>"><%= company.email %></a></p>
     </div>
     <%- include('_form', { fid: 'qc', product: locals.product, need: locals.need }) %>
   </div>

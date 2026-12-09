@@ -2273,3 +2273,4 @@ html.has-sunrise body { background: transparent; }
 /* Báo giá nhường góc trái cho nút Zalo */
 .quote-badge { left: calc(16px + 56px + 12px + env(safe-area-inset-left, 0px)); }
 @media (max-width: 760px) { .quote-badge { left: calc(16px + 52px + 10px + env(safe-area-inset-left, 0px)); } }
+.float-chat__btn .float-chat__tip .vn-flag { width: 18px; height: 12px; fill: initial; }
