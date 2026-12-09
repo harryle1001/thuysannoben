@@ -8,7 +8,7 @@
  "phan_phoi": {
   "ten": "NOBEN",
   "hotline": "0913 489 429",
-    "zalo": "0934 246 420",
+  "zalo": "0934 246 420",
   "web": "thuysannoben.com",
   "dia_chi": ""
  },
@@ -249,6 +249,7 @@
    "thanh_phan": [
     "Bacillus spp (min): 1x10⁹ cfu/kg",
     "Gồm các chủng Bacillus licheniformis, Bacillus megaterium, Bacillus mesentericus",
+    "Độ ẩm (max): 10%",
     "Chất đệm (dextrose monohydrate) vừa đủ: 1kg"
    ],
    "huong_dan": [
@@ -256,8 +257,7 @@
     "Chuẩn bị ao: Dùng 454g/2.000-2.500m³ nước",
     "Dùng định kỳ: Dùng 454g/3.000 -5.000 m³ nước, định kỳ 5-7 ngày sử dụng 1 lần.",
     "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m³ nước, dùng liên tục 2 ngày",
-    "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước,",
-    "Sử dụng 2 ngày liên tục với liều như trên.",
+    "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước. Sử dụng 2 ngày liên tục với liều như trên.",
     "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
     "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
     "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
@@ -298,8 +298,7 @@
     "Chuẩn bị ao: Dùng 454g/2.000-2.500m³ nước",
     "Dùng định kỳ: Dùng 454g/3.000 -5.000 m³ nước, định kỳ 5-7 ngày sử dụng 1 lần.",
     "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m³ nước, dùng liên tục 2 ngày",
-    "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước,",
-    "Sử dụng 2 ngày liên tục với liều như trên.",
+    "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước. Sử dụng 2 ngày liên tục với liều như trên.",
     "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
     "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
     "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
