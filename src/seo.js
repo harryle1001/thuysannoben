@@ -35,7 +35,7 @@ function organization() {
       addressRegion: 'TP. Hồ Chí Minh',
       addressCountry: 'VN',
     },
-    sameAs: [co.messenger && 'https://www.facebook.com/107785190995978'].filter(Boolean),
+    sameAs: (co.social || []).map((s) => s.url),
     knowsAbout: ['thuốc thủy sản', 'thuốc nuôi tôm', 'chế phẩm sinh học', 'khoáng chất cho tôm', 'thức ăn bổ sung thủy sản', 'bệnh tôm'],
   };
 }
