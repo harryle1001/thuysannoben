@@ -77,8 +77,8 @@ function scene() {
     seal(0, 0, 1024, topH, true); seal(0, 2048 - botH, 1024, botH, true); seal(0, 0, sideW, 2048, false); seal(1024 - sideW, 0, sideW, 2048, false);
     if (CFG.silver) { // nếp nhăn màng nhôm: nhiều nếp gãy ngắn, ngẫu nhiên nhưng cố định
       let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
-      bc.filter = 'blur(2px)';
-      for (let k = 0; k < 520; k++) { const x = rnd() * 1024, y = rnd() * 2048, L = 30 + rnd() * 160, an = rnd() * Math.PI; bc.strokeStyle = rnd() < 0.5 ? 'rgba(170,170,170,.55)' : 'rgba(80,80,80,.5)'; bc.lineWidth = 2 + rnd() * 5; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
+      bc.filter = 'blur(4px)';
+      for (let k = 0; k < 160; k++) { const x = rnd() * 1024, y = rnd() * 2048, L = 40 + rnd() * 180, an = rnd() * Math.PI; bc.strokeStyle = rnd() < 0.5 ? 'rgba(160,160,160,.35)' : 'rgba(96,96,96,.3)'; bc.lineWidth = 3 + rnd() * 6; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
       bc.filter = 'none';
     }
     const bump = new THREE.CanvasTexture(bcv);
@@ -119,7 +119,7 @@ function scene() {
     c.rotation.x = -Math.PI / 2; c.position.set(cx, 0.03, 0); if (!CFG.alpha) s.add(c);
   });
   const maxH = Math.max(...CFG.items.map((it) => it.h));
-  if (CFG.shot === 'single' || CFG.shot === 'angle') { cam.position.set(0, maxH * 0.5, maxH * 3.3); cam.lookAt(0, maxH * 0.5, 0); }
+  if (CFG.shot === 'single' || CFG.shot === 'angle') { cam.position.set(0, maxH * 0.5, maxH * 3.3 * CFG.zoom); cam.lookAt(0, maxH * 0.5, 0); }
   else { const dist = Math.max(total * 1.5 * (16 / 9) / (CFG.W / CFG.H), maxH * 2.8); cam.position.set(0, maxH * 0.5, dist); cam.lookAt(0, maxH * 0.5, 0); }
   r.render(s, cam);
   return r.domElement.toDataURL('image/png');
@@ -127,14 +127,14 @@ function scene() {
 
 (async () => {
   const { chromium } = require('playwright');
-  const browser = await chromium.launch({ args: ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] });
+  const browser = await chromium.launch({ args: process.platform === 'win32' ? ['--use-angle=d3d11', '--enable-gpu', '--ignore-gpu-blocklist'] : ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const page = await browser.newPage({ viewport: { width: 800, height: 600 } });
   page.on('console', (m) => { if (m.type() === 'error') console.error('page:', m.text()); });
   await page.setContent('<!doctype html><html><body style="margin:0"></body></html>');
   await page.addScriptTag({ path: THREE_JS });
   const data = ITEMS.map((it) => 'data:image/png;base64,' + fs.readFileSync(it.f).toString('base64'));
   await page.evaluate(async (T) => { window.TEX = await Promise.all(T.map((src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; }))); }, data);
-  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', silver: process.env.SILVER === '1', W, H, shot: SHOT, items: ITEMS.map(({ w, h }) => ({ w, h })) })}; return (${scene.toString()})(); })()`);
+  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', silver: process.env.SILVER === '1', zoom: +(process.env.ZOOM || 1), W, H, shot: SHOT, items: ITEMS.map(({ w, h }) => ({ w, h })) })}; return (${scene.toString()})(); })()`);
   fs.writeFileSync(OUT, Buffer.from(url.split(',')[1], 'base64'));
   console.log('saved', OUT, W + '×' + H);
   await browser.close();
