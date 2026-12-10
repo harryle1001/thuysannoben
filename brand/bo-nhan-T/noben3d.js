@@ -60,15 +60,26 @@ function scene() {
     const g = new THREE.Group(), R = 4.05;
     const pts = [[0, 0], [R - 0.7, 0], [R - 0.25, 0.06], [R - 0.05, 0.3], [R, 0.6], [R, 9.1],
       [R + 0.06, 9.18], [R + 0.06, 9.45], [R - 0.06, 9.55], [R - 0.06, 9.62], [R + 0.04, 9.72], [R + 0.04, 10.0], [R, 10.1]];
-    for (let i = 1; i <= 18; i++) { const t = (i / 18) * Math.PI / 2; pts.push([1.95 + (R - 1.95) * Math.cos(t), 10.1 + 2.7 * Math.sin(t)]); }
-    pts.push([1.95, 13.3], [2.2, 13.38], [2.2, 13.6], [1.95, 13.66], [1.95, 13.8]);
+    for (let i = 1; i <= 18; i++) { const t = (i / 18) * Math.PI / 2; pts.push([1.95 + (R - 1.95) * Math.cos(t), 10.1 + 3.1 * Math.sin(t)]); }
+    pts.push([1.95, 13.5]); // cổ rất ngắn: vai lên sát vòng niêm như chai thật
     const body = new THREE.Mesh(new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), 192), hdpe);
     body.castShadow = true; body.receiveShadow = true; g.add(body);
-    const cp = [[0, 2.45], [2.1, 2.45], [2.36, 2.38], [2.47, 2.2], [2.5, 1.9], [2.5, 0.1], [2.44, 0], [1.95, 0]];
-    const cap = new THREE.Mesh(new THREE.LatheGeometry(cp.map(([x, y]) => new THREE.Vector2(x, y)), 128), capMat);
-    cap.position.y = 13.7; cap.castShadow = true; g.add(cap);
-    const ribG = new THREE.BoxGeometry(0.09, 1.7, 0.1);
-    for (let i = 0; i < 72; i++) { const a = (i / 72) * Math.PI * 2; const rb = new THREE.Mesh(ribG, capMat); rb.position.set(Math.sin(a) * 2.52, 13.7 + 1.05, Math.cos(a) * 2.52); rb.rotation.y = a; g.add(rb); }
+    // vòng niêm chân nắp: dải trơn, hơi hẹp hơn nắp, có rãnh tách với thân nắp (giống ảnh IMG_4811)
+    const seal = new THREE.Mesh(new THREE.LatheGeometry([[1.95, 0], [2.4, 0], [2.44, 0.05], [2.44, 0.4], [2.38, 0.46], [1.95, 0.46]].map(([x, y]) => new THREE.Vector2(x, y)), 128), hdpe);
+    seal.position.y = 13.5; seal.castShadow = true; g.add(seal);
+    // thân nắp: trụ thẳng, mặt trên phẳng, mép trên vát nhẹ
+    const CY = 14.0, CH = 1.85, CR = 2.5;
+    const cp = [[0, CH], [CR - 0.12, CH], [CR - 0.03, CH - 0.04], [CR, CH - 0.12], [CR, 0.04], [CR - 0.04, 0], [1.95, 0]];
+    const capMat2 = capMat.clone(); capMat2.side = THREE.DoubleSide; capMat2.color.set(0xf6f6f3); capMat2.roughness = 0.55; capMat2.clearcoat = 0.1;
+    const cap = new THREE.Mesh(new THREE.LatheGeometry(cp.map(([x, y]) => new THREE.Vector2(x, y)), 160), capMat2);
+    cap.position.y = CY; cap.castShadow = true; g.add(cap);
+    // khía dọc mịn, dày (khoảng 130 khía) chạy gần hết chiều cao thành nắp
+    const ribG = new THREE.BoxGeometry(0.05, CH - 0.22, 0.07);
+    for (let i = 0; i < 130; i++) { const a = (i / 130) * Math.PI * 2; const rb = new THREE.Mesh(ribG, capMat2); rb.position.set(Math.sin(a) * (CR + 0.015), CY + 0.08 + (CH - 0.22) / 2, Math.cos(a) * (CR + 0.015)); rb.rotation.y = a; g.add(rb); }
+    // mặt nắp: vòng tròn dập nổi + họa tiết nổi mờ ở giữa
+    const emb = new THREE.Mesh(new THREE.TorusGeometry(2.05, 0.035, 8, 160), capMat2); emb.rotation.x = Math.PI / 2; emb.position.y = CY + CH; g.add(emb);
+    [[-0.6, 0.2, 1.3, 0.5], [0.3, -0.3, 1.1, -0.9], [0.1, 0.5, 0.9, 1.9], [-0.2, -0.6, 0.8, 0.2]].forEach(([x, z, l, r]) => {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(l, 0.03, 0.07), capMat2); m.position.set(x, CY + CH + 0.012, z); m.rotation.y = r; g.add(m); });
     const len = (2 * Math.PI * (R + 0.012) - 0.02) / (R + 0.012);
     const lg = new THREE.CylinderGeometry(R + 0.012, R + 0.012, CFG.lh || 8.4, 220, 1, true, -len / 2, len);
     const lbl = new THREE.Mesh(lg, new THREE.MeshPhysicalMaterial({ map: tex(img), roughness: 0.6, clearcoat: 0.1, clearcoatRoughness: 0.5, envMapIntensity: 0.62 }));
@@ -121,11 +132,13 @@ function scene() {
     const RR = CFG.nho ? 4.05 : CFG.k500 ? 3.4 : 4.3, ang = CFG.nho ? 5.22 / (RR + 0.012) : CFG.ls === 1 && !CFG.wrap ? 1.02 : CFG.wrap ? ((CFG.k500 ? 2.47 + 5.5 : 3.09 + 5) * CFG.ls - RR * 1.1) / (RR + 0.012) : ((CFG.k500 ? 2.47 + 2.75 : 3.09 + 2.5) * CFG.ls) / (RR + 0.012), dx = RR * 1.3;
     const a = bottle(TEX[0]); a.position.set(-dx, 0, 0); a.rotation.y = ang; s.add(a); contact(-dx, 0);
     const b = bottle(TEX[0]); b.position.set(dx, 0, 0); b.rotation.y = -ang; s.add(b); contact(dx, 0);
-    cam.position.set(0, 15.5 * k, 92 * k * CFG.zoom); cam.lookAt(0, 11.4 * k, 0);
+    if (CFG.nho) { cam.position.set(0, 26, 66 * CFG.zoom); cam.lookAt(0, 7.6, 0); }
+    else { cam.position.set(0, 15.5 * k, 92 * k * CFG.zoom); cam.lookAt(0, 11.4 * k, 0); }
   } else {
     const k = CFG.nho ? 0.7 : CFG.k500 ? 0.8 : 1;
     const a = bottle(TEX[0]); a.rotation.y = 0.0; s.add(a); contact(0, 0);
-    cam.position.set(0, 14 * k, 84 * k * CFG.zoom); cam.lookAt(0, 11.6 * k, 0);
+    if (CFG.nho) { cam.position.set(0, 26, 60 * CFG.zoom); cam.lookAt(0, 7.6, 0); } // nhìn hơi từ trên như ảnh chai thật, thấy mặt nắp
+    else { cam.position.set(0, 14 * k, 84 * k * CFG.zoom); cam.lookAt(0, 11.6 * k, 0); }
   }
   r.render(s, cam);
   return r.domElement.toDataURL('image/png');
