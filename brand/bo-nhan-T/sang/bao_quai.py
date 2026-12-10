@@ -1,6 +1,6 @@
 """Bao nhôm hàn nhiệt có dải quai 3 lỗ (không zip), dáng theo ảnh anh gửi 10/12 (IMG_4809), dán decal nhãn Noben phủ giữa thân.
 python3 sang/bao_quai.py anh_bao.jpg nhan.png out.jpg [--vang]
-φ: bao chiếm 1-1/φ⁵ (~91%) chiều cao khung, lề trên:dưới 1:φ; decal phủ kín vùng nhãn cũ, lề quanh 1/φ⁶."""
+φ: bao chiếm 1-1/φ⁵ (~91%) chiều cao khung, lề trên:dưới 1:φ; decal gần kín thân bao, canh giữa, lề đều 1/φ⁶."""
 import sys, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 PHI = 1.61803; S = 2000
@@ -26,16 +26,34 @@ sm = int(np.argmax(dif(Aa[ah // 2, 8:]))) + 8; inn = np.where(dif(Aa[y0:y1, sm +
 fill = np.array(c0, np.uint8); Aa = Aa[y0:y1].astype(np.uint8)
 Aa = np.concatenate([np.tile(fill, (max(0, sm - tm), aw, 1)), Aa, np.tile(fill, (max(0, sm - bm), aw, 1))], 0)
 art = Image.fromarray(Aa); aw, ah = art.size
-# decal phủ kín nhãn cũ + lề 1/φ⁶
-cw, ch = (R0 - L0) * (1 + 2 / PHI ** 6), (B0 - T0) * (1 + 2 / PHI ** 6)
-k = max(cw / aw, ch / ah); dw, dh = round(aw * k), round(ah * k)
-dx, dy = round((L0 + R0) / 2 - dw / 2), round((T0 + B0) / 2 - dh / 2)
+# decal gần kín thân bao (anh chốt 10/12): canh giữa thân, chừa lề đều 1/φ⁶ bề rộng thân, không chạm mép hàn, không đè dải quai
+BX0, BY0, BX1, BY1 = 600, 335, 1370, 1265  # thân bao trong mép hàn, dưới dải quai
+mg = (BX1 - BX0) / PHI ** 6; fw, fh = BX1 - BX0 - 2 * mg, BY1 - BY0 - 2 * mg
+k = min(fw / aw, fh / ah); dw, dh = round(aw * k), round(ah * k)
+dx, dy = round((BX0 + BX1) / 2 - dw / 2), round((BY0 + BY1) / 2 - dh / 2)
 dec = np.asarray(art.resize((dw, dh), Image.LANCZOS)).astype(np.float32)
-sh = lum[dy:dy + dh, dx:dx + dw]; sh = sh / sh.mean()
-dec = np.clip(dec * sh[..., None] ** 0.3, 0, 255)
-# nếp nhăn rất nhẹ của bao in qua decal (decal dán trên bao phồng)
-fine = np.asarray(Image.fromarray(bag.clip(0, 255).astype(np.uint8)).convert('L')).astype(np.float32)
-fine = fine - np.asarray(Image.fromarray(fine.astype(np.uint8)).filter(ImageFilter.GaussianBlur(12))).astype(np.float32)
+# bóng sáng + nếp nhăn thật của ảnh phủ lên nhãn (như túi zip): lấy độ sáng ảnh gốc, chữ nhãn cũ được lấp bằng vùng sáng quanh
+Lg = A.mean(2); sat = A.max(2) - A.min(2); txt = np.zeros_like(Lg, bool)  # chữ/hình nhãn cũ (không phải giấy trắng)
+txt[T0:B0, L0:R0] = (Lg[T0:B0, L0:R0] < 222) | (sat[T0:B0, L0:R0] > 18)
+txt = np.asarray(Image.fromarray((txt * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(15))) > 0
+w = (~txt).astype(np.float32)
+def _box(a, r, ax):
+    a = np.moveaxis(a, ax, 0); p = np.concatenate([np.repeat(a[:1], r + 1, 0), a, np.repeat(a[-1:], r, 0)]); c = np.cumsum(p, 0)
+    return np.moveaxis((c[2 * r + 1:] - c[:-2 * r - 1]) / (2 * r + 1), 0, ax)
+def bl(a, r):  # mờ Gauss xấp xỉ: 3 lượt hộp tách trục
+    a = a.astype(np.float64); k = max(1, int(r * 0.8))
+    for _ in range(3): a = _box(_box(a, k, 0), k, 1)
+    return a
+Lp = np.where(txt, bl(Lg * w, 26) / np.maximum(bl(w, 26), 1e-3), Lg)  # giấy nhãn cũ, đã lấp chữ
+Lb = bag.mean(2); Lf = Lg.copy(); e = 14; Lf[T0 - e:B0 + e, L0 - e:R0 + e] = Lb[T0 - e:B0 + e, L0 - e:R0 + e]  # bỏ hẳn nhãn cũ
+det = Lf / np.maximum(bl(Lf, 40), 1)  # nếp nhăn, bóng gắt nhỏ của lá nhôm
+inn = np.zeros_like(Lg); inn[T0 + 30:B0 - 30, L0 + 30:R0 - 30] = 1; inn = bl(inn, 24)  # chuyển mềm
+det = det * (1 - inn) + bl(det, 10) * inn; det = 1 + (det - 1) * (1 - inn / PHI) / PHI  # nếp lá nhôm qua decal dịu đi, giữa nhãn mềm hơn
+low = bl(Lb, 90); low = low / np.median(low[BY0:BY1, BX0:BX1])  # bóng sáng lớn (đã bỏ nhãn cũ)
+D = det[dy:dy + dh, dx:dx + dw]; Lo = low[dy:dy + dh, dx:dx + dw]
+D = bl(D, 2)  # decal dày hơn lá nhôm: nếp mềm hơn
+dec = dec * np.clip(Lo, 0.7, 1.2)[..., None] ** 0.5 * np.clip(D, 0.82, 1.18)[..., None] ** 0.7
+dec = np.clip(dec + np.clip(D - 1.08, 0, 0.12)[..., None] * 260, 0, 255)  # vệt bóng sáng của màng bóng decal
 # nhôm bạc: khử màu gỗ/tường hắt lên bao, giữ ánh kim lạnh
 g = bag.mean(2, keepdims=True); bag = g * 0.9 + bag * 0.1 + np.array([-2, 0, 4])
 if VANG:  # bao vàng kim: đổi màu nhôm bạc sang vàng theo độ sáng
