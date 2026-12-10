@@ -208,12 +208,12 @@ def dung_tui(img_t, img_s, bac=False):
     W, H = 0.170, 0.220
     D = 0.026                      # nửa bề dày đáy (túi đứng đáy vuông)
     zs = 0.190                     # trên đây là mép hàn + zip, phẳng
-    nx, nz = 120, 160
+    nx, nz = (233, 301) if bac else (120, 160)
     def d(x, z):
         a = abs(x) / (W / 2 - 0.0055)
         fx = max(0.0, 1 - a * a) ** 0.55
         fz = math.cos(math.pi / 2 * z / zs) ** 0.618 if z < zs else 0.0
-        zp = 0.0011 * math.exp(-((z - 0.1965) / 0.0016) ** 2) if bac and abs(x) < W / 2 - 0.004 else 0.0  # gờ zip
+        zp = 0.0009 * (math.exp(-((z - 0.1972) / 0.0011) ** 2) + math.exp(-((z - 0.1938) / 0.0011) ** 2)) if bac and abs(x) < W / 2 - 0.004 else 0.0  # gờ zip
         return D * fx * fz + zp
     bm = bmesh.new(); uvl = bm.loops.layers.uv.new()
     luoi = {}
@@ -255,19 +255,35 @@ def dung_tui(img_t, img_s, bac=False):
             o.data.materials.append(mat_in(bo_goc(im, 6, 170), 0.24, t, alpha=True))
         m, nt, bsdf = mat_new('day_tui'); setin(bsdf, ['Base Color'], (0.075, 0.25, 0.28, 1)); setin(bsdf, ['Roughness'], 0.3)
         o.data.materials.append(m)
-    # nếp nhăn tự nhiên vừa phải: 2 lớp nhiễu, tắt dần về mép hàn
-    vg = o.vertex_groups.new(name='nhan_nheo')
+    # nếp nhăn: nhiễu mềm theo pháp tuyến + (túi bạc) nếp gấp nhôm sắc Voronoi crackle, dịch theo Y để 2 lớp mép hàn không xuyên nhau
+    def tron(a, b, t):
+        t = min(1.0, max(0.0, (t - a) / (b - a))); return t * t * (3 - 2 * t)
+    nhom = {k: o.vertex_groups.new(name=k) for k in (('nhan_nheo', 'tren', 'mep', 'day') if bac else ('nhan_nheo',))}
     for v in me.vertices:
         x, y, z = v.co
-        w8 = min(1.0, abs(y) / (D * 0.35))
+        w8 = min(1.0, abs(y) / (D * 0.35)); dc = 1.0
         if bac:
             for (cx, z0_, dw, dh) in DECAL:
-                if abs(x - cx) < dw / 2 and z0_ < z < z0_ + dh: w8 *= 0.382   # decal dán phẳng, nhăn ít hơn
-        vg.add([v.index], w8, 'REPLACE')
-    for nm, sz, st in (('lon', 0.045, 0.003), ('nho', 0.012, 0.0006)):
-        tx = bpy.data.textures.new('nhieu_' + nm, 'CLOUDS'); tx.noise_scale = sz; tx.noise_depth = 2
-        dm = o.modifiers.new(nm, 'DISPLACE'); dm.texture = tx; dm.strength = st; dm.mid_level = 0.5
-        dm.vertex_group = 'nhan_nheo'; dm.texture_coords = 'OBJECT'
+                if abs(x - cx) < dw / 2 + 0.002 and z0_ - 0.002 < z < z0_ + dh + 0.002: dc = 1 / PHI ** 5   # decal dán phẳng
+            zip_ = 1 - 0.618 * math.exp(-((z - 0.1965) / 0.0022) ** 2)
+            nhom['tren'].add([v.index], tron(0.146, 0.178, z) * zip_ * dc, 'REPLACE')
+            nhom['mep'].add([v.index], tron(W / 2 - 0.026, W / 2 - 0.004, abs(x)) * dc, 'REPLACE')
+            nhom['day'].add([v.index], (1 - tron(0.0, 0.034, z)) * dc, 'REPLACE')
+        nhom['nhan_nheo'].add([v.index], w8 * dc, 'REPLACE')
+    def lop(ten, nhom_, sz, st, s=(1, 1, 1), huong='NORMAL', basis=None):
+        tx = bpy.data.textures.new('nhieu_' + ten, 'CLOUDS'); tx.noise_scale = sz; tx.noise_depth = 1
+        if basis: tx.noise_basis = basis
+        dm = o.modifiers.new(ten, 'DISPLACE'); dm.texture = tx; dm.strength = st; dm.mid_level = 0.5
+        dm.vertex_group = nhom_; dm.direction = huong; dm.texture_coords = 'OBJECT'
+        e = link_obj(bpy.data.objects.new('keo_' + ten, None)); e.scale = s; dm.texture_coords_object = e
+    if bac:
+        lop('lon', 'nhan_nheo', 0.032, 0.0030); lop('than', 'nhan_nheo', 0.011, 0.0006, (1, 1, PHI), 'Y')
+        lop('tren', 'tren', 0.0090, 0.0010, (PHI ** 4, 1, 1), 'Y')          # sóng ngang mềm quanh zip
+        lop('tren_nho', 'tren', 0.0026, 0.0003, (PHI ** 2, 1, 1), 'Y')
+        lop('mep', 'mep', 0.0068, 0.0012, (1, 1, PHI ** 3), 'Y', 'VORONOI_F2_F1')            # nếp dọc theo mép hàn
+        lop('day', 'day', 0.0068, 0.0011, (PHI ** 2, 1, 1), 'Y')
+    else:
+        lop('lon', 'nhan_nheo', 0.045, 0.003); lop('nho', 'nhan_nheo', 0.012, 0.0006)
     return o, H
 
 # ---------- TÚI BẠC + DECAL (cắt từ nhãn chuẩn 3 khối) ----------
@@ -282,7 +298,7 @@ def cat_nhan(img, doan, ten):
 
 def mat_bac(mask, decal, rect, W, H, ten):
     m, nt, b = mat_new(ten)
-    setin(b, ['Base Color'], (0.72, 0.72, 0.73, 1)); setin(b, ['Metallic'], 0.85); setin(b, ['Roughness'], 0.38)
+    setin(b, ['Base Color'], (0.62, 0.62, 0.63, 1)); setin(b, ['Metallic'], 0.9); setin(b, ['Roughness'], 0.34)
     if decal is None:
         return m
     out = next(n for n in nt.nodes if n.type == 'OUTPUT_MATERIAL')
@@ -335,7 +351,7 @@ def phong():
         bm.faces.new((rows[0][i], rows[0][i + 1], rows[1][i + 1], rows[1][i]))
     me = bpy.data.meshes.new('phong'); bm.to_mesh(me); bm.free()
     o = link_obj(bpy.data.objects.new('PHONG', me)); smooth(o)
-    m, nt, b = mat_new('phong'); setin(b, ['Base Color'], (0.36, 0.345, 0.33, 1)); setin(b, ['Roughness'], 0.9)
+    m, nt, b = mat_new('phong'); setin(b, ['Base Color'], (0.62, 0.625, 0.64, 1) if SP == 'tui-bac' else (0.36, 0.345, 0.33, 1)); setin(b, ['Roughness'], 0.9)   # túi bạc: nền xám sáng như ảnh mẫu
     o.data.materials.append(m)
     return o
 
@@ -372,7 +388,7 @@ if QUAY:   # quay 360° thì phông cong lộ lưng → bỏ, thay sàn tròn t�
 # máy ảnh: SP cao ≈ 1/√φ khung (gần kín khung), nhìn hơi cao 1/φ⁵ rad
 cam_d = bpy.data.cameras.new('cam'); cam_d.lens = 100; cam_d.sensor_width = 36
 cam = link_obj(bpy.data.objects.new('cam', cam_d))
-khung = max(H, W_sp) / (1 / math.sqrt(PHI))
+khung = max(H, W_sp) / ((1 / PHI ** 0.25) if SP == 'tui-bac' and not QUAY else (1 / math.sqrt(PHI)))
 dist = khung / (36 / 100)
 el = 1 / PHI ** 5
 cam.location = (0, -dist * math.cos(el), H * 0.5 + dist * math.sin(el))
