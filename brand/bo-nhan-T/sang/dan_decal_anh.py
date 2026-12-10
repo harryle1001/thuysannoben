@@ -2,7 +2,7 @@
   python3 sang/dan_decal_anh.py anh_tui.png art.png out.jpg --tui x0,y0,x1,y1 --mat x0,y0,x1,y1 [--zip y0,y1]
 --tui: khung túi trên ảnh gốc; --mat: vùng mặt phẳng dưới zip, trong mép hàn; --zip: dải zip cần xóa.
 Decal chiếm 1/φ diện tích vùng mặt, đặt giữa; khung vuông 2000 px, túi cao 1/√φ khung, trên:dưới = 1:φ.
-Bóng sáng + nếp nhăn của túi được nhân lên decal để decal ăn vào màng nhôm.
+Decal phẳng: chỉ nhận ánh sáng chung (mờ rộng), không in nếp nhăn.
 """
 import sys, argparse
 import numpy as np
@@ -23,7 +23,7 @@ if a.zip:  # nội suy dọc từng cột qua dải zip, thêm hạt nhiễu nh�
         t = (y - (z0 - 2)) / ((z1 + 2) - (z0 - 2))
         im[y, x0:x1] = top * (1 - t) + bot * t + tex[min(i, len(tex) - 1)] * 0.6
 # khung vuông theo φ
-th = T[3] - T[1]; c = th * PHI ** 0.5
+th = T[3] - T[1]; c = th / (1 - 1 / PHI ** 5)  # sản phẩm gần kín khung (~91%)
 L = (T[0] + T[2]) / 2 - c / 2; Tp = T[1] - (c - th) / (1 + PHI)
 pad = 200
 big = np.pad(im, ((pad, pad), (pad, pad), (0, 0)), mode='edge')
@@ -37,15 +37,16 @@ mx0, my0, mx1, my1 = [round((v - (L if i % 2 == 0 else Tp)) * k) for i, v in enu
 art = Image.open(a.art).convert('RGB'); aw, ah = art.size
 art = art.crop((0, round(ah * 0.095), aw, round(ah * 0.955)))
 fw, fh = mx1 - mx0, my1 - my0
-dw = round((fw * fh / PHI * art.width / art.height) ** 0.5); dh = round(dw * art.height / art.width)
-if dw > fw * 0.92: dw = round(fw * 0.92); dh = round(dw * art.height / art.width)
+# nhãn gần kín mặt túi (anh dặn 10/12): vừa khít vùng mặt, chừa lề 1/φ^6 (~5,6%)
+k2 = (1 - 1 / PHI ** 6) * min(fw / art.width, fh / art.height)
+dw, dh = round(art.width * k2), round(art.height * k2)
 dx, dy = mx0 + (fw - dw) // 2, my0 + (fh - dh) // 2
 dec = np.asarray(art.resize((dw, dh), Image.LANCZOS)).astype(np.float32)
 # bóng sáng của túi dưới vùng decal: độ sáng tương đối, làm mềm
-reg = np.asarray(can.crop((dx, dy, dx + dw, dy + dh)).convert('L').filter(ImageFilter.GaussianBlur(3))).astype(np.float32)
+reg = np.asarray(can.crop((dx, dy, dx + dw, dy + dh)).convert('L').filter(ImageFilter.GaussianBlur(60))).astype(np.float32)
 sh = reg / reg.mean()
-dec = dec * (sh[..., None] ** 0.7)
-hi = np.clip(sh - 1.08, 0, None)[..., None] * 90  # ánh kim chỗ sáng nhất
+dec = dec * (sh[..., None] ** 0.35)
+hi = 0  # decal phẳng, không in nếp nhăn (anh dặn 10/12)
 dec = np.clip(dec + hi, 0, 255)
 r = round(dw * 0.025)
 m = Image.new('L', (dw, dh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, dw - 1, dh - 1), r, fill=255)
