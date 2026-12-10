@@ -18,14 +18,15 @@ d.rectangle((0, zy + round(H * 0.009), W, zy + round(H * 0.011)), fill=(222, 225
 a = Image.open(art).convert('RGB')
 aw, ah = a.size
 a = a.crop((0, round(ah * 0.095), aw, round(ah * 0.955)))
-dw = round(W * 0.74); dh = round(dw * a.height / a.width)
-if dh > H * 0.74:
-    dh = round(H * 0.74); dw = round(dh * a.width / a.height)
+# φ: decal chiếm 61,8% diện tích mặt túi (vùng dưới zip, trong mép hàn), đặt chính giữa vùng đó
+PHI = 1.61803
+fx0, fx1, fy0, fy1 = W * 0.035, W * 0.965, zy + H * 0.011, H * 0.97
+dw = round(((fx1 - fx0) * (fy1 - fy0) / PHI * a.width / a.height) ** 0.5); dh = round(dw * a.height / a.width)
 a = a.resize((dw, dh), Image.LANCZOS).convert('RGBA')
 r = round(dw * 0.025)
 m = Image.new('L', (dw, dh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, dw - 1, dh - 1), r, fill=250)
 a.putalpha(m)
-x = (W - dw) // 2; y = round(H * 0.56 - dh / 2)
+x = (W - dw) // 2; y = round((fy0 + fy1) / 2 - dh / 2)
 # bóng mép decal rất nhẹ trên màng bạc
 sh = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 ImageDraw.Draw(sh).rounded_rectangle((x - 3, y + 2, x + dw + 3, y + dh + 6), r, fill=(120, 124, 130, 255))

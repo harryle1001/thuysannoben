@@ -25,6 +25,7 @@ function scene() {
   const env = new THREE.Scene(); env.background = new THREE.Color(0x9a9da2);
   const box = (w, h, x, y, z, i) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(i, i, i), side: THREE.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 10, 0); env.add(m); };
   box(160, 160, -110, 60, 90, 1.6); box(160, 160, 120, 50, 80, 1.2); box(220, 60, 0, 140, 20, 1.4); box(500, 500, 0, -90, 0, 0.75); box(200, 140, 0, 40, -160, 1.0);
+  if (CFG.silver) { box(120, 260, -150, 60, 60, 4.2); box(90, 260, 170, 60, 40, 0.08); box(400, 60, 0, 170, 0, 2.2); }
   const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(env, 0.035).texture;
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(2000, 2000), new THREE.MeshStandardMaterial({ color: BG, roughness: 0.92, envMapIntensity: 0.25 }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; s.add(floor);
@@ -52,7 +53,7 @@ function scene() {
 
   function pouch(img, w, h) {
     const g = new THREE.Group();
-    const D = w * 0.11; // độ dày nửa túi lúc đầy (cm)
+    const D = w * (CFG.silver ? 0.15 : 0.11); // độ dày nửa túi lúc đầy (cm)
     const nx = 120, ny = 200;
     const make = (sign, mat) => {
       const geo = new THREE.PlaneGeometry(w, h, nx, ny);
@@ -72,13 +73,13 @@ function scene() {
     const t = new THREE.Texture(img); t.encoding = THREE.sRGBEncoding; t.anisotropy = 16; t.needsUpdate = true;
     const bcv = document.createElement('canvas'); bcv.width = 1024; bcv.height = 2048; const bc = bcv.getContext('2d');
     bc.fillStyle = '#808080'; bc.fillRect(0, 0, 1024, 2048);
-    const seal = (x, y, w2, h2, vertical) => { for (let k = 0; k < (vertical ? w2 : h2); k += 6) { bc.fillStyle = k % 12 < 6 ? '#b0b0b0' : '#505050'; vertical ? bc.fillRect(x + k, y, 6, h2) : bc.fillRect(x, y + k, w2, 6); } };
+    const seal = (x, y, w2, h2, vertical) => { for (let k = 0; k < (vertical ? w2 : h2); k += 3) { bc.fillStyle = k % 6 < 3 ? '#9c9c9c' : '#686868'; vertical ? bc.fillRect(x + k, y, 6, h2) : bc.fillRect(x, y + k, w2, 6); } };
     const topH = 2048 * 0.08, botH = 2048 * 0.03, sideW = 1024 * 0.035;
     seal(0, 0, 1024, topH, true); seal(0, 2048 - botH, 1024, botH, true); seal(0, 0, sideW, 2048, false); seal(1024 - sideW, 0, sideW, 2048, false);
     if (CFG.silver) { // nếp nhăn màng nhôm: nhiều nếp gãy ngắn, ngẫu nhiên nhưng cố định
       let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
-      bc.filter = 'blur(4px)';
-      for (let k = 0; k < 160; k++) { const x = rnd() * 1024, y = rnd() * 2048, L = 40 + rnd() * 180, an = rnd() * Math.PI; bc.strokeStyle = rnd() < 0.5 ? 'rgba(160,160,160,.35)' : 'rgba(96,96,96,.3)'; bc.lineWidth = 3 + rnd() * 6; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
+      bc.filter = 'blur(10px)';
+      for (let k = 0; k < 90; k++) { const top = rnd() < 0.6, x = rnd() * 1024, y = top ? rnd() * 520 : rnd() * 2048, L = 80 + rnd() * 260, an = (top ? Math.PI / 2 : 0) + (rnd() - 0.5) * 1.2; bc.strokeStyle = rnd() < 0.5 ? 'rgba(150,150,150,.45)' : 'rgba(105,105,105,.4)'; bc.lineWidth = 8 + rnd() * 16; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
       bc.filter = 'none';
     }
     const bump = new THREE.CanvasTexture(bcv);
@@ -91,9 +92,9 @@ function scene() {
       for (let i = 0; i < px.length; i += 4) { const m = px[i + 3] >= 253 ? 255 : 0; px[i] = px[i + 1] = px[i + 2] = m; px[i + 3] = 255; } // alpha 255 = màng bạc, 250 = decal giấy (tui_tex.py)
       mx.putImageData(d, 0, 0);
       const mt = new THREE.CanvasTexture(mc);
-      const foil = { ...film, bumpScale: 0.09, roughness: 0.26, clearcoat: 0.35, clearcoatRoughness: 0.3, sheen: 0, envMapIntensity: 1.25 };
-      g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, metalness: 0.55, metalnessMap: mt, ...foil, envMapIntensity: 1.6 })));
-      g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xeef0f3, metalness: 0.55, ...foil, envMapIntensity: 1.6 })));
+      const foil = { ...film, bumpScale: 0.12, roughness: 0.34, clearcoat: 0.25, clearcoatRoughness: 0.35, sheen: 0 };
+      g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, metalness: 0.92, metalnessMap: mt, ...foil, envMapIntensity: 1.15 })));
+      g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xdfe2e6, metalness: 0.92, ...foil, envMapIntensity: 1.15 })));
     } else {
       g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, ...film })));
       g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xf3f4f6, ...film })));
@@ -113,13 +114,13 @@ function scene() {
   CFG.items.forEach((it, i) => {
     const { g, D } = pouch(TEX[i], it.w, it.h);
     const cx = -total / 2 + x + it.w / 2; x += it.w + gap;
-    g.position.set(cx, 0.4, 0); g.rotation.y = CFG.shot === 'angle' ? -0.42 : 0;
+    g.position.set(cx, 0.4, 0); g.rotation.y = CFG.shot === 'angle' ? -0.42 : (CFG.silver ? -0.16 : 0);
     s.add(g); placed.push(it);
     const c = new THREE.Mesh(new THREE.PlaneGeometry(it.w * 1.25, D * 3.2), new THREE.MeshBasicMaterial({ map: sh, transparent: true, depthWrite: false }));
     c.rotation.x = -Math.PI / 2; c.position.set(cx, 0.03, 0); if (!CFG.alpha) s.add(c);
   });
   const maxH = Math.max(...CFG.items.map((it) => it.h));
-  if (CFG.shot === 'single' || CFG.shot === 'angle') { cam.position.set(0, maxH * 0.5, maxH * 3.3 * CFG.zoom); cam.lookAt(0, maxH * 0.5, 0); }
+  if (CFG.shot === 'single' || CFG.shot === 'angle') { if (CFG.silver) { cam.position.set(0, maxH * 0.8, maxH * 3.3 * CFG.zoom); cam.lookAt(0, maxH * 0.48, 0); } else { cam.position.set(0, maxH * 0.5, maxH * 3.3 * CFG.zoom); cam.lookAt(0, maxH * 0.5, 0); } }
   else { const dist = Math.max(total * 1.5 * (16 / 9) / (CFG.W / CFG.H), maxH * 2.8); cam.position.set(0, maxH * 0.5, dist); cam.lookAt(0, maxH * 0.5, 0); }
   r.render(s, cam);
   return r.domElement.toDataURL('image/png');

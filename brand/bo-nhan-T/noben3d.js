@@ -75,10 +75,11 @@ function scene() {
     const ribG = new THREE.BoxGeometry(0.085 * sr, 2.0 * sy, 0.09 * sr);
     for (let i = 0; i < 80; i++) { const a = (i / 80) * Math.PI * 2; const rb = new THREE.Mesh(ribG, capMat); rb.position.set(Math.sin(a) * 2.44 * sr, (21.16 + 1.12) * sy, Math.cos(a) * 2.44 * sr); rb.rotation.y = a; rb.castShadow = false; g.add(rb); }
     // nhãn giấy: dày 0,1 mm, bóng mờ nhẹ
-    const len = (CFG.k500 ? 15.94 : 16.18) / (R + 0.012);
-    const lg = new THREE.CylinderGeometry(R + 0.012, R + 0.012, CFG.k500 ? 8 : 10, 220, 1, true, -len / 2, len);
+    // NHAN=1.236 (2/φ): phóng nhãn đều 2 chiều, giữ tỉ lệ φ:1, đặt giữa phần thân thẳng của chai
+    const LS = CFG.ls, len = (CFG.k500 ? 15.94 : 16.18) * LS / (R + 0.012);
+    const lg = new THREE.CylinderGeometry(R + 0.012, R + 0.012, (CFG.k500 ? 8 : 10) * LS, 220, 1, true, -len / 2, len);
     const lbl = new THREE.Mesh(lg, new THREE.MeshPhysicalMaterial({ map: tex(img), roughness: 0.6, clearcoat: 0.1, clearcoatRoughness: 0.5, envMapIntensity: 0.62 }));
-    lbl.position.y = 8.3 * sy; lbl.receiveShadow = true; g.add(lbl);
+    lbl.position.y = (LS === 1 ? 8.3 : 8.15) * sy; lbl.receiveShadow = true; g.add(lbl);
     return g;
   }
 
@@ -94,8 +95,10 @@ function scene() {
     cam.position.set(0, 15.5, 42 + n * 11.5); cam.lookAt(0, 11.6, 0);
   } else if (CFG.shot === 'sau') { // mặt sau: 2 chai xoay hai bên để thấy 2 phần thông tin của nhãn
     const k = CFG.k500 ? 0.8 : 1;
-    const a = bottle(TEX[0]); a.position.set(-5.4 * k, 0, 0); a.rotation.y = 1.02; s.add(a); contact(-5.4 * k, 0);
-    const b = bottle(TEX[0]); b.position.set(5.4 * k, 0, 0); b.rotation.y = -1.02; s.add(b); contact(5.4 * k, 0);
+    // mỗi chai quay đúng tâm một mặt thông tin về phía máy ảnh (trái: thành phần, phải: hướng dẫn), hai chai đứng thẳng, không chồng nhau
+    const RR = CFG.k500 ? 3.4 : 4.3, ang = CFG.ls === 1 ? 1.02 : ((CFG.k500 ? 2.47 + 2.75 : 3.09 + 2.5) * CFG.ls) / (RR + 0.012), dx = RR * 1.3;
+    const a = bottle(TEX[0]); a.position.set(-dx, 0, 0); a.rotation.y = ang; s.add(a); contact(-dx, 0);
+    const b = bottle(TEX[0]); b.position.set(dx, 0, 0); b.rotation.y = -ang; s.add(b); contact(dx, 0);
     cam.position.set(0, 15.5 * k, 92 * k * CFG.zoom); cam.lookAt(0, 11.4 * k, 0);
   } else {
     const k = CFG.k500 ? 0.8 : 1;
@@ -117,7 +120,7 @@ function scene() {
   await page.evaluate(async (T) => {
     window.TEX = await Promise.all(T.map((src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; })));
   }, data);
-  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', k500: process.env.CHAI500 === '1', zoom: +(process.env.ZOOM || 1), W, H, shot: SHOT })}; return (${scene.toString()})(); })()`);
+  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', k500: process.env.CHAI500 === '1', zoom: +(process.env.ZOOM || 1), ls: +(process.env.NHAN || 1), W, H, shot: SHOT })}; return (${scene.toString()})(); })()`);
   fs.writeFileSync(OUT, Buffer.from(url.split(',')[1], 'base64'));
   console.log('saved', OUT, W + '×' + H);
   await browser.close();

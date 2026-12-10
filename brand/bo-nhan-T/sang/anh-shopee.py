@@ -1,4 +1,4 @@
-"""Ảnh Shopee 2 mặt (vuông 2000 px) cho 19 sản phẩm Noben:
+"""Ảnh Shopee 2 mặt (vuông 2000 px, căn khung φ: sang/khung_phi.py; nhãn chai phóng 2/φ, đặt giữa thân) cho 19 sản phẩm Noben:
   chai: chai HDPE trắng, nhãn quấn quanh (chai 500 ml dùng dáng chai nhỏ)
   túi : túi zip nhôm bạc, decal nhãn dán giữa túi
 Chạy trong brand/bo-nhan-T:  python3 sang/anh-shopee.py RA_DIR [loc-slug ...]
@@ -18,28 +18,32 @@ def node(*a, env):
     subprocess.run(['node', *a], check=True, env={**os.environ, **env}, stdout=subprocess.DEVNULL)
 
 
-def jpg(png, out):
-    Image.open(png).convert('RGB').save(out, quality=90, optimize=True, progressive=True)
+def ban(script, args, out, env):
+    """Dựng 2 bản cùng góc máy (thường + nền trong suốt) rồi căn khung φ."""
+    a = out.replace('.jpg', '')
+    for suf, e in (('', {}), ('-a', {'ALPHA': '1'})):
+        node(script, *args, '--out', f'{TMP}/{os.path.basename(a)}{suf}.png', '--w', '2600', '--h', '2600', env={**env, **e})
+    b = f'{TMP}/{os.path.basename(a)}'
+    subprocess.run(['python3', 'sang/khung_phi.py', b + '.png', b + '-a.png', out], check=True)
 
 
 def lam(job):
     so, TEN, kieu = job
     slug = TEN.lower()
     d = f'{RA}/{so}-{TEN}'; os.makedirs(d, exist_ok=True)
-    t = lambda s: f'{TMP}/{slug}-{s}.png'
+    tr, sa = f'{d}/1-{slug}-mat-truoc.jpg', f'{d}/2-{slug}-mat-sau.jpg'
     if kieu == 'chai':
         k500 = kt.get(slug, {}).get('kieu') == 'chai500'
         nhan = f'{O}/chai-500ml/{slug}.png' if k500 else f'{O}/{slug}.png'
-        env = {'CHAI500': '1', 'ZOOM': '0.95'} if k500 else {'ZOOM': '0.86'}
-        node('noben3d.js', '--labels', nhan, '--shot', 'front', '--out', t('tr'), '--w', '2000', '--h', '2000', env=env)
-        node('noben3d.js', '--labels', nhan, '--shot', 'sau', '--out', t('sa'), '--w', '2000', '--h', '2000', env=env)
+        env = {'NHAN': '1.236', 'ZOOM': '1.2', **({'CHAI500': '1'} if k500 else {})}
+        ban('noben3d.js', ['--labels', nhan, '--shot', 'front'], tr, env)
+        ban('noben3d.js', ['--labels', nhan, '--shot', 'sau'], sa, env)
     else:
         w, h = kt[slug]['w'], kt[slug]['h']
-        for m, s in (('truoc', 'tr'), ('sau', 'sa')):
-            subprocess.run(['python3', 'sang/tui_tex.py', f'{O}/tui/{slug}-{m}.png', str(w), str(h), t(s + '-tex')], check=True, stdout=subprocess.DEVNULL)
-            node('pouch3d.js', '--items', f"{t(s + '-tex')}:{w}:{h}", '--shot', 'single', '--out', t(s), '--w', '2000', '--h', '2000', env={'SILVER': '1', 'ZOOM': '0.92'})
-    jpg(t('tr'), f'{d}/1-{slug}-mat-truoc.jpg')
-    jpg(t('sa'), f'{d}/2-{slug}-mat-sau.jpg')
+        for m, out in (('truoc', tr), ('sau', sa)):
+            tex = f'{TMP}/{slug}-{m}-tex.png'
+            subprocess.run(['python3', 'sang/tui_tex.py', f'{O}/tui/{slug}-{m}.png', str(w), str(h), tex], check=True, stdout=subprocess.DEVNULL)
+            ban('pouch3d.js', ['--items', f'{tex}:{w}:{h}', '--shot', 'single'], out, {'SILVER': '1', 'ZOOM': '1.2'})
     print('xong', so, TEN, flush=True)
 
 
