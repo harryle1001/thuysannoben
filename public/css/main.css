@@ -410,6 +410,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .ticks .ico { color: var(--sun); margin-top: 3px; }
 
 /* ---------- Certificates & photos ---------- */
+.cert-frames { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); }
+@media (min-width: 800px) { .cert-frames { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-7) var(--space-6); } }
+.cert-frame a { display: block; filter: drop-shadow(0 10px 16px rgba(20, 14, 8, 0.28)); transition: transform var(--dur-2) var(--ease); }
+.cert-frame a:hover { transform: translateY(-6px); }
+.cert-frame img { display: block; width: 100%; height: auto; }
+.cert-frame__t { margin: var(--space-3) 0 0; text-align: center; line-height: 1.5; }
+.cert-frame__t strong { display: block; }
+.cert-frame__t span { display: block; font-size: 0.875em; opacity: 0.75; }
 .certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
 @media (min-width: 800px) { .certs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-5); } }
 .cert { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-m); padding: var(--space-3); cursor: zoom-in; transition: border-color 157ms var(--ease); }
