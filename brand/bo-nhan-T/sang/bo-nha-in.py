@@ -11,6 +11,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 from pypdf import PdfReader, PdfWriter, Transformation, PageObject
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from openpyxl import Workbook
@@ -32,6 +33,7 @@ _W = r"C:\Windows\Fonts"
 _F = (_W + r"\arial.ttf", _W + r"\arialbd.ttf") if os.path.exists(_W) else ("/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf")
 pdfmetrics.registerFont(TTFont("A", _F[0]))
 pdfmetrics.registerFont(TTFont("AB", _F[1]))
+ANH = Path(os.environ.get("ANH_SP", "/mnt/project-files/anh-shopee-noben/SHOPEE-NOBEN"))  # ảnh sản phẩm thật đã chốt
 ngay = datetime.date.today().strftime("%d/%m/%Y")
 
 files = sorted(f for f in SRC.glob("[0-9][0-9]-*.pdf") if not f.name.startswith("00-"))
@@ -41,14 +43,26 @@ for f in files:
     so, ten, loai, w, h = m[1], m[2], m[3], float(m[4]), float(m[5])
     sp = SP[ten.lower()]
     r = PdfReader(f)
-    ds.append(dict(file=f, so=so, ten=sp["ten"], slug=sp["slug"], loai=loai, w=w, h=h, trang=len(r.pages), sp=sp, r=r))
+    qc = re.sub(r"^(Chai|Gói)\s*", "", sp["quy_cach"]).replace(" ", "").replace("lít", "L")  # 1L, 500ml, 227g, 3kg
+    kieu = "chai" if loai.startswith("chai") else ("bao" if qc in ("3kg", "5kg") else "in-toan-tui")
+    thu = ANH / f"{so}-{ten}_{qc}" / kieu
+    anh = [thu / f"{sp['slug']}_{qc}_{kieu}_{m}.jpg" for m in ("truoc", "sau")]
+    ds.append(dict(file=f, so=so, ten=sp["ten"], slug=sp["slug"], loai=loai, w=w, h=h, trang=len(r.pages), sp=sp, r=r, qc=qc, kieu=kieu,
+                   anh=[a for a in anh if a.exists()], ten_in=f"{so}-{ten}_{qc}.pdf"))
 
 # 1) file in
 d1 = OUT / "1-FILE-IN"; d1.mkdir(exist_ok=True)
-for f in SRC.glob("*.pdf"): shutil.copy2(f, d1 / f.name)
+shutil.copy2(SRC / "00-TAT-CA-NHAN-NOBEN.pdf", d1 / "00-TAT-CA-NHAN-NOBEN.pdf")
+for x in ds: shutil.copy2(x["file"], d1 / x["ten_in"])  # tên file kèm quy cách; khổ chốt sau nên không ghi mm
+# 1b) ảnh sản phẩm thật để nhà in nhận biết
+d5 = OUT / "5-ANH-SAN-PHAM-THAT"; d5.mkdir(exist_ok=True)
+for x in ds:
+    for a in x["anh"]: shutil.copy2(a, d5 / f"{x['so']}-{a.name}")
 
 # 2) tờ duyệt mẫu
-def loai_vn(x): return {"chai-1lit": "Nhãn quấn chai 1 lít", "chai-500ml": "Nhãn quấn chai 500 ml", "tui": "Túi (in toàn bộ mặt túi)"}[x["loai"]]
+def loai_vn(x):
+    if x["kieu"] == "bao": return f"Decal dán bao nhôm {x['qc']} (bao hàn nhiệt, quai 3 lỗ)"
+    return {"chai-1lit": "Nhãn quấn chai 1 lít", "chai-500ml": "Nhãn quấn chai 500 ml", "tui": f"Túi {x['qc']} (in toàn bộ mặt túi)"}[x["loai"]]
 out = PdfWriter()
 AW, AH = A4
 LE = 16 * MM  # lề theo thang φ
@@ -56,9 +70,11 @@ for x in ds:
     for i, p in enumerate(x["r"].pages):
         mw, mh = float(p.mediabox.width), float(p.mediabox.height)
         tb = p.trimbox
-        vung_w, vung_h = AW - 2 * LE, AH - 2 * LE - 68 * MM - 42 * MM
+        vung_h = AH - 2 * LE - 68 * MM - 42 * MM
+        cot_a = (AW - 2 * LE) / PHI ** 2 if x["anh"] else 0  # cột ảnh SP thật 38,2%
+        vung_w = AW - 2 * LE - cot_a - (6 * MM if cot_a else 0)
         s = min(1.0, vung_w / mw, vung_h / mh)
-        ox = (AW - mw * s) / 2
+        ox = AW - LE - vung_w + (vung_w - mw * s) / 2
         oy = LE + 42 * MM + (vung_h - mh * s) / 2
         trang = PageObject.create_blank_page(width=AW, height=AH)
         trang.merge_transformed_page(p, Transformation().scale(s).translate(ox, oy))
@@ -70,16 +86,21 @@ for x in ds:
         c.setFillColorRGB(0.08, 0.13, 0.24)
         c.setFont("AB", 26); c.drawString(LE, AH - 40 * MM, f"{x['so']}. {x['ten']}")
         c.setFont("A", 10)
-        dong = [f"{loai_vn(x)} · khổ thành phẩm {x['w']:g} × {x['h']:g} mm · tràn lề 3 mm mỗi cạnh",
+        dong = [f"{loai_vn(x)} · khổ tạm {x['w']:g} × {x['h']:g} mm (KÍCH THƯỚC CHỐT SAU) · tràn lề 3 mm",
                 f"Trang {i + 1}/{x['trang']}" + (" (mặt trước)" if x["trang"] == 2 and i == 0 else " (mặt sau)" if x["trang"] == 2 else "") +
                 f" · tỷ lệ in trên tờ này {s * 100:.0f}%" + (" (thu nhỏ — kích thước thật theo file in)" if s < 0.999 else " (kích thước thật)"),
-                f"File in: 1-FILE-IN/{x['file'].name}",
+                f"File in: 1-FILE-IN/{x['ten_in']}" + (f" · ảnh SP thật: 5-ANH-SAN-PHAM-THAT/" if x["anh"] else ""),
                 f"Mã số: {x['sp']['ma_so']} · TCCS {x['sp']['tccs']} · Quy cách: {x['sp']['quy_cach']}"]
         for k, t in enumerate(dong): c.drawString(LE, AH - (48 + k * 5.2) * MM, t)
         # khung thành phẩm
         c.setStrokeColorRGB(0.85, 0, 0.55); c.setLineWidth(0.4); c.setDash(2, 2)
         c.rect(ox + float(tb.left) * s, oy + float(tb.bottom) * s, float(tb.width) * s, float(tb.height) * s)
         c.setDash()
+        if x["anh"]:  # ảnh sản phẩm thật đã chốt, mặt tương ứng
+            a = x["anh"][min(i, len(x["anh"]) - 1)]; ai = ImageReader(str(a)); iw, ih = ai.getSize(); k = min(cot_a / iw, vung_h / ih)
+            ax, ay = LE, LE + 42 * MM + (vung_h - ih * k) / 2
+            c.drawImage(ai, ax, ay, iw * k, ih * k)
+            c.setFont("AB", 8); c.setFillColorRGB(0.08, 0.13, 0.24); c.drawString(ax, ay - 4 * MM, "Hình sản phẩm thật (để nhận biết)")
         c.setFont("A", 8); c.setFillColorRGB(0.85, 0, 0.55)
         c.drawString(ox, oy - 4 * MM, "Nét đứt hồng = đường xén thành phẩm (không in)")
         # ô ký duyệt
@@ -107,7 +128,7 @@ ws.append([f"BẢNG ĐẶT IN NHÃN – {SX['ten']} · {ngay}"])
 ws.append([f"Liên hệ: {SX['dien_thoai']} · MST {SX['mst']} · {SX['dia_chi']}"])
 ws.append([])
 cot = ["STT", "Sản phẩm", "Mã số", "Loại", "Quy cách", "Khổ thành phẩm (mm)", "Tràn lề (mm)", "Số mặt in", "Kích thước bao bì thật (mm)",
-       "Chất liệu đề xuất", "Gia công đề xuất", "File in", "Số lượng", "Ghi chú"]
+       "Chất liệu đề xuất", "Gia công đề xuất", "File in", "Ảnh SP thật", "Số lượng", "Ghi chú"]
 ws.append(cot)
 for x in ds:
     if x["loai"].startswith("chai"):
@@ -116,13 +137,18 @@ for x in ds:
         cl = "Decal nhựa PP/BOPP trắng (chống nước, chống dầu)"
         gc = "In 4 màu, cán màng bóng/mờ, bế cuộn"
         mat = "1 (nhãn quấn)"
+    elif x["kieu"] == "bao":
+        bb = f"Bao nhôm {x['qc']} có sẵn (chốt sau)"
+        cl = "Decal nhựa PP/BOPP (chống nước, chống dầu)"
+        gc = "In 4 màu, cán màng, bế theo khổ chốt sau"
+        mat = "2 (decal trước + sau)"
     else:
         bb = f"Túi {x['w']:g} × {x['h']:g}"
         cl = "Màng ghép PET/PE (hoặc PET/MPET/PE nếu cần chắn sáng, ẩm)"
         gc = "In ống đồng, ghép màng, làm túi (zip nếu có)"
         mat = "2 (trước + sau)"
-    ws.append([int(x["so"]), x["ten"], x["sp"]["ma_so"], loai_vn(x), x["sp"]["quy_cach"], f"{x['w']:g} × {x['h']:g}", 3, mat, bb, cl, gc,
-               x["file"].name, "", "Ô Số lô / NSX / HSD để trống: in phun sau"])
+    ws.append([int(x["so"]), x["ten"], x["sp"]["ma_so"], loai_vn(x), x["sp"]["quy_cach"], f"{x['w']:g} × {x['h']:g} (tạm, chốt sau)", 3, mat, bb, cl, gc,
+               x["ten_in"], ", ".join(f"{x['so']}-{a.name}" for a in x["anh"]), "", "Ô Số lô / NSX / HSD để trống: in phun sau"])
 ws.append([])
 ws.append(["Chất liệu, gia công là đề xuất — nhà in xác nhận theo máy và báo giá. Điền cột Số lượng trước khi gửi."])
 day = Side(style="thin", color="B0B6C3")
@@ -132,7 +158,7 @@ for row in ws.iter_rows(min_row=4, max_row=4 + len(ds)):
 for c in ws[4]:
     c.font = Font(bold=True, color="FFFFFF"); c.fill = PatternFill("solid", fgColor="14479A")
 ws["A1"].font = Font(bold=True, size=16)
-for i, w in enumerate([6, 20, 12, 22, 12, 16, 9, 12, 20, 34, 34, 42, 11, 30], 1):
+for i, w in enumerate([6, 20, 12, 30, 12, 22, 9, 12, 24, 34, 34, 30, 48, 11, 30], 1):
     ws.column_dimensions[chr(64 + i)].width = w
 ws.freeze_panes = "C5"
 wb.save(OUT / "3-BANG-DAT-IN.xlsx")
@@ -192,6 +218,11 @@ TRONG BỘ NÀY
 2-TO-DUYET-MAU.pdf  Mỗi trang nhãn 1 tờ A4 có ô ký duyệt. In ra, khách hàng và nhà in ký trước khi chạy số lượng.
 3-BANG-DAT-IN.xlsx  Khổ, số mặt in, chất liệu và gia công đề xuất cho từng sản phẩm. Điền cột Số lượng.
 4-KIEM-TRA-FILE.txt Kết quả kiểm tra kỹ thuật từng file (khổ, tràn lề, phông, ảnh).
+5-ANH-SAN-PHAM-THAT/ Hình sản phẩm thật (chai, túi, bao) mặt trước/sau để nhà in dễ nhận biết.
+00-LUOI-XEM-NHANH.jpg Lưới xem nhanh: hình sản phẩm + nhãn.
+
+KÍCH THƯỚC: CHỐT SAU. Khổ trong file là khổ tạm, chưa chạy in. Bên tôi gửi khổ chốt kèm file sửa sau.
+Tên file có quy cách: 1L, 500ml (chai) · 227g, 500g (túi) · 3kg, 5kg (bao nhôm dán decal).
 
 THÔNG SỐ FILE
 - Khổ thành phẩm ghi trong tên file (rộng × cao, mm). Tràn lề 3 mm mỗi cạnh. TrimBox/BleedBox đã đặt trong PDF.
@@ -207,4 +238,15 @@ NHỜ NHÀ IN
 3. Gửi bản in thử màu trước khi in số lượng.
 """
 (OUT / "00-DOC-TRUOC.txt").write_text(doc, encoding="utf-8")
+# 00) lưới xem nhanh: ảnh SP thật + nhãn
+from PIL import Image as PI, ImageDraw as PD, ImageFont as PF
+o = 400; cot = 5; hang = -(-len(ds) // cot); lu = PI.new("RGB", (cot * o, hang * (o + 26)), "white"); dr = PD.Draw(lu)
+try: ft = PF.truetype(_F[1], 16)
+except Exception: ft = PF.load_default()
+for n, x in enumerate(ds):
+    gx, gy = (n % cot) * o, (n // cot) * (o + 26)
+    if x["anh"]:
+        im = PI.open(x["anh"][0]).convert("RGB"); im.thumbnail((o, o)); lu.paste(im, (gx + (o - im.width) // 2, gy))
+    dr.text((gx + 6, gy + o + 4), f"{x['so']} {x['ten']} {x['qc']}", fill=(20, 33, 61), font=ft)
+lu.save(OUT / "00-LUOI-XEM-NHANH.jpg", quality=86)
 print(f"xong: {OUT} | {len(ds)} SP | tờ duyệt {len(out.pages)} trang | file lỗi {loi}")
