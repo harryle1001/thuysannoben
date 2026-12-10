@@ -12,8 +12,7 @@ tex = Image.new('RGBA', (W, H), BAC + (255,))
 d = ImageDraw.Draw(tex)
 # đường zip dưới mép hàn trên + vạch xé
 zy = round(H * 0.115)
-d.rectangle((0, zy, W, zy + round(H * 0.006)), fill=(176, 181, 187, 255))
-d.rectangle((0, zy + round(H * 0.009), W, zy + round(H * 0.011)), fill=(222, 225, 229, 255))
+# không vẽ zip/viền mép (anh dặn 10/12: bao không có viền trên mép)
 # decal: bỏ dải xé trên/dưới của mẫu in, giữ khung nhãn
 a = Image.open(art).convert('RGB')
 aw, ah = a.size

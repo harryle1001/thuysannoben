@@ -75,11 +75,11 @@ function scene() {
     bc.fillStyle = '#808080'; bc.fillRect(0, 0, 1024, 2048);
     const seal = (x, y, w2, h2, vertical) => { for (let k = 0; k < (vertical ? w2 : h2); k += 3) { bc.fillStyle = k % 6 < 3 ? '#9c9c9c' : '#686868'; vertical ? bc.fillRect(x + k, y, 6, h2) : bc.fillRect(x, y + k, w2, 6); } };
     const topH = 2048 * 0.08, botH = 2048 * 0.03, sideW = 1024 * 0.035;
-    seal(0, 0, 1024, topH, true); seal(0, 2048 - botH, 1024, botH, true); seal(0, 0, sideW, 2048, false); seal(1024 - sideW, 0, sideW, 2048, false);
+    if (!CFG.silver) { seal(0, 0, 1024, topH, true); seal(0, 2048 - botH, 1024, botH, true); seal(0, 0, sideW, 2048, false); seal(1024 - sideW, 0, sideW, 2048, false); } // túi bạc: mép trơn, không viền
     if (CFG.silver) { // nếp nhăn màng nhôm: nhiều nếp gãy ngắn, ngẫu nhiên nhưng cố định
       let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
       bc.filter = 'blur(10px)';
-      for (let k = 0; k < 90; k++) { const top = rnd() < 0.6, x = rnd() * 1024, y = top ? rnd() * 520 : rnd() * 2048, L = 80 + rnd() * 260, an = (top ? Math.PI / 2 : 0) + (rnd() - 0.5) * 1.2; bc.strokeStyle = rnd() < 0.5 ? 'rgba(150,150,150,.45)' : 'rgba(105,105,105,.4)'; bc.lineWidth = 8 + rnd() * 16; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
+      for (let k = 0; k < 26; k++) { const top = rnd() < 0.8, x = rnd() * 1024, y = top ? rnd() * 520 : rnd() * 2048, L = 80 + rnd() * 260, an = (top ? Math.PI / 2 : 0) + (rnd() - 0.5) * 1.2; bc.strokeStyle = rnd() < 0.5 ? 'rgba(150,150,150,.45)' : 'rgba(105,105,105,.4)'; bc.lineWidth = 8 + rnd() * 16; bc.beginPath(); bc.moveTo(x, y); bc.lineTo(x + Math.cos(an) * L, y + Math.sin(an) * L); bc.stroke(); }
       bc.filter = 'none';
     }
     const bump = new THREE.CanvasTexture(bcv);
@@ -92,7 +92,7 @@ function scene() {
       for (let i = 0; i < px.length; i += 4) { const m = px[i + 3] >= 253 ? 255 : 0; px[i] = px[i + 1] = px[i + 2] = m; px[i + 3] = 255; } // alpha 255 = màng bạc, 250 = decal giấy (tui_tex.py)
       mx.putImageData(d, 0, 0);
       const mt = new THREE.CanvasTexture(mc);
-      const foil = { ...film, bumpScale: 0.12, roughness: 0.34, clearcoat: 0.25, clearcoatRoughness: 0.35, sheen: 0 };
+      const foil = { ...film, bumpScale: 0.07, roughness: 0.3, clearcoat: 0.25, clearcoatRoughness: 0.35, sheen: 0 };
       g.add(make(1, new THREE.MeshPhysicalMaterial({ map: t, metalness: 0.92, metalnessMap: mt, ...foil, envMapIntensity: 1.15 })));
       g.add(make(-1, new THREE.MeshPhysicalMaterial({ color: 0xdfe2e6, metalness: 0.92, ...foil, envMapIntensity: 1.15 })));
     } else {
@@ -114,7 +114,7 @@ function scene() {
   CFG.items.forEach((it, i) => {
     const { g, D } = pouch(TEX[i], it.w, it.h);
     const cx = -total / 2 + x + it.w / 2; x += it.w + gap;
-    g.position.set(cx, 0.4, 0); g.rotation.y = CFG.shot === 'angle' ? -0.42 : (CFG.silver ? -0.16 : 0);
+    g.position.set(cx, 0.4, 0); g.rotation.y = CFG.shot === 'angle' ? -0.42 : 0;
     s.add(g); placed.push(it);
     const c = new THREE.Mesh(new THREE.PlaneGeometry(it.w * 1.25, D * 3.2), new THREE.MeshBasicMaterial({ map: sh, transparent: true, depthWrite: false }));
     c.rotation.x = -Math.PI / 2; c.position.set(cx, 0.03, 0); if (!CFG.alpha) s.add(c);
