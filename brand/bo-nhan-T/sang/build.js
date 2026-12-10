@@ -147,22 +147,25 @@ function fontFaces() {
 // Viền sọc 3 màu (kế thừa dải sọc đỏ – xanh trên nhãn Noben đang bán), mảnh và tinh hơn.
 const bands = (c, pos) => `<div class="band ${pos}"><i style="background:${c.band[0]}"></i><i style="background:${c.band[1]}"></i><i style="background:${c.band[2]}"></i></div>`;
 
-// Huy hiệu "Vi sinh công nghệ cao" (riêng Noben, 10/12): tổ ong lục giác, 3 trực khuẩn Bacillus xoay theo góc vàng 137,5°, chỉ cho SP có Bacillus.
+// Huy hiệu "Vi sinh công nghệ cao" (anh chốt 10/12): hoa văn tần số vũ trụ (hoa sự sống 7 vòng + 2 vòng sóng cộng hưởng),
+// chữ chạy vòng; đặt góc dưới phải trong khung, ngang dòng khối lượng. Chỉ SP có Bacillus.
 const VI_SINH = (p) => p.thanh_phan.some((t) => /bacillus/i.test(t));
 function badgeViSinh(c0) {
-  const c = { bg: (String(c0.bg).match(/#[0-9a-f]{6}/gi) || ['#1d2a3a']).slice(-2)[0] }; // màu nền nhãn (tông đậm) cho chữ, khuẩn
-  const R = 50, h = R * Math.sqrt(3), hx = (r, cy) => [0, 1, 2, 3, 4, 5].map((i) => { const a = Math.PI / 3 * i; return `${(50 + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`; }).join(' ');
-  const cy = 50, w = 50 / PHI ** 4, L = w * PHI ** 2; // trực khuẩn: dài/rộng = φ²
-  const rod = (x, y, a) => `<rect x="${(x - L / 2).toFixed(2)}" y="${(y - w / 2).toFixed(2)}" width="${L.toFixed(2)}" height="${w.toFixed(2)}" rx="${(w / 2).toFixed(2)}" fill="${c.bg}" transform="rotate(${a} ${x.toFixed(2)} ${y.toFixed(2)})"/>`;
-  // chuỗi 3 trực khuẩn Bacillus so le, nghiêng 1/φ của 45°
-  const g = 45 / PHI, rods = [-1, 0, 1].map((i) => rod(50 + i * L * 0.95, 27 + (i % 2 ? 0 : -w * 0.9) + i * 0, i === 0 ? -g : g)).join('');
+  const ink = (String(c0.bg).match(/#[0-9a-f]{6}/gi) || ['#1d2a3a']).slice(-2)[0]; // tông đậm của nền nhãn
+  const f = (v) => v.toFixed(2), C = 50;
+  const r0 = 50 / PHI ** 3; // vòng hoa sự sống
+  const hoa = [[0, 0], ...[0, 1, 2, 3, 4, 5].map((i) => [r0 * Math.cos(i * Math.PI / 3), r0 * Math.sin(i * Math.PI / 3)])]
+    .map(([x, y]) => `<circle cx="${f(C + x)}" cy="${f(C + y)}" r="${f(r0)}"/>`).join('');
+  const song = (R, a, n) => { const pts = []; for (let i = 0; i <= 360; i += 2) { const t = i * Math.PI / 180, r = R + a * Math.sin(n * t); pts.push(`${f(C + r * Math.cos(t))},${f(C + r * Math.sin(t))}`); } return `<polyline points="${pts.join(' ')}"/>`; };
+  const Rt = 50 / PHI ** 0.45; // vòng chữ
   return `<svg class="vs-badge" viewBox="0 0 100 100" aria-label="Vi sinh công nghệ cao">
-  <polygon points="${hx(R, cy)}" fill="var(--gold)"/>
-  <polygon points="${hx(R - 50 / PHI ** 5, cy)}" fill="none" stroke="${c.bg}" stroke-width="1.4"/>
-  ${rods}
-  <text x="50" y="${(cy + 50 / PHI ** 3.6).toFixed(2)}" text-anchor="middle" font-family="BVP" font-weight="800" font-size="${(50 / PHI ** 2.1).toFixed(2)}" fill="${c.bg}">VI SINH</text>
-  <line x1="${(50 - 50 / PHI ** 1.5).toFixed(2)}" y1="${(cy + 50 / PHI ** 2.6).toFixed(2)}" x2="${(50 + 50 / PHI ** 1.5).toFixed(2)}" y2="${(cy + 50 / PHI ** 2.6).toFixed(2)}" stroke="${c.bg}" stroke-width=".8"/>
-  <text x="50" y="${(cy + 50 / PHI ** 1.75).toFixed(2)}" text-anchor="middle" font-family="BVP" font-weight="700" font-size="${(50 / PHI ** 4.1).toFixed(2)}" letter-spacing="0" fill="${c.bg}">CÔNG NGHỆ CAO</text>
+  <defs><path id="vs-vong" d="M${f(C - Rt)} ${C} a${f(Rt)} ${f(Rt)} 0 1 1 ${f(2 * Rt)} 0 a${f(Rt)} ${f(Rt)} 0 1 1 ${f(-2 * Rt)} 0"/></defs>
+  <circle cx="50" cy="50" r="50" fill="var(--gold)"/>
+  <circle cx="50" cy="50" r="${f(50 - 50 / PHI ** 6)}" fill="none" stroke="${ink}" stroke-width=".8"/>
+  <text font-family="BVP" font-weight="700" font-size="${f(50 / PHI ** 3.1)}" letter-spacing="1.1" fill="${ink}"><textPath href="#vs-vong" startOffset="0" textLength="${f(2 * Math.PI * Rt * 0.985)}" lengthAdjust="spacing">VI SINH ✦ CÔNG NGHỆ CAO ✦</textPath></text>
+  <circle cx="50" cy="50" r="${f(50 / PHI ** 0.95)}" fill="none" stroke="${ink}" stroke-width="1"/>
+  <g fill="none" stroke="${ink}" stroke-width=".9">${song(50 / PHI ** 1.15, 50 / PHI ** 6.5, 13)}${song(50 / PHI ** 1.45, 50 / PHI ** 7, 8)}${hoa}<circle cx="50" cy="50" r="${f(2 * r0)}"/></g>
+  <circle cx="50" cy="50" r="${f(50 / PHI ** 6)}" fill="${ink}"/>
 </svg>`;
 }
 
@@ -174,7 +177,6 @@ function front(p, c) {
   const name = (w.length >= 3 ? esc(w[0]) + '<br>' + esc(w.slice(1).join(' ')) : esc(p.ten)).replace(/\s*-\s*/g, '‑');
   return `<section class="front">
   <div class="frame"></div>
-  ${VI_SINH(p) ? badgeViSinh(c) : ''}
   <div class="top">
     <div class="logo">${LOGO}</div>
     <div class="cert"><span>ISO 9001:2015</span><i class="dot"></i><span class="cr">${CR}VINACERT</span></div>
@@ -186,7 +188,7 @@ function front(p, c) {
   <div class="bottom">
     <div class="foot">
       ${ICONS ? '' : `<div class="use">${esc(CACH[p.cach_dung] || '')}</div>`}
-      <div class="vol"><small>${p.dang === 'chai' ? 'Thể tích thực' : 'Khối lượng tịnh'}</small><b>${esc(p.the_tich)}</b></div>
+      ${VI_SINH(p) ? badgeViSinh(c) : ''}<div class="vol"><small>${p.dang === 'chai' ? 'Thể tích thực' : 'Khối lượng tịnh'}</small><b>${esc(p.the_tich)}</b></div>
     </div>
     <div class="only">Chỉ dùng trong nuôi trồng thủy sản</div>
   </div>
@@ -292,7 +294,7 @@ ${KIEU.startsWith('ghibli') || KIEU === 'chuan' ? `.front::after,.side::after{co
 .front::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 64%,${c.light ? 'rgba(184,146,74,.10)' : 'rgba(255,255,255,.07)'},transparent 70%);pointer-events:none}
 .frame{position:absolute;left:${A(7)}mm;right:${A(7)}mm;top:${BLEED + A(6)}mm;bottom:${BLEED + A(6)}mm;border:.3mm solid var(--gold);outline:.15mm solid var(--gold);outline-offset:-1mm;opacity:.85;pointer-events:none}
 .top{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:1.2mm;margin-top:${A(8)}mm}
-.vs-badge{position:absolute;z-index:3;top:${BLEED + A(6) + A(7)}mm;right:${A(7)}mm;width:${A(4) / PHI ** .5}mm;height:${A(4) / PHI ** .5}mm;filter:drop-shadow(0 .4mm .6mm rgba(0,0,0,.3))}
+.vs-badge{position:absolute;z-index:3;right:${A(6)}mm;bottom:0;width:${A(5) * (FRONT >= 70 ? 1.15 : 1)}mm;height:${A(5) * (FRONT >= 70 ? 1.15 : 1)}mm;filter:drop-shadow(0 .3mm .5mm rgba(0,0,0,.3))}
 .logo{width:${A(5) * 1.15}mm;height:${A(5) * 1.15}mm;filter:drop-shadow(0 .5mm .8mm rgba(0,0,0,.35))}
 .logo svg{width:100%;height:100%}
 .cert{display:flex;align-items:center;gap:1.4mm;font-size:1.62mm;font-weight:600;letter-spacing:.14em;color:var(--sub)}
@@ -364,7 +366,7 @@ ${KIEU === 'chuan' ? `.ic-tem{position:absolute;left:0;right:0;top:${BLEED + H *
 .ic-sao .ic.s1{margin-top:-${A(7)}mm}
 .ic-sao .ic i u{position:absolute;width:.7mm;height:.7mm;border-radius:50%;background:var(--gold);box-shadow:0 0 1mm var(--gold)}
 .ic-sao .ic i u:nth-of-type(1){top:-.6mm;right:.2mm}.ic-sao .ic i u:nth-of-type(2){bottom:.4mm;left:-.8mm;width:.45mm;height:.45mm}.ic-sao .ic i u:nth-of-type(3){top:40%;right:-1.2mm;width:.4mm;height:.4mm}
-.foot{width:100%;display:flex;align-items:flex-end;justify-content:space-between;padding:0 ${A(8)}mm}
+.foot{position:relative;width:100%;display:flex;align-items:flex-end;justify-content:space-between;padding:0 ${A(8)}mm}
 .use{font-size:1.95mm;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:1.1mm 2.2mm;border-radius:1mm;background:var(--gold);color:${c.light ? '#fff' : '#1b130c'}}
 .vol{display:flex;align-items:baseline;gap:1.2mm;line-height:1}
 .vol small{font-size:1.62mm;letter-spacing:.08em;color:var(--sub)}
