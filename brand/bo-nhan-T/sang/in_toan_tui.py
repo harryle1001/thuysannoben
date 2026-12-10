@@ -37,25 +37,25 @@ def median_filter(x, n):
 def uniform_filter1d(x, n):
     p = np.pad(x, n // 2, mode='edge'); return np.convolve(p, np.ones(n) / n, 'valid')[:len(x)]
 le = uniform_filter1d(median_filter(le, 31), 15); ri = uniform_filter1d(median_filter(ri, 31), 15)
+# mép túi thật là đường cong êm: khớp đa thức bậc 2 (bỏ 10% trên/dưới) để viền in không lượn sóng
+ra = np.array(rows, float); n = len(ra); sel = slice(int(n * 0.1), int(n * 0.9))
+le = np.polyval(np.polyfit(ra[sel], le[sel], 2), ra); ri = np.polyval(np.polyfit(ra[sel], ri[sel], 2), ra)
 mk[:] = 0
 for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]): mk[y, int(l) + 3:int(r) - 3] = 255
 mk = np.asarray(Image.fromarray(mk).filter(ImageFilter.GaussianBlur(1.6))).astype(np.float32) / 255
-# hình in: phủ khung túi, thu hẹp nhẹ về đáy theo bụng túi
-art = Image.open(a.art).convert('RGB')
-W, H = x1 - x0, y1 - y0
-art = np.asarray(art.resize((W, H), Image.LANCZOS)).astype(np.float32)
-yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-v = yy / H; sv = 1 - 0.03 * v ** 3
-u = 0.5 + (xx - W / 2) / (W * sv)
-ui = np.clip(u * W, 0, W - 1).astype(int)
-art = art[yy.astype(int), ui]
-# bóng sáng của túi thật nhân lên hình in (mềm nhẹ), giữ ánh kim ở chỗ sáng
-lum = np.asarray(Image.fromarray(can.clip(0, 255).astype(np.uint8)).convert('L').filter(ImageFilter.GaussianBlur(2))).astype(np.float32)
-reg = lum[y0:y1, x0:x1]; m = mk[y0:y1, x0:x1]
-ref = np.percentile(reg[m > 0.5], 70)
-sh = np.clip(reg / ref, 0.35, 1.35)[..., None]
-out = art * sh ** 0.75 + np.clip(sh - 1.08, 0, None) * 110
-sub = can[y0:y1, x0:x1]
-can[y0:y1, x0:x1] = sub * (1 - m[..., None]) + out * m[..., None]
+# hình in bám đúng dáng túi: mỗi hàng trải từ mép trái tới mép phải thật của túi; trên/dưới theo đỉnh/đáy túi
+art = np.asarray(Image.open(a.art).convert('RGB')).astype(np.float32); AH, AW = art.shape[:2]
+r0, r1 = rows[6], rows[-5]
+out = np.zeros_like(can)
+for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]):
+    xs = np.arange(int(l), int(r) + 1)
+    u = (xs - l) / max(1, r - l); v = (y - r0) / (r1 - r0)
+    out[y, xs] = art[min(AH - 1, int(v * AH)), np.clip((u * AW).astype(int), 0, AW - 1)]
+# bóng sáng của túi thật nhân lên hình in: làm mềm cho bớt nhăn (anh dặn 10/12)
+lum = np.asarray(Image.fromarray(can.clip(0, 255).astype(np.uint8)).convert('L').filter(ImageFilter.GaussianBlur(7))).astype(np.float32)
+ref = np.percentile(lum[mk > 0.5], 70)
+sh = np.clip(lum / ref, 0.45, 1.3)[..., None]
+out = out * sh ** 0.55 + np.clip(sh - 1.1, 0, None) * 60
+can = can * (1 - mk[..., None]) + out * mk[..., None]
 Image.fromarray(can.clip(0, 255).astype(np.uint8)).save(a.out, quality=92, optimize=True, progressive=True)
 print(a.out)

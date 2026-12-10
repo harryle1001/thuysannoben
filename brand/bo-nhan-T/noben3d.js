@@ -77,9 +77,9 @@ function scene() {
     // nhãn giấy: dày 0,1 mm, bóng mờ nhẹ
     // NHAN=1.236 (2/φ): phóng nhãn đều 2 chiều, giữ tỉ lệ φ:1, đặt giữa phần thân thẳng của chai
     const LS = CFG.ls, len = (CFG.wrap ? 2 * Math.PI * (R + 0.012) - 0.02 : (CFG.k500 ? 15.94 : 16.18) * LS) / (R + 0.012); // WRAP=1: nhãn đã nối kín chu vi
-    const lg = new THREE.CylinderGeometry(R + 0.012, R + 0.012, (CFG.k500 ? 8 : 10) * LS, 220, 1, true, -len / 2, len);
+    const lg = new THREE.CylinderGeometry(R + 0.012, R + 0.012, CFG.lh || (CFG.k500 ? 8 : 10) * LS, 220, 1, true, -len / 2, len); // NHANH: cao nhãn (cm) khi có viền trắng
     const lbl = new THREE.Mesh(lg, new THREE.MeshPhysicalMaterial({ map: tex(img), roughness: 0.6, clearcoat: 0.1, clearcoatRoughness: 0.5, envMapIntensity: 0.62 }));
-    lbl.position.y = (LS === 1 ? 8.3 : 8.15) * sy; lbl.receiveShadow = true; g.add(lbl);
+    lbl.position.y = (CFG.ly || (LS === 1 ? 8.3 : 8.15)) * sy; lbl.receiveShadow = true; g.add(lbl); // NHANY: tâm nhãn (cm)
     return g;
   }
 
@@ -120,7 +120,7 @@ function scene() {
   await page.evaluate(async (T) => {
     window.TEX = await Promise.all(T.map((src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; })));
   }, data);
-  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', k500: process.env.CHAI500 === '1', zoom: +(process.env.ZOOM || 1), ls: +(process.env.NHAN || 1), wrap: process.env.WRAP === '1', W, H, shot: SHOT })}; return (${scene.toString()})(); })()`);
+  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', k500: process.env.CHAI500 === '1', zoom: +(process.env.ZOOM || 1), ls: +(process.env.NHAN || 1), wrap: process.env.WRAP === '1', ly: +(process.env.NHANY || 0), lh: +(process.env.NHANH || 0), W, H, shot: SHOT })}; return (${scene.toString()})(); })()`);
   fs.writeFileSync(OUT, Buffer.from(url.split(',')[1], 'base64'));
   console.log('saved', OUT, W + '×' + H);
   await browser.close();
