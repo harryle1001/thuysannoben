@@ -414,7 +414,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media (min-width: 800px) { .cert-frames { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-7) var(--space-6); } }
 .cert-frame a { display: block; filter: drop-shadow(0 10px 16px rgba(20, 14, 8, 0.28)); transition: transform var(--dur-2) var(--ease); }
 .cert-frame a:hover { transform: translateY(-6px); }
-.cert-frame img { display: block; width: 100%; height: auto; }
+.cert-frame img { display: block; width: 100%; height: auto; aspect-ratio: 982 / 1282; object-fit: contain; object-position: center bottom; }
 .cert-frame__t { margin: var(--space-3) 0 0; text-align: center; line-height: 1.5; }
 .cert-frame__t strong { display: block; }
 .cert-frame__t span { display: block; font-size: 0.875em; opacity: 0.75; }

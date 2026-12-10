@@ -20,7 +20,7 @@
       <% certFrames.forEach(([k, t, d], i) => { %>
       <li class="cert-frame">
         <a href="/images/cert-khung/<%= k %>.webp" data-lb="/images/cert-khung/<%= k %>.webp" data-caption="<%= t %>">
-          <img src="/images/cert-khung/<%= k %>-480.webp" srcset="/images/cert-khung/<%= k %>-480.webp 480w, /images/cert-khung/<%= k %>.webp 982w" sizes="(max-width: 800px) 46vw, 30vw" width="982" height="1125" alt="Khung chứng nhận <%= t %> của Noben" loading="<%= i < 2 ? 'eager' : 'lazy' %>" decoding="async">
+          <img src="/images/cert-khung/<%= k %>-480.webp" srcset="/images/cert-khung/<%= k %>-480.webp 480w, /images/cert-khung/<%= k %>.webp 982w" sizes="(max-width: 800px) 46vw, 30vw" width="982" height="1282" alt="Khung chứng nhận <%= t %> của Noben" loading="<%= i < 2 ? 'eager' : 'lazy' %>" decoding="async">
         </a>
         <p class="cert-frame__t"><strong><%= t %></strong><span><%= d %></span></p>
       </li>
