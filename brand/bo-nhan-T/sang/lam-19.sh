@@ -10,7 +10,7 @@ tui() { # so TEN slug co
     31) A=$F/flow-tui-31x39-b.png; TB=240,41,481,366; MT=253,94,468,340;;
     18) A=$F/flow-tui-18x26.png; TB=245,52,475,402; MT=258,112,462,373;;
   esac
-  local nh=1; [ $3 = bacpower ] && nh=0.5
+  local nh=0.5  # anh chê còn nhăn (10/12): mọi túi in toàn thân bớt nhăn như BACPOWER
   for m in truoc sau; do n=1; [ $m = sau ] && n=2
     python3 sang/in_toan_tui.py $A $O/tui/$3-$m.png $d/$n-$3-in-toan-tui-mat-$m.jpg --tui $TB --nhan $nh >/dev/null
     python3 sang/dan_decal_anh.py $A $O/tui/$3-$m.png $d/$((n+2))-$3-decal-mat-$m.jpg --tui $TB --mat $MT >/dev/null

@@ -41,7 +41,14 @@ can = can.crop((ox, oy, ox + a.S, oy + a.S))
 mx0, my0, mx1, my1 = [round((v - (L if i % 2 == 0 else Tp)) * k) for i, v in enumerate(M)]
 # decal: bỏ dải xé trên/dưới của file in
 art = Image.open(a.art).convert('RGB'); aw, ah = art.size
-art = art.crop((0, round(ah * 0.095), aw, round(ah * 0.955)))
+# cắt đúng vùng viền màu (bỏ dải xé), rồi bù viền trên/dưới cho bằng viền 2 bên để decal không trông tràn mép (anh góp ý 10/12)
+A = np.asarray(art).astype(int); c0 = A[ah // 2, 8]; dif = lambda v: np.abs(v - c0).sum(-1) > 40
+col = np.where(~dif(A[:, 8]))[0]; y0, y1 = col.min() + 2, col.max() - 1
+sm = int(np.argmax(dif(A[ah // 2, 8:]))) + 8
+xs = sm + 10; inn = np.where(dif(A[y0:y1, xs]))[0]; tm, bm = inn.min(), (y1 - y0) - inn.max()
+A = A[y0:y1]; fill = np.array(c0, np.uint8)
+A = np.concatenate([np.tile(fill, (max(0, sm - tm), aw, 1)), A.astype(np.uint8), np.tile(fill, (max(0, sm - bm), aw, 1))], 0)
+art = Image.fromarray(A.astype(np.uint8)); aw, ah = art.size
 fw, fh = mx1 - mx0, my1 - my0
 # nhãn gần kín mặt túi (anh dặn 10/12): vừa khít vùng mặt, chừa lề 1/φ^6 (~5,6%)
 k2 = (1 - 1 / PHI ** 6) * min(fw / art.width, fh / art.height)
