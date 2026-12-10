@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-10 — NGÀY
+- 20 commit: hotline đổi 0913 489 429 (Zalo/WhatsApp 0934 246 420), bỏ chatbot, link FB/TikTok, llms.txt, tiêu đề SEO, bài VinaCert 6 SP (không SP nào trong HIDDEN), lõi `src/phi.js`, nhãn BACPOWER/PRAWNZYME/PRO ALGA NEW, báo giá men vi sinh. Không sót hotline cũ, không thấy khóa bí mật → web ĐẠT, 0,7 s.
+- CẦN SỬA (nhãn, chưa in): PRO ALGA NEW `brand/bo-nhan-T/nhan/san-pham-son-ha.json` lấy liều/công dụng "như SUPER CUT ALGA"; kho TCCS không có tờ PRO ALGA NEW/02-000889 → cần tờ gốc trước khi in.
+- Báo giá `brand/bao-gia/men-vi-sinh.js:29` THUNG chai 20, gói 30 cố định: chai 500 ml (30/thùng), gói 227 g loại 50 gói chưa tách.
+- Tồn: ảnh bìa tên prazi 2 bài; lệch năm TCCS 2020/2021; KIA C TẠT listing.
+
 ## 2026-12-05 — NGÀY
 - 5 commit chỉ `brand/` (370 file, +163k dòng): ảnh 3D/JPG 18 SP, SVG chỉnh sửa, gói nhà in, banner Shopee/TikTok 12 SP (`brand/san-tmdt/`). Không đụng src/content → web ĐẠT, 0,6 s; không thấy khóa bí mật.
 - CẦN SỬA trước khi đăng sàn: `brand/san-tmdt/listings.json:215` KIA C TẠT vẫn thành phần theo "VITA C TAT NEW" (Thủy Sản Tím, lệch nêu 04/12) + đã có banner `out/shopee/kia-c-tat-1200x1200.jpg`.
