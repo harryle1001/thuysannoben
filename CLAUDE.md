@@ -17,3 +17,7 @@ Từ 20/11/2026, mọi nội dung về sản phẩm (thành phần, công dụng
 - Gói/bao 227 g: 2 loại thùng, 30 gói hoặc 50 gói. Gói/bao 500 g: 30 gói/thùng.
 - Bao 3 kg (EDTA): 10 bao/thùng. Bao 5 kg khoáng: 6 bao/thùng.
 - Giá sỉ thùng = đơn giá thùng × số trong thùng. Quy cách khác chưa có ở đây thì hỏi lại.
+
+# Lõi code φ (khóa cứng 10/12/2026)
+- Hằng số và thang token dùng chung: `src/phi.js` (PHI, SPACE, TYPE, DURATION, BREAKPOINT, SPLIT, RATIO, step, split, xpForLevel). CSS: biến `--phi` và các thang trong `:root` của `public/css/main.css`.
+- Code mới (server, script, ảnh, animation, game) lấy số từ thang này, không viết số tùy tiện. Không ghi chữ nhắc quy tắc lên trang khách.
