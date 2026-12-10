@@ -22,7 +22,15 @@ UP = 4
 big = np.asarray(Image.fromarray(img.astype(np.uint8)).resize((W0 * UP, H0 * UP), Image.LANCZOS)).astype(np.float32)
 x0, x1, y0, y1 = X0 * UP, X1 * UP, Y0 * UP, Y1 * UP
 cx, Rp = (x0 + x1) / 2, (x1 - x0) / 2
-lab = np.asarray(Image.open(a.nhan).convert('RGB')).astype(np.float32); lh_, lw_ = lab.shape[:2]
+lab = np.asarray(Image.open(a.nhan).convert('RGB')).astype(np.float32)
+# nhãn quấn kín chu vi, không hở chỗ trắng (anh dặn 10/12): nối dài nền 2 mép ngoài cho tới khi 2 đầu gặp nhau ở lưng chai
+CV = 2 * np.pi * a.R
+if CV > LW:
+    padp = int(round((CV - LW) / 2 / LW * lab.shape[1])) + 2
+    e = max(2, lab.shape[1] // 100)
+    lab = np.concatenate([np.repeat(lab[:, e:e + 1], padp, 1), lab, np.repeat(lab[:, -e - 1:-e], padp, 1)], 1)
+    LW = CV + 4 * LW / lab.shape[1]
+lh_, lw_ = lab.shape[:2]
 lh = LH / (2 * a.R) * (x1 - x0); ly0 = (y0 + y1) / 2 - lh / 2
 
 

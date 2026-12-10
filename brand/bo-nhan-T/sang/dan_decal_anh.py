@@ -60,6 +60,18 @@ m = m.filter(ImageFilter.GaussianBlur(1))
 shd = Image.new('L', can.size, 0); ImageDraw.Draw(shd).rounded_rectangle((dx, dy + 2, dx + dw, dy + dh + 4), r, fill=70)
 shd = shd.filter(ImageFilter.GaussianBlur(5))
 can = Image.composite(Image.new('RGB', can.size, (60, 64, 70)), can, shd)
-can.paste(Image.fromarray(dec.astype(np.uint8)), (dx, dy), m)
+# uốn decal theo thân túi phồng: thu hẹp dần về đáy, mép dưới võng nhẹ ở giữa
+rgba = np.dstack([dec, np.asarray(m).astype(np.float32)])
+E = round(dh * 0.03); oh = dh + E
+yy, xx = np.mgrid[0:oh, 0:dw].astype(np.float32)
+v = yy / dh
+for _ in range(4):
+    sv = 1 - 0.045 * np.clip(v, 0, 1) ** 2
+    u = 0.5 + (xx - dw / 2) / (dw * sv)
+    v = (yy - 0.022 * dh * (1 - (2 * u - 1) ** 2) * np.clip(v, 0, 1) ** 2) / dh
+ui, vi = np.clip(u * dw, 0, dw - 1).astype(int), np.clip(v * dh, 0, dh - 1).astype(int)
+w = rgba[vi, ui]; w[..., 3] *= ((u >= 0) & (u < 1) & (v >= 0) & (v < 1))
+wi = Image.fromarray(w.clip(0, 255).astype(np.uint8), 'RGBA')
+can.paste(wi.convert('RGB'), (dx, dy), wi.split()[-1])
 can.save(a.out, quality=92, optimize=True, progressive=True)
 print(a.out, 'decal', dw, dh, 'vùng mặt', fw, fh)
