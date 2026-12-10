@@ -22,10 +22,10 @@ if a.zip:  # nội suy dọc từng cột qua dải zip, thêm hạt nhiễu nh�
     for i, y in enumerate(range(z0 - 1, z1 + 2)):
         t = (y - (z0 - 2)) / ((z1 + 2) - (z0 - 2))
         im[y, x0:x1] = top * (1 - t) + bot * t + tex[min(i, len(tex) - 1)] * 0.6
-# bỏ nếp nhăn: làm mịn toàn bộ mặt túi (trong mép), mép mềm (anh dặn 10/12)
-mk = Image.new('L', (W0, H0), 0); ImageDraw.Draw(mk).rectangle((T[0] + 4, T[1] + 4, T[2] - 4, T[3] - 6), fill=255)
-mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(5))).astype(np.float32)[..., None] / 255
-mn = np.asarray(Image.fromarray(im.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(14))).astype(np.float32)
+# giữ nguyên mép hàn, zip, ánh kim; chỉ dịu nếp nhăn lớn trong vùng mặt dưới zip (anh dặn 10/12)
+mk = Image.new('L', (W0, H0), 0); ImageDraw.Draw(mk).rectangle((M[0] + 3, M[1] + 3, M[2] - 3, M[3] - 3), fill=150)
+mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(6))).astype(np.float32)[..., None] / 255
+mn = np.asarray(Image.fromarray(im.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(5))).astype(np.float32)
 im = im * (1 - mk) + mn * mk
 # khung vuông theo φ
 th = T[3] - T[1]; c = th / (1 - 1 / PHI ** 5)  # sản phẩm gần kín khung (~91%)
