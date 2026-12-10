@@ -44,7 +44,7 @@ for f in files:
     sp = SP[ten.lower()]
     r = PdfReader(f)
     qc = re.sub(r"^(Chai|Gói)\s*", "", sp["quy_cach"]).replace(" ", "").replace("lít", "L")  # 1L, 500ml, 227g, 3kg
-    kieu = "chai" if loai.startswith("chai") else ("bao" if qc in ("3kg", "5kg") else "in-toan-tui")
+    kieu = "chai" if loai.startswith("chai") else ("bao" if qc in ("3kg", "5kg") else "decal")  # anh chốt 10/12: túi dán decal, không in toàn thân
     thu = ANH / f"{so}-{ten}_{qc}" / kieu
     anh = [thu / f"{sp['slug']}_{qc}_{kieu}_{m}.jpg" for m in ("truoc", "sau")]
     ds.append(dict(file=f, so=so, ten=sp["ten"], slug=sp["slug"], loai=loai, w=w, h=h, trang=len(r.pages), sp=sp, r=r, qc=qc, kieu=kieu,
@@ -62,7 +62,7 @@ for x in ds:
 # 2) tờ duyệt mẫu
 def loai_vn(x):
     if x["kieu"] == "bao": return f"Decal dán bao nhôm {x['qc']} (bao hàn nhiệt, quai 3 lỗ)"
-    return {"chai-1lit": "Nhãn quấn chai 1 lít", "chai-500ml": "Nhãn quấn chai 500 ml", "tui": f"Túi {x['qc']} (in toàn bộ mặt túi)"}[x["loai"]]
+    return {"chai-1lit": "Nhãn quấn chai 1 lít", "chai-500ml": "Nhãn quấn chai 500 ml", "tui": f"Decal dán túi zip bạc {x['qc']}"}[x["loai"]]
 out = PdfWriter()
 AW, AH = A4
 LE = 16 * MM  # lề theo thang φ
@@ -137,8 +137,8 @@ for x in ds:
         cl = "Decal nhựa PP/BOPP trắng (chống nước, chống dầu)"
         gc = "In 4 màu, cán màng bóng/mờ, bế cuộn"
         mat = "1 (nhãn quấn)"
-    elif x["kieu"] == "bao":
-        bb = f"Bao nhôm {x['qc']} có sẵn (chốt sau)"
+    elif x["kieu"] in ("bao", "decal"):
+        bb = f"{'Bao nhôm quai 3 lỗ' if x['kieu'] == 'bao' else 'Túi zip bạc'} {x['qc']} có sẵn (chốt sau)"
         cl = "Decal nhựa PP/BOPP (chống nước, chống dầu)"
         gc = "In 4 màu, cán màng, bế theo khổ chốt sau"
         mat = "2 (decal trước + sau)"
@@ -222,12 +222,12 @@ TRONG BỘ NÀY
 00-LUOI-XEM-NHANH.jpg Lưới xem nhanh: hình sản phẩm + nhãn.
 
 KÍCH THƯỚC: CHỐT SAU. Khổ trong file là khổ tạm, chưa chạy in. Bên tôi gửi khổ chốt kèm file sửa sau.
-Tên file có quy cách: 1L, 500ml (chai) · 227g, 500g (túi) · 3kg, 5kg (bao nhôm dán decal).
+Tên file có quy cách: 1L, 500ml (chai) · 227g, 500g (túi zip bạc dán decal) · 3kg, 5kg (bao nhôm dán decal).
 
 THÔNG SỐ FILE
 - Khổ thành phẩm ghi trong tên file (rộng × cao, mm). Tràn lề 3 mm mỗi cạnh. TrimBox/BleedBox đã đặt trong PDF.
 - Nhãn chai 1 lít 161,8 × 100 mm (chai Ø{KT['chai']['chai1l'][0]} × {KT['chai']['chai1l'][1]} mm); nhãn chai 500 ml 159,4 × 80 mm (chai Ø{KT['chai']['chai500'][0]} × {KT['chai']['chai500'][1]} mm).
-- Túi 170 × 220 / 180 × 260 / 310 × 390 mm: trang 1 mặt trước, trang 2 mặt sau.
+- Túi/bao: trang 1 decal mặt trước, trang 2 decal mặt sau (khổ trong file là tạm, kích thước chốt sau).
 - Chữ và hình vector, phông đã nhúng; nền vân giấy là ảnh 600 dpi.
 - Màu: RGB. Nhờ nhà in chuyển CMYK theo máy, gửi bản in thử màu (proof) để duyệt.
 - Ô "Số lô / NSX / HSD" để trống: in phun hoặc đóng dấu sau.
