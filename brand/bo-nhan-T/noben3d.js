@@ -54,7 +54,29 @@ function scene() {
   // ---- Chai HDPE 1 lít, đúng dáng chai Noben: thân trụ Ø92, vai cong, cổ có gờ, nắp vặn có gân + vòng chống tháo
   const hdpe = new THREE.MeshPhysicalMaterial({ color: 0xf1f1ee, roughness: 0.5, clearcoat: 0.14, clearcoatRoughness: 0.55, sheen: 0.2, sheenRoughness: 0.8, envMapIntensity: 0.9 });
   const capMat = new THREE.MeshPhysicalMaterial({ color: 0xfbfbfa, roughness: 0.4, clearcoat: 0.25, clearcoatRoughness: 0.4, envMapIntensity: 0.9 });
+  // CHAI500=2: chai HDPE 500 ml dáng thấp mập theo ảnh chai thật anh gửi 10/12 (IMG_4811): Ø81 × cao ~166 mm,
+  // thân trụ, 2 gờ ngang dưới vai, vai tròn ngắn, cổ thẳng, nắp vặn to có khía
+  function bottleNho(img) {
+    const g = new THREE.Group(), R = 4.05;
+    const pts = [[0, 0], [R - 0.7, 0], [R - 0.25, 0.06], [R - 0.05, 0.3], [R, 0.6], [R, 9.1],
+      [R + 0.06, 9.18], [R + 0.06, 9.45], [R - 0.06, 9.55], [R - 0.06, 9.62], [R + 0.04, 9.72], [R + 0.04, 10.0], [R, 10.1]];
+    for (let i = 1; i <= 18; i++) { const t = (i / 18) * Math.PI / 2; pts.push([1.95 + (R - 1.95) * Math.cos(t), 10.1 + 2.7 * Math.sin(t)]); }
+    pts.push([1.95, 13.3], [2.2, 13.38], [2.2, 13.6], [1.95, 13.66], [1.95, 13.8]);
+    const body = new THREE.Mesh(new THREE.LatheGeometry(pts.map(([x, y]) => new THREE.Vector2(x, y)), 192), hdpe);
+    body.castShadow = true; body.receiveShadow = true; g.add(body);
+    const cp = [[0, 2.45], [2.1, 2.45], [2.36, 2.38], [2.47, 2.2], [2.5, 1.9], [2.5, 0.1], [2.44, 0], [1.95, 0]];
+    const cap = new THREE.Mesh(new THREE.LatheGeometry(cp.map(([x, y]) => new THREE.Vector2(x, y)), 128), capMat);
+    cap.position.y = 13.7; cap.castShadow = true; g.add(cap);
+    const ribG = new THREE.BoxGeometry(0.09, 1.7, 0.1);
+    for (let i = 0; i < 72; i++) { const a = (i / 72) * Math.PI * 2; const rb = new THREE.Mesh(ribG, capMat); rb.position.set(Math.sin(a) * 2.52, 13.7 + 1.05, Math.cos(a) * 2.52); rb.rotation.y = a; g.add(rb); }
+    const len = (2 * Math.PI * (R + 0.012) - 0.02) / (R + 0.012);
+    const lg = new THREE.CylinderGeometry(R + 0.012, R + 0.012, CFG.lh || 8.4, 220, 1, true, -len / 2, len);
+    const lbl = new THREE.Mesh(lg, new THREE.MeshPhysicalMaterial({ map: tex(img), roughness: 0.6, clearcoat: 0.1, clearcoatRoughness: 0.5, envMapIntensity: 0.62 }));
+    lbl.position.y = CFG.ly || 4.75; lbl.receiveShadow = true; g.add(lbl);
+    return g;
+  }
   function bottle(img) {
+    if (CFG.nho) return bottleNho(img);
     const g = new THREE.Group();
     // CHAI500=1: chai HDPE 500 ml dáng thon theo ảnh mẫu anh gửi 10/12 (Ø68 × 190 mm), nhãn 159,4 × 80 mm quấn quanh
     const sr = CFG.k500 ? 3.4 / 4.3 : 1, sy = CFG.k500 ? 19 / 23.78 : 1;
@@ -94,14 +116,14 @@ function scene() {
     TEX.forEach((t, i) => { const b = bottle(t); const x = (i - (n - 1) / 2) * gap; b.position.set(x, 0, 0); b.rotation.y = -x * 0.008; s.add(b); contact(x, 0); });
     cam.position.set(0, 15.5, 42 + n * 11.5); cam.lookAt(0, 11.6, 0);
   } else if (CFG.shot === 'sau') { // mặt sau: 2 chai xoay hai bên để thấy 2 phần thông tin của nhãn
-    const k = CFG.k500 ? 0.8 : 1;
+    const k = CFG.nho ? 0.7 : CFG.k500 ? 0.8 : 1;
     // mỗi chai quay đúng tâm một mặt thông tin về phía máy ảnh (trái: thành phần, phải: hướng dẫn), hai chai đứng thẳng, không chồng nhau
-    const RR = CFG.k500 ? 3.4 : 4.3, ang = CFG.ls === 1 ? 1.02 : CFG.wrap ? ((CFG.k500 ? 2.47 + 5.5 : 3.09 + 5) * CFG.ls - RR * 1.1) / (RR + 0.012) : ((CFG.k500 ? 2.47 + 2.75 : 3.09 + 2.5) * CFG.ls) / (RR + 0.012), dx = RR * 1.3;
+    const RR = CFG.nho ? 4.05 : CFG.k500 ? 3.4 : 4.3, ang = CFG.nho ? 5.22 / (RR + 0.012) : CFG.ls === 1 && !CFG.wrap ? 1.02 : CFG.wrap ? ((CFG.k500 ? 2.47 + 5.5 : 3.09 + 5) * CFG.ls - RR * 1.1) / (RR + 0.012) : ((CFG.k500 ? 2.47 + 2.75 : 3.09 + 2.5) * CFG.ls) / (RR + 0.012), dx = RR * 1.3;
     const a = bottle(TEX[0]); a.position.set(-dx, 0, 0); a.rotation.y = ang; s.add(a); contact(-dx, 0);
     const b = bottle(TEX[0]); b.position.set(dx, 0, 0); b.rotation.y = -ang; s.add(b); contact(dx, 0);
     cam.position.set(0, 15.5 * k, 92 * k * CFG.zoom); cam.lookAt(0, 11.4 * k, 0);
   } else {
-    const k = CFG.k500 ? 0.8 : 1;
+    const k = CFG.nho ? 0.7 : CFG.k500 ? 0.8 : 1;
     const a = bottle(TEX[0]); a.rotation.y = 0.0; s.add(a); contact(0, 0);
     cam.position.set(0, 14 * k, 84 * k * CFG.zoom); cam.lookAt(0, 11.6 * k, 0);
   }
@@ -120,7 +142,7 @@ function scene() {
   await page.evaluate(async (T) => {
     window.TEX = await Promise.all(T.map((src) => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; })));
   }, data);
-  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', k500: process.env.CHAI500 === '1', zoom: +(process.env.ZOOM || 1), ls: +(process.env.NHAN || 1), wrap: process.env.WRAP === '1', ly: +(process.env.NHANY || 0), lh: +(process.env.NHANH || 0), W, H, shot: SHOT })}; return (${scene.toString()})(); })()`);
+  const url = await page.evaluate(`(() => { window.CFG = ${JSON.stringify({ alpha: process.env.ALPHA === '1', k500: !!process.env.CHAI500 && process.env.CHAI500 !== '0', nho: process.env.CHAI500 === '2', zoom: +(process.env.ZOOM || 1), ls: +(process.env.NHAN || 1), wrap: process.env.WRAP === '1', ly: +(process.env.NHANY || 0), lh: +(process.env.NHANH || 0), W, H, shot: SHOT })}; return (${scene.toString()})(); })()`);
   fs.writeFileSync(OUT, Buffer.from(url.split(',')[1], 'base64'));
   console.log('saved', OUT, W + '×' + H);
   await browser.close();
