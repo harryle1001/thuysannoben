@@ -1,0 +1,59 @@
+"""Dán decal nhãn lên ẢNH THẬT túi trơn (ảnh Flow), theo φ.
+  python3 sang/dan_decal_anh.py anh_tui.png art.png out.jpg --tui x0,y0,x1,y1 --mat x0,y0,x1,y1 [--zip y0,y1]
+--tui: khung túi trên ảnh gốc; --mat: vùng mặt phẳng dưới zip, trong mép hàn; --zip: dải zip cần xóa.
+Decal chiếm 1/φ diện tích vùng mặt, đặt giữa; khung vuông 2000 px, túi cao 1/√φ khung, trên:dưới = 1:φ.
+Bóng sáng + nếp nhăn của túi được nhân lên decal để decal ăn vào màng nhôm.
+"""
+import sys, argparse
+import numpy as np
+from PIL import Image, ImageFilter, ImageDraw
+PHI = 1.61803
+ap = argparse.ArgumentParser(); ap.add_argument('anh'); ap.add_argument('art'); ap.add_argument('out')
+ap.add_argument('--tui'); ap.add_argument('--mat'); ap.add_argument('--zip', default=''); ap.add_argument('--S', type=int, default=2000)
+a = ap.parse_args()
+T = [int(v) for v in a.tui.split(',')]; M = [int(v) for v in a.mat.split(',')]
+im = np.asarray(Image.open(a.anh).convert('RGB')).astype(np.float32)
+H0, W0, _ = im.shape
+if a.zip:  # nội suy dọc từng cột qua dải zip, thêm hạt nhiễu nhẹ lấy từ vùng dưới
+    z0, z1 = [int(v) for v in a.zip.split(',')]
+    x0, x1 = T[0] + 2, T[2] - 2
+    top, bot = im[z0 - 2, x0:x1], im[z1 + 2, x0:x1]
+    tex = im[z1 + 4:z1 + 4 + (z1 - z0), x0:x1] - im[z1 + 4:z1 + 4 + (z1 - z0), x0:x1].mean(0)
+    for i, y in enumerate(range(z0 - 1, z1 + 2)):
+        t = (y - (z0 - 2)) / ((z1 + 2) - (z0 - 2))
+        im[y, x0:x1] = top * (1 - t) + bot * t + tex[min(i, len(tex) - 1)] * 0.6
+# khung vuông theo φ
+th = T[3] - T[1]; c = th * PHI ** 0.5
+L = (T[0] + T[2]) / 2 - c / 2; Tp = T[1] - (c - th) / (1 + PHI)
+pad = 200
+big = np.pad(im, ((pad, pad), (pad, pad), (0, 0)), mode='edge')
+src = Image.fromarray(big.clip(0, 255).astype(np.uint8))
+k = a.S / c
+can = src.resize((round(src.width * k), round(src.height * k)), Image.LANCZOS)
+ox, oy = round((L + pad) * k), round((Tp + pad) * k)
+can = can.crop((ox, oy, ox + a.S, oy + a.S))
+mx0, my0, mx1, my1 = [round((v - (L if i % 2 == 0 else Tp)) * k) for i, v in enumerate(M)]
+# decal: bỏ dải xé trên/dưới của file in
+art = Image.open(a.art).convert('RGB'); aw, ah = art.size
+art = art.crop((0, round(ah * 0.095), aw, round(ah * 0.955)))
+fw, fh = mx1 - mx0, my1 - my0
+dw = round((fw * fh / PHI * art.width / art.height) ** 0.5); dh = round(dw * art.height / art.width)
+if dw > fw * 0.92: dw = round(fw * 0.92); dh = round(dw * art.height / art.width)
+dx, dy = mx0 + (fw - dw) // 2, my0 + (fh - dh) // 2
+dec = np.asarray(art.resize((dw, dh), Image.LANCZOS)).astype(np.float32)
+# bóng sáng của túi dưới vùng decal: độ sáng tương đối, làm mềm
+reg = np.asarray(can.crop((dx, dy, dx + dw, dy + dh)).convert('L').filter(ImageFilter.GaussianBlur(3))).astype(np.float32)
+sh = reg / reg.mean()
+dec = dec * (sh[..., None] ** 0.7)
+hi = np.clip(sh - 1.08, 0, None)[..., None] * 90  # ánh kim chỗ sáng nhất
+dec = np.clip(dec + hi, 0, 255)
+r = round(dw * 0.025)
+m = Image.new('L', (dw, dh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, dw - 1, dh - 1), r, fill=255)
+m = m.filter(ImageFilter.GaussianBlur(1))
+# bóng mép decal rất nhẹ
+shd = Image.new('L', can.size, 0); ImageDraw.Draw(shd).rounded_rectangle((dx, dy + 2, dx + dw, dy + dh + 4), r, fill=70)
+shd = shd.filter(ImageFilter.GaussianBlur(5))
+can = Image.composite(Image.new('RGB', can.size, (60, 64, 70)), can, shd)
+can.paste(Image.fromarray(dec.astype(np.uint8)), (dx, dy), m)
+can.save(a.out, quality=92, optimize=True, progressive=True)
+print(a.out, 'decal', dw, dh, 'vùng mặt', fw, fh)
