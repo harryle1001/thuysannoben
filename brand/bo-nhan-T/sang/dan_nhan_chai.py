@@ -80,7 +80,7 @@ for y in range(bx[1], bx[3] + 1):  # mỗi hàng: tô kín giữa mép trái và
     xs = np.where(d[y, bx[0] - 2 * UP:bx[2] + 2 * UP] > 3)[0]
     if len(xs) > 1: mm[y, bx[0] - 2 * UP + xs[0]:bx[0] - 2 * UP + xs[-1] + 1] = 255
 m = np.asarray(Image.fromarray(mm).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.5))).astype(np.float32)[..., None] / 255
-lech = (FR / 2 + SD / 2)
+lech = (FR / 2 + SD) - a.R * 1.1  # xoay thêm: mép ngoài mặt thông tin nằm sát mép chai (anh dặn 10/12)
 gap = int((x1 - x0) * 1.3 / 2)
 sau = bg.copy()
 # bóng đổ mềm dưới mỗi chai

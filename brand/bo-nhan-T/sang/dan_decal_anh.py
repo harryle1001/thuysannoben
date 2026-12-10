@@ -9,12 +9,12 @@ import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 PHI = 1.61803
 ap = argparse.ArgumentParser(); ap.add_argument('anh'); ap.add_argument('art'); ap.add_argument('out')
-ap.add_argument('--tui'); ap.add_argument('--mat'); ap.add_argument('--zip', default=''); ap.add_argument('--S', type=int, default=2000)
+ap.add_argument('--tui'); ap.add_argument('--mat'); ap.add_argument('--zip', default=''); ap.add_argument('--xoa-zip', action='store_true'); ap.add_argument('--S', type=int, default=2000)
 a = ap.parse_args()
 T = [int(v) for v in a.tui.split(',')]; M = [int(v) for v in a.mat.split(',')]
 im = np.asarray(Image.open(a.anh).convert('RGB')).astype(np.float32)
 H0, W0, _ = im.shape
-if a.zip:  # nội suy dọc từng cột qua dải zip, thêm hạt nhiễu nhẹ lấy từ vùng dưới
+if a.zip and a.xoa_zip:  # nội suy dọc từng cột qua dải zip, thêm hạt nhiễu nhẹ lấy từ vùng dưới
     z0, z1 = [int(v) for v in a.zip.split(',')]
     x0, x1 = T[0] + 2, T[2] - 2
     top, bot = im[z0 - 2, x0:x1], im[z1 + 2, x0:x1]
@@ -23,9 +23,12 @@ if a.zip:  # nội suy dọc từng cột qua dải zip, thêm hạt nhiễu nh�
         t = (y - (z0 - 2)) / ((z1 + 2) - (z0 - 2))
         im[y, x0:x1] = top * (1 - t) + bot * t + tex[min(i, len(tex) - 1)] * 0.6
 # giữ nguyên mép hàn, zip, ánh kim; chỉ dịu nếp nhăn lớn trong vùng mặt dưới zip (anh dặn 10/12)
-mk = Image.new('L', (W0, H0), 0); ImageDraw.Draw(mk).rectangle((M[0] + 3, M[1] + 3, M[2] - 3, M[3] - 3), fill=150)
-mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(6))).astype(np.float32)[..., None] / 255
-mn = np.asarray(Image.fromarray(im.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(5))).astype(np.float32)
+# anh khoanh 10/12: làm mịn hẳn nếp nhăn ở mặt túi (dưới zip, 2 cạnh, đáy) và dải trên zip; giữ zip + mép hàn
+mk = Image.new('L', (W0, H0), 0); dr = ImageDraw.Draw(mk)
+dr.rectangle((M[0], M[1] + 2, M[2], T[3] - 4), fill=255)
+if a.zip: z0, z1 = [int(v) for v in a.zip.split(',')]; dr.rectangle((M[0], T[1] + 6, M[2], z0 - 3), fill=255)
+mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(3))).astype(np.float32)[..., None] / 255
+mn = np.asarray(Image.fromarray(im.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(11))).astype(np.float32)
 im = im * (1 - mk) + mn * mk
 # khung vuông theo φ
 th = T[3] - T[1]; c = th / (1 - 1 / PHI ** 5)  # sản phẩm gần kín khung (~91%)
