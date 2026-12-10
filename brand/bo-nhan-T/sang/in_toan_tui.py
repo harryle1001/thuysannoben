@@ -41,10 +41,17 @@ le = uniform_filter1d(median_filter(le, 31), 15); ri = uniform_filter1d(median_f
 ra = np.array(rows, float); n = len(ra); sel = slice(int(n * 0.1), int(n * 0.9))
 le = np.polyval(np.polyfit(ra[sel], le[sel], 2), ra); ri = np.polyval(np.polyfit(ra[sel], ri[sel], 2), ra)
 mk[:] = 0
-for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]): mk[y, int(l) + 3:int(r) - 3] = 255
+# bo tròn 4 góc túi (anh dặn 10/12): bán kính ~ 1/φ^5 bề rộng túi
+R0 = (ri.mean() - le.mean()) / PHI ** 5; t0, t1 = rows[6], rows[-5]
+for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]):
+    dy = min(y - t0, t1 - y)
+    ins = R0 - np.sqrt(max(0, R0 ** 2 - (R0 - dy) ** 2)) if dy < R0 else 0
+    mk[y, int(l + 3 + ins):int(r - 3 - ins)] = 255
 mk = np.asarray(Image.fromarray(mk).filter(ImageFilter.GaussianBlur(1.6))).astype(np.float32) / 255
 # hình in bám đúng dáng túi: mỗi hàng trải từ mép trái tới mép phải thật của túi; trên/dưới theo đỉnh/đáy túi
-art = np.asarray(Image.open(a.art).convert('RGB')).astype(np.float32); AH, AW = art.shape[:2]
+art = np.asarray(Image.open(a.art).convert('RGB')).astype(np.float32)
+art = art[:int(art.shape[0] * 0.963)]  # bỏ dải màu đậm ở đáy file in (anh dặn 10/12)
+AH, AW = art.shape[:2]
 r0, r1 = rows[6], rows[-5]
 out = np.zeros_like(can)
 for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]):
