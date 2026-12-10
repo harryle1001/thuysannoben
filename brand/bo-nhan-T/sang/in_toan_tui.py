@@ -7,7 +7,7 @@ import numpy as np
 from PIL import Image, ImageFilter
 PHI = 1.61803
 ap = argparse.ArgumentParser(); ap.add_argument('anh'); ap.add_argument('art'); ap.add_argument('out')
-ap.add_argument('--tui'); ap.add_argument('--S', type=int, default=2000)
+ap.add_argument('--tui'); ap.add_argument('--nhan', type=float, default=1); ap.add_argument('--S', type=int, default=2000)
 a = ap.parse_args()
 T = [int(v) for v in a.tui.split(',')]
 src = Image.open(a.anh).convert('RGB')
@@ -41,10 +41,10 @@ le = uniform_filter1d(median_filter(le, 31), 15); ri = uniform_filter1d(median_f
 ra = np.array(rows, float); n = len(ra); sel = slice(int(n * 0.1), int(n * 0.9))
 le = np.polyval(np.polyfit(ra[sel], le[sel], 2), ra); ri = np.polyval(np.polyfit(ra[sel], ri[sel], 2), ra)
 mk[:] = 0
-# bo tròn 4 góc túi (anh dặn 10/12): bán kính ~ 1/φ^5 bề rộng túi
-R0 = (ri.mean() - le.mean()) / PHI ** 5; t0, t1 = rows[6], rows[-5]
+# bo góc túi
+R0 = (ri.mean() - le.mean()) / PHI ** 7; t0, t1 = rows[6], rows[-5]  # chỉ bo nhẹ 2 góc trên (anh chốt 10/12)
 for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]):
-    dy = min(y - t0, t1 - y)
+    dy = y - t0
     ins = R0 - np.sqrt(max(0, R0 ** 2 - (R0 - dy) ** 2)) if dy < R0 else 0
     mk[y, int(l + 3 + ins):int(r - 3 - ins)] = 255
 mk = np.asarray(Image.fromarray(mk).filter(ImageFilter.GaussianBlur(1.6))).astype(np.float32) / 255
@@ -59,13 +59,12 @@ for y, l, r in zip(rows[6:-4], le[6:-4], ri[6:-4]):
     u = (xs - l) / max(1, r - l); v = (y - r0) / (r1 - r0)
     out[y, xs] = art[min(AH - 1, int(v * AH)), np.clip((u * AW).astype(int), 0, AW - 1)]
 # bóng sáng của túi thật nhân lên hình in: làm mềm cho bớt nhăn (anh dặn 10/12)
-# bề mặt gần phẳng (anh dặn 10/12 "vẫn nhăn"): chỉ giữ ánh sáng chung rất mềm + mép phồng nhẹ
-lum = np.asarray(Image.fromarray(can.clip(0, 255).astype(np.uint8)).convert('L').filter(ImageFilter.GaussianBlur(60))).astype(np.float32)
+# bóng sáng + nếp nhăn tự nhiên của túi thật (anh chốt 10/12: phẳng quá thì giả). --nhan: 1 = như ảnh, 0.5 = bớt nhăn
+NB = 7 + (1 - a.nhan) * 10
+lum = np.asarray(Image.fromarray(can.clip(0, 255).astype(np.uint8)).convert('L').filter(ImageFilter.GaussianBlur(NB))).astype(np.float32)
 ref = np.percentile(lum[mk > 0.5], 70)
-sh = np.clip(lum / ref, 0.6, 1.2) ** 0.4
-eg = np.asarray(Image.fromarray((mk * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(26))).astype(np.float32) / 255
-sh = (sh * (0.8 + 0.2 * eg))[..., None]
-out = out * sh
+sh = np.clip(lum / ref, 0.45, 1.3)[..., None]
+out = out * sh ** (0.55 * (0.5 + a.nhan / 2)) + np.clip(sh - 1.1, 0, None) * 60 * a.nhan
 can = can * (1 - mk[..., None]) + out * mk[..., None]
 Image.fromarray(can.clip(0, 255).astype(np.uint8)).save(a.out, quality=92, optimize=True, progressive=True)
 print(a.out)
