@@ -26,7 +26,7 @@ lab = np.asarray(Image.open(a.nhan).convert('RGB')).astype(np.float32); lh_, lw_
 lh = LH / (2 * a.R) * (x1 - x0); ly0 = (y0 + y1) / 2 - lh / 2
 
 
-def quan(base, lech):
+def quan(base, lech, chi=None):
     out = base.copy()
     lum = base.mean(2)
     for xi in range(int(cx - Rp) + 1, int(cx + Rp)):
@@ -36,6 +36,7 @@ def quan(base, lech):
         s = a.R * th + lech                        # mm theo chu vi, 0 = tâm mặt trước
         u = (s + LW / 2) / LW
         if not 0 <= u < 1: continue
+        if chi is not None and not chi[0] <= s <= chi[1]: continue
         col = lab[:, min(lw_ - 1, int(u * lw_))]
         bow = 0.012 * lh * np.cos(th)              # mép nhãn cong nhẹ theo góc nhìn
         ys = np.arange(int(ly0 - 4), int(ly0 + lh + 8))
@@ -62,20 +63,28 @@ def khung(arr, box, out):
 bx = [v * UP for v in B]
 khung(quan(big, 0), bx, a.tr)
 # mặt sau: xóa chai khỏi nền (nội suy ngang), dán 2 chai cạnh nhau
-lx, rx = bx[0] - 8 * UP, bx[2] + 30 * UP
+lx, rx = bx[0] - 14 * UP, bx[2] + 40 * UP
 bg = big.copy(); t = np.linspace(0, 1, rx - lx)[None, :, None]
 bg[:, lx:rx] = big[:, lx - 1:lx] * (1 - t) + big[:, rx:rx + 1] * t
 d = np.abs(big - bg).max(2)
 mm = np.zeros(d.shape, np.uint8)
 for y in range(bx[1], bx[3] + 1):  # mỗi hàng: tô kín giữa mép trái và mép phải của chai
-    xs = np.where(d[y, bx[0]:bx[2]] > 5)[0]
-    if len(xs) > 1: mm[y, bx[0] + xs[0]:bx[0] + xs[-1] + 1] = 255
-m = np.asarray(Image.fromarray(mm).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(2))).astype(np.float32)[..., None] / 255
+    xs = np.where(d[y, bx[0] - 2 * UP:bx[2] + 2 * UP] > 3)[0]
+    if len(xs) > 1: mm[y, bx[0] - 2 * UP + xs[0]:bx[0] - 2 * UP + xs[-1] + 1] = 255
+m = np.asarray(Image.fromarray(mm).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.5))).astype(np.float32)[..., None] / 255
 lech = (FR / 2 + SD / 2)
 gap = int((x1 - x0) * 1.3 / 2)
 sau = bg.copy()
-for dx, le in ((-gap, -lech), (gap, lech)):
-    q = quan(big, le)
+# bóng đổ mềm dưới mỗi chai
+from PIL import ImageDraw
+for dx in (-gap, gap):
+    o = Image.new('L', (big.shape[1], big.shape[0]), 0)
+    ImageDraw.Draw(o).ellipse((x0 + dx - Rp * 0.1, bx[3] - 10 * UP, x1 + dx + Rp * 0.5, bx[3] + 6 * UP), fill=90)
+    o = np.asarray(o.filter(ImageFilter.GaussianBlur(8 * UP))).astype(np.float32)[..., None] / 255
+    sau = sau * (1 - o * 0.5)
+# mỗi chai quay đúng tâm 1 mặt thông tin vào giữa, chỉ hiện trọn mặt đó (không lộ mép mặt trước)
+for dx, le, chi in ((-gap, -lech, (-FR / 2 - SD, -FR / 2)), (gap, lech, (FR / 2, FR / 2 + SD))):
+    q = quan(big, le, chi)
     sau = sau * (1 - np.roll(m, dx, 1)) + np.roll(q, dx, 1) * np.roll(m, dx, 1)
 khung(sau, [bx[0] - gap, bx[1], bx[2] + gap, bx[3]], a.sa)
 print('ok', a.tr, a.sa)
