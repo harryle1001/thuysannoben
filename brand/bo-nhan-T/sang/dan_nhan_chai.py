@@ -82,9 +82,9 @@ for dx in (-gap, gap):
     ImageDraw.Draw(o).ellipse((x0 + dx - Rp * 0.1, bx[3] - 10 * UP, x1 + dx + Rp * 0.5, bx[3] + 6 * UP), fill=90)
     o = np.asarray(o.filter(ImageFilter.GaussianBlur(8 * UP))).astype(np.float32)[..., None] / 255
     sau = sau * (1 - o * 0.5)
-# mỗi chai quay đúng tâm 1 mặt thông tin vào giữa, chỉ hiện trọn mặt đó (không lộ mép mặt trước)
+# mỗi chai quay đúng tâm 1 mặt thông tin vào giữa
 for dx, le, chi in ((-gap, -lech, (-FR / 2 - SD, -FR / 2)), (gap, lech, (FR / 2, FR / 2 + SD))):
-    q = quan(big, le, chi)
+    q = quan(big, le)  # nhãn quấn trọn: mép thấy phần mặt trước cong theo thân (anh dặn 10/12)
     sau = sau * (1 - np.roll(m, dx, 1)) + np.roll(q, dx, 1) * np.roll(m, dx, 1)
 khung(sau, [bx[0] - gap, bx[1], bx[2] + gap, bx[3]], a.sa)
 print('ok', a.tr, a.sa)
