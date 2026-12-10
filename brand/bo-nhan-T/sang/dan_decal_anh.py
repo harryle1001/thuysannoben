@@ -23,12 +23,10 @@ if a.zip and a.xoa_zip:  # nội suy dọc từng cột qua dải zip, thêm h�
         t = (y - (z0 - 2)) / ((z1 + 2) - (z0 - 2))
         im[y, x0:x1] = top * (1 - t) + bot * t + tex[min(i, len(tex) - 1)] * 0.6
 # giữ nguyên mép hàn, zip, ánh kim; chỉ dịu nếp nhăn lớn trong vùng mặt dưới zip (anh dặn 10/12)
-# anh khoanh 10/12: làm mịn hẳn nếp nhăn ở mặt túi (dưới zip, 2 cạnh, đáy) và dải trên zip; giữ zip + mép hàn
-mk = Image.new('L', (W0, H0), 0); dr = ImageDraw.Draw(mk)
-dr.rectangle((M[0], M[1] + 2, M[2], T[3] - 4), fill=255)
-if a.zip: z0, z1 = [int(v) for v in a.zip.split(',')]; dr.rectangle((M[0], T[1] + 6, M[2], z0 - 3), fill=255)
-mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(3))).astype(np.float32)[..., None] / 255
-mn = np.asarray(Image.fromarray(im.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(11))).astype(np.float32)
+# giữ nguyên mép hàn, zip, ánh kim; chỉ dịu nhẹ nếp nhăn trong vùng mặt (anh chốt bản này 10/12, làm mịn hơn thì nhìn giả)
+mk = Image.new('L', (W0, H0), 0); ImageDraw.Draw(mk).rectangle((M[0] + 3, M[1] + 3, M[2] - 3, M[3] - 3), fill=150)
+mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(6))).astype(np.float32)[..., None] / 255
+mn = np.asarray(Image.fromarray(im.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(5))).astype(np.float32)
 im = im * (1 - mk) + mn * mk
 # khung vuông theo φ
 th = T[3] - T[1]; c = th / (1 - 1 / PHI ** 5)  # sản phẩm gần kín khung (~91%)
