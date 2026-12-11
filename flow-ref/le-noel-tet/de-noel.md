@@ -1,0 +1,17 @@
+# Nền Noel — banner Shopee Noben (4 kiểu, cùng concept)
+
+Chung: Nano Banana Pro, 16:9 (cắt về 2:1 khi dựng banner). Không chữ, không sản phẩm. Bục trái chiếm ~61,8% ngang, tâm bục ở đường 0,382; nửa phải 38,2% sáng, trống, mịn để đặt chữ. Trên/dưới chừa 5% (cắt 2:1).
+
+## PROMPT LÕI (Claude viết)
+
+### N1 — Tuyết cổ điển
+Luxury studio product photography background, wide 16:9 landscape. On the left side, a round white cylindrical podium covered in fresh soft snow, its center placed one third from the left edge, top surface empty and flat, ready for a product. Behind it, a softly blurred decorated Christmas tree with warm fairy lights. Scattered glossy red and gold Christmas baubles and a few pine sprigs at the base of the podium. Warm golden bokeh in the background. The right third of the image is a clean, bright, softly lit cream-white empty space with a gentle gradient, nothing in it, perfect for text. Real photograph, shallow depth of field, 85mm lens, soft key light from upper left, elegant, premium, calm. No text, no letters, no logos, no products, no people. Keep the top and bottom edges simple.
+
+### N2 — Nhung xanh rừng thông
+Luxury studio product photography background, wide 16:9 landscape. On the left side, a round deep emerald green velvet podium with a thin polished gold rim, center placed one third from the left edge, top surface empty and flat. Fresh pine branches with red holly berries and small gold ornaments arranged low around its base, slightly out of focus in the foreground corner. Background: dark warm room with blurred candle and fireplace glow, round warm bokeh. The right third fades into a smooth, bright warm-ivory empty area with soft light, nothing in it, ideal for text. Real photograph, 85mm, shallow depth of field, rich but restrained, premium editorial look. No text, no letters, no logos, no products, no people. Keep the top and bottom edges simple.
+
+### N3 — Đá cẩm thạch mùa đông Bắc Âu
+Luxury studio product photography background, wide 16:9 landscape. On the left side, a round white Carrara marble podium standing on a light dusting of snow, center placed one third from the left edge, top surface empty and flat. Behind it, frosted pine branches and a blurred tall window with soft winter daylight. Accents of silver and deep red baubles and a red velvet ribbon near the base. Cool icy-blue and white palette with small warm golden highlights and gentle bokeh. The right third is a clean, airy, bright pale-blue-white empty space with a smooth gradient, nothing in it, for text. Real photograph, 85mm, soft diffused light, minimal and elegant, premium. No text, no letters, no logos, no products, no people. Keep the top and bottom edges simple.
+
+### N4 — Hộp quà đỏ vàng sâm panh
+Luxury studio product photography background, wide 16:9 landscape. On the left side, a round glossy cranberry-red lacquer podium with a gold base ring, center placed one third from the left edge, top surface empty and flat. Behind and beside it, two or three elegant gift boxes wrapped in matte red and champagne paper with satin gold ribbons, softly blurred, plus a string of warm fairy lights forming dreamy bokeh. Champagne-gold background. The right third is a clean, bright, smooth champagne-cream empty area with soft light, nothing in it, ideal for text. Real photograph, 85mm, shallow depth of field, festive yet refined, premium. No text, no letters, no logos, no products, no people. Keep the top and bottom edges simple.
