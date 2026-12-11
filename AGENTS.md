@@ -1,0 +1,23 @@
+# Quy tắc công ty: Tỷ lệ vàng φ = 1.61803
+Áp dụng φ cho MỌI việc (web, game, thiết kế, nội dung, bố cục, số liệu):
+- Typography: cỡ chữ theo thang φ (vd 10 → 16 → 26 → 42 → 68px); line-height ≈ 1.618.
+- Spacing: thang khoảng cách φ (vd 6, 10, 16, 26, 42, 68, 110px).
+- Layout: chia cột/vùng 61.8% / 38.2%; khung hình tỷ lệ 1.618:1.
+- Màu/độ nhấn: phân bổ diện tích chính/phụ 61.8/38.2.
+- Animation: thời lượng theo bậc φ (vd 162ms, 262ms, 424ms); easing tự nhiên.
+- Game: kích thước UI, tỉ lệ màn chơi, đường cong độ khó/XP nhân φ mỗi cấp.
+- Nội dung: cấu trúc ý chính ~61.8%, phần phụ ~38.2%.
+Khai báo biến --phi: 1.61803 trong CSS/code để dùng thống nhất.
+
+# Quy tắc nội dung sản phẩm: theo hồ sơ TCCS
+Từ 20/11/2026, mọi nội dung về sản phẩm (thành phần, công dụng, liều dùng, hạn dùng, quy cách, mã số tiếp nhận) trên nhãn, web và tài liệu phải lấy đúng theo hồ sơ TCCS của công ty (kho `harryle1001/CONG-TY-NOBEN`, thư mục `TCCS- XỬ LÝ MÔI TRƯỜNG (62SP)`, `38 TCCS-TA tccs`, `TCCS-7-SAN-PHAM-MOI`). Khi hồ sơ TCCS khác với danh mục, web hay nhãn cũ thì theo TCCS và báo lại chỗ lệch. Sản phẩm chưa có hồ sơ TCCS thì không tự điền, hỏi lại.
+
+# Quy cách thùng (anh chốt 09/12/2026, áp dụng cho Noben và Thủy Sản Tím)
+- Chai 1 lít: 20 chai/thùng. Chai 500 ml: 30 chai/thùng.
+- Gói/bao 227 g: 2 loại thùng, 30 gói hoặc 50 gói. Gói/bao 500 g: 30 gói/thùng.
+- Bao 3 kg (EDTA): 10 bao/thùng. Bao 5 kg khoáng: 6 bao/thùng.
+- Giá sỉ thùng = đơn giá thùng × số trong thùng. Quy cách khác chưa có ở đây thì hỏi lại.
+
+# Lõi code φ (khóa cứng 10/12/2026)
+- Hằng số và thang token dùng chung: `src/phi.js` (PHI, SPACE, TYPE, DURATION, BREAKPOINT, SPLIT, RATIO, step, split, xpForLevel). CSS: biến `--phi` và các thang trong `:root` của `public/css/main.css`.
+- Code mới (server, script, ảnh, animation, game) lấy số từ thang này, không viết số tùy tiện. Không ghi chữ nhắc quy tắc lên trang khách.

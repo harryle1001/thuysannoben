@@ -2,6 +2,11 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-11 — NGÀY
+- 9 commit: trang /chung-nhan thêm 6 khung giấy gốc (ISO, 3 hợp quy, thử nghiệm HEPATOL-V/G7 — không SP nào trong HIDDEN); còn lại chỉ `brand/` (nhãn vi sinh "1 x 10⁹ cfu/kg", bỏ chữ Zalo, huy hiệu vi sinh, bộ nhà in, ảnh Shopee). Web ĐẠT, 1,3 s, không thấy khóa bí mật.
+- CẦN SỬA (nhãn, trước in): huy hiệu "VI SINH ✦ CÔNG NGHỆ CAO" (`brand/bo-nhan-T/sang/build.js`, commit 4354514/e36fd97) — "công nghệ cao" là cụm từ có chứng nhận theo luật; không có trong TCCS → đổi chữ (vd "Vi sinh Bacillus").
+- Tồn: PRO ALGA NEW chưa có tờ TCCS; báo giá thùng chưa tách 500 ml / 227 g-50; KIA C TẠT, BEN IQ, MEGA CID NEW, HEPAPLUS chờ tờ gốc.
+
 ## 2026-12-10 — NGÀY
 - 20 commit: hotline đổi 0913 489 429 (Zalo/WhatsApp 0934 246 420), bỏ chatbot, link FB/TikTok, llms.txt, tiêu đề SEO, bài VinaCert 6 SP (không SP nào trong HIDDEN), lõi `src/phi.js`, nhãn BACPOWER/PRAWNZYME/PRO ALGA NEW, báo giá men vi sinh. Không sót hotline cũ, không thấy khóa bí mật → web ĐẠT, 0,7 s.
 - CẦN SỬA (nhãn, chưa in): PRO ALGA NEW `brand/bo-nhan-T/nhan/san-pham-son-ha.json` lấy liều/công dụng "như SUPER CUT ALGA"; kho TCCS không có tờ PRO ALGA NEW/02-000889 → cần tờ gốc trước khi in.

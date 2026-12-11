@@ -15,6 +15,8 @@
 
 - 2026-12-10: Đổi số điện thoại phải đổi đồng loạt ở dữ liệu nguồn (company.json) + mọi view VN/EN/LP + llms.txt + chatbot — grep số cũ sau khi đổi. "Liều như sản phẩm khác" không phải căn cứ: mỗi mã tiếp nhận cần tờ TCCS riêng. Quy cách thùng cần theo dung tích (1 L/500 ml, 227/500 g), không gán một số cho cả nhóm "chai/gói".
 
+- 2026-12-11: Chữ trang trí trên nhãn (huy hiệu, khẩu hiệu) cũng là công bố — "công nghệ cao", "số 1", "diệt" cần căn cứ (chứng nhận/TCCS). Soát nhãn phải đọc cả SVG/huy hiệu trong build.js, không chỉ file thành phần JSON.
+
 ## Thị trường
 - Xuất khẩu tôm 9T/2026 ~3,7 tỷ USD, +11% (VASEP qua VOV); VN chịu áp lực giá (Vietnam Seafood Summit 11/11/2026, Tiền Phong). Giá tôm thẻ tháng 11/2026 theo size: vẫn chưa có số.
 - Miền Nam 11–3 là mùa bệnh tôm (dự thảo KH PCDB 2026, Cục Thủy sản/Cà Mau, 3/2026) — giả thuyết nguồn, chưa mở bản gốc.
