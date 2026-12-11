@@ -17,8 +17,28 @@
   "whatsapp_display": "+84 934 246 420",
   "facebook": "https://www.facebook.com/107785190995978",
   "social": [
-    { "name": "Facebook", "url": "https://www.facebook.com/107785190995978" },
-    { "name": "TikTok", "url": "https://www.tiktok.com/@thuysannoben" }
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/107785190995978"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@thuysannoben"
+    }
+  ],
+  "shops": [
+    {
+      "name": "Shopee",
+      "url": "https://shopee.vn/harryle100197"
+    },
+    {
+      "name": "Lazada",
+      "url": ""
+    },
+    {
+      "name": "TikTok Shop",
+      "url": ""
+    }
   ],
   "founded_years": "22",
   "founded_year": "2002",
