@@ -1,5 +1,1135 @@
 [
   {
+    "slug": "super-aqua-80",
+    "name": "SUPER AQUA 80",
+    "tagline": "Sát trùng nguồn nước ao nuôi",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "mau-nuoc",
+      "sat-trung",
+      "khi-doc"
+    ],
+    "symscore": {
+      "mau-nuoc": 5,
+      "sat-trung": 4,
+      "khi-doc": 1
+    },
+    "uses": [
+      "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
+      "Hỗ trợ trong việc xử lý hiện tượng đen mang, đốm đen, sâu đuôi, hoại tử phụ bộ, đen mình...."
+    ],
+    "dose": [
+      "Trong thời gian chuẩn bị ao: 1,5 lít/1.000m³ nước để như vậy 2-3 ngày.",
+      "Sát trùng nguồn nước trong quá trình nuôi: 0,5 - 1 lít/1.000m³ nước.",
+      "Hòa tan với nước gấp 100 lần sau đó phun hoặc tạt đều khắp ao.",
+      "Lắc đều sản phẩm trước khi sử dụng",
+      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Benzalkonium Chloride (min): 50%",
+      "Dung môi (Nước RO) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/super-aqua-80-moi.webp",
+        "w": 390,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/super-aqua-80-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/super-aqua-80",
+    "registration": {
+      "code": "02-020761",
+      "tccs": "12:2020/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/super-aqua-80-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/super-aqua-80-banner-680.webp",
+      "sm": "/images/products/sm/super-aqua-80-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "vh-glubenco-pro",
+    "name": "VH-GLUBENCO PRO",
+    "tagline": "Sát trùng nguồn nước ao nuôi",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "mau-nuoc",
+      "sat-trung",
+      "khi-doc"
+    ],
+    "symscore": {
+      "mau-nuoc": 5,
+      "sat-trung": 4,
+      "khi-doc": 1
+    },
+    "uses": [
+      "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
+      "Hỗ trợ sát khuẩn gây phát sáng, đen mang, vàng mang, cụt râu, sâu đuôi, hoại tử phụ bộ"
+    ],
+    "dose": [
+      "Trong thời gian chuẩn bị ao: 1,5 lít/1.000m³ nước để như vậy 2-3 ngày.",
+      "Sát trùng nguồn nước trong quá trình nuôi: 1 lít/1.000m³ nước.",
+      "Hòa tan với nước gấp 100 lần sau đó phun hoặc tạt đều khắp ao.",
+      "Ngưng sử dụng trước thu hoạch 15 ngày.",
+      "Lắc đều sản phẩm trước khi sử dụng",
+      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Glutaraldehyde (min): 20%",
+      "Dung môi (Nước RO) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/vh-glubenco-pro-moi.webp",
+        "w": 389,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/vh-glubenco-pro-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "",
+    "registration": {
+      "code": "02-063194",
+      "tccs": "02:2026/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/vh-glubenco-pro-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/vh-glubenco-pro-banner-680.webp",
+      "sm": "/images/products/sm/vh-glubenco-pro-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "ben-iq",
+    "name": "BEN IQ",
+    "tagline": "Sát trùng nguồn nước ao nuôi",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "sat-trung",
+      "mang-dom-den",
+      "gan-ruot",
+      "mau-nuoc"
+    ],
+    "symscore": {
+      "sat-trung": 6,
+      "mang-dom-den": 5,
+      "gan-ruot": 3,
+      "mau-nuoc": 1
+    },
+    "uses": [
+      "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
+      "Xử lý môi trường ao nuôi, góp phần hạn chế các tác nhân gây hiện tượng cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang...."
+    ],
+    "dose": [
+      "Chuẩn bị ao nuôi: 1 lít/3.000 m³ nước.",
+      "Định kỳ: 1 lít/6.000 - 9000 m³ nước. 10-15 ngày/lần.",
+      "Tăng liều gấp đôi khi nước bị nhiễm khuẩn nặng.",
+      "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao, tạt vào lúc chiều mát.",
+      "Thời hạn sử dụng sản phẩm: Ngưng sử dụng trước thu hoạch 7-10 ngày",
+      "Lắc đều sản phẩm trước khi sử dụng",
+      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "PVP Iodine (min): 120 g/lít",
+      "Tương đương I ốt: 1%",
+      "Dung môi (nước lọc RO) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/ben-iq-moi.webp",
+        "w": 389,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/ben-iq-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/ben-iq",
+    "registration": {
+      "code": "02-008940",
+      "tccs": "32:2020/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/ben-iq-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/ben-iq-banner-680.webp",
+      "sm": "/images/products/sm/ben-iq-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "de-zoo",
+    "name": "DE-ZOO",
+    "tagline": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "mang-dom-den",
+      "gan-ruot",
+      "khi-doc",
+      "sat-trung",
+      "mau-nuoc"
+    ],
+    "symscore": {
+      "mang-dom-den": 16,
+      "gan-ruot": 4,
+      "khi-doc": 4,
+      "sat-trung": 2,
+      "mau-nuoc": 1
+    },
+    "uses": [
+      "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
+      "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+    ],
+    "dose": [
+      "Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.",
+      "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:",
+      "Sử dụng 500ml sản phẩm /1.500 – 2.000 m³ nước, định kỳ 7-10 ngày sử dụng 1 lần",
+      "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
+      "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
+      "Ngưng sử dụng trước thu hoạch 15 ngày.",
+      "Lắc đều sản phẩm trước khi sử dụng",
+      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Cu (CuSO4.5H2O) (min): 1.000 ppm",
+      "Dung môi (nước RO) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/de-zoo-moi.webp",
+        "w": 389,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/de-zoo-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/de-zoo",
+    "registration": {
+      "code": "02-014384",
+      "tccs": "02:2020/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/de-zoo-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/de-zoo-banner-680.webp",
+      "sm": "/images/products/sm/de-zoo-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "pro-alga-new",
+    "name": "PRO ALGA NEW",
+    "tagline": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "mau-nuoc",
+      "sat-trung"
+    ],
+    "symscore": {
+      "mau-nuoc": 8,
+      "sat-trung": 4
+    },
+    "uses": [
+      "Hỗ trợ cắt tảo, giảm tảo độc như: tảo sợi, tảo lam, tảo lục... trong nước ao nuôi thủy sản.",
+      "Ổn định màu nước, ổn định mật độ tảo, ổn định pH ao nuôi."
+    ],
+    "dose": [
+      "Cắt tảo: 227g/1.500m³ nước.",
+      "Giảm tảo: 227g/3.000m³ nước.",
+      "Ổn định tảo: 227g/3.000m³ nước.",
+      "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ.",
+      "Không sử dụng khi trời mưa hoặc không có nắng.",
+      "Ngưng sử dụng trước thu hoạch 15 ngày.",
+      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Cu (CuSO4.5H2O) (min): 1.000 ppm",
+      "Chất đệm (bột zeo lite) vừa đủ: 1 kg"
+    ],
+    "packaging": "Gói 227 g",
+    "images": [
+      {
+        "src": "/images/products/pro-alga-new-moi.webp",
+        "w": 755,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/pro-alga-new-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "",
+    "registration": {
+      "code": "02-000889",
+      "tccs": "09:2026/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/pro-alga-new-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/pro-alga-new-banner-680.webp",
+      "sm": "/images/products/sm/pro-alga-new-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "edta-99",
+    "name": "EDTA 99",
+    "tagline": "Khử kim loại nặng, thuốc trừ sâu, hóa chất, phèn đáy",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "khi-doc",
+      "oxy-stress"
+    ],
+    "symscore": {
+      "khi-doc": 12,
+      "oxy-stress": 8
+    },
+    "uses": [
+      "Khử kim loại nặng, thuốc trừ sâu, hóa chất, phèn đáy.... tồn dư ở đáy ao.",
+      "Giúp làm sạch nguồn nước ao nuôi."
+    ],
+    "dose": [
+      "Khử kim loại nặng: 0,6 - 1kg EDTA 99/1.000m³, định kỳ 7 - 10 ngày.",
+      "Khi tôm nổi đầu, tấp mé, tôm khó lột vỏ do hàm lượng kim loại nặng cao dùng EDTA 99 liều cao gấp 1,5 lần.",
+      "Xử lý tảo tàn, giảm keo nhầy sử dụng: 0,3 - 0,6 kg EDTA 99/1.000m³",
+      "Phân hủy thuốc trừ sâu và dư lượng hóa chất, cấp cứu nổi đầu: Sử dụng 1kg EDTA/1.000m³ nước.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
+    ],
+    "composition": [
+      "EDTA (Ethylendiamine tetraacetic acid) (min): 300 mg/kg",
+      "Độ ẩm (max): 10%",
+      "Chất đệm (Dextrose) vừa đủ: 1 kg"
+    ],
+    "packaging": "Gói 3 kg",
+    "images": [
+      {
+        "src": "/images/products/edta-99-moi.webp",
+        "w": 705,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/edta-99-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/edta-99",
+    "registration": {
+      "code": "02-002251",
+      "tccs": "11:2017/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/edta-99-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/edta-99-banner-680.webp",
+      "sm": "/images/products/sm/edta-99-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "bacpower",
+    "name": "BACPOWER",
+    "tagline": "Phân hủy mùn bã hữu cơ, thức ăn thừa ở đáy ao",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "khi-doc",
+      "mau-nuoc"
+    ],
+    "symscore": {
+      "khi-doc": 8,
+      "mau-nuoc": 1
+    },
+    "uses": [
+      "Giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao.",
+      "Giảm khí độc NH3, H2S, cải thiện chất lượng môi trường ao nuôi, giảm mùi hôi",
+      "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi.",
+      "Hỗ trợ làm giảm tảo độc, hỗ trợ cắt tảo Lablab ao nuôi."
+    ],
+    "dose": [
+      "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao với liều lượng như sau:",
+      "Chuẩn bị ao: Dùng 454g/2.000-2.500m³ nước",
+      "Dùng định kỳ: Dùng 454g/3.000 -5.000 m³ nước, định kỳ 5-7 ngày sử dụng 1 lần.",
+      "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m³ nước, dùng liên tục 2 ngày",
+      "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước. Sử dụng 2 ngày liên tục với liều như trên.",
+      "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
+      "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Bacillus spp (min): 1 x 10⁹ cfu/kg",
+      "Gồm các chủng Bacillus licheniformis, Bacillus megaterium, Bacillus mesentericus",
+      "Độ ẩm (max): 10%",
+      "Chất đệm (dextrose monohydrate) vừa đủ: 1kg"
+    ],
+    "packaging": "Gói 227 g",
+    "images": [
+      {
+        "src": "/images/products/bacpower-moi.webp",
+        "w": 755,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/bacpower-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/bacpower",
+    "registration": {
+      "code": "02-001536",
+      "tccs": "28:2020/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/bacpower-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/bacpower-banner-680.webp",
+      "sm": "/images/products/sm/bacpower-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "prawnzyme",
+    "name": "PRAWNZYME",
+    "tagline": "Phân hủy mùn bã hữu cơ, thức ăn thừa ở đáy ao",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "khi-doc",
+      "mau-nuoc"
+    ],
+    "symscore": {
+      "khi-doc": 8,
+      "mau-nuoc": 1
+    },
+    "uses": [
+      "Giúp phân hủy mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao.",
+      "Giảm khí độc NH3, H2S, cải thiện chất lượng môi trường ao nuôi, giảm mùi hôi",
+      "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi.",
+      "Hỗ trợ làm giảm tảo độc, hỗ trợ cắt tảo Lablab ao nuôi."
+    ],
+    "dose": [
+      "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao với liều lượng như sau:",
+      "Chuẩn bị ao: Dùng 454g/2.000-2.500m³ nước",
+      "Dùng định kỳ: Dùng 454g/3.000 -5.000 m³ nước, định kỳ 5-7 ngày sử dụng 1 lần.",
+      "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m³ nước, dùng liên tục 2 ngày",
+      "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước. Sử dụng 2 ngày liên tục với liều như trên.",
+      "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
+      "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Bacillus spp (min): 1 x 10⁹ cfu/kg",
+      "Gồm các chủng Bacillus licheniformis, Bacillus megaterium, Bacillus mesentericus",
+      "Độ ẩm (max): 10%",
+      "Chất đệm (dextrose monohydrate) vừa đủ: 1kg"
+    ],
+    "packaging": "Gói 227 g",
+    "images": [
+      {
+        "src": "/images/products/prawnzyme-moi.webp",
+        "w": 755,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/prawnzyme-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/prawnzyme",
+    "registration": {
+      "code": "02-001539",
+      "tccs": "27:2020/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/prawnzyme-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/prawnzyme-banner-680.webp",
+      "sm": "/images/products/sm/prawnzyme-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "super-yucca",
+    "name": "SUPER YUCCA",
+    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "khi-doc",
+      "oxy-stress"
+    ],
+    "symscore": {
+      "khi-doc": 4,
+      "oxy-stress": 4
+    },
+    "uses": [
+      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc,"
+    ],
+    "dose": [
+      "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi",
+      "Định kỳ: Dùng 1 lít/4.000-6.000m³ nước, 7 ngày/lần",
+      "Khi ao nuôi có khí độc cao: Dùng 1 lít/3.000-4.000m³ nước",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng"
+    ],
+    "composition": [
+      "Saponin (dịch chiết cây Yucca schidigera) (min): 2%",
+      "Nước RO vừa đủ: 1 lit"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/super-yucca-moi.webp",
+        "w": 390,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/super-yucca-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/super-yucca",
+    "registration": {
+      "code": "02-020760",
+      "tccs": "08:2020/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/super-yucca-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/super-yucca-banner-680.webp",
+      "sm": "/images/products/sm/super-yucca-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "bio-premix",
+    "name": "BIO PREMIX",
+    "tagline": "Bổ sung khoáng chất vào môi trường ao nuôi",
+    "category": "khoang-chat",
+    "symptoms": [
+      "mem-vo"
+    ],
+    "symscore": {
+      "mem-vo": 10
+    },
+    "uses": [
+      "Bổ sung khoáng chất cần thiết vào môi trường ao nuôi, giúp cho quá trình lột xác và tạo vỏ của tôm nhanh hơn.",
+      "Giúp tôm lột xác đúng chu kỳ, vỏ cứng dày, thịt săn chắc."
+    ],
+    "dose": [
+      "Trước khi thả giống: Sử dụng 5kg/3.000m³ nước.",
+      "Định kỳ: Sử dụng 5kg/5.000m³ nước.",
+      "Hòa sản phẩm với nước sạch rồi tạt đều xuống ao nuôi.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi"
+    ],
+    "composition": [
+      "P (dạng CaHPO4) (min): 2.500 mg/kg",
+      "Mg (dạng MgO) (min): 1.200 mg/kg",
+      "Ca (dạng CaCO3) (min): 2.500 mg/kg",
+      "Chất đệm (Dextrose) vừa đủ: 1 kg"
+    ],
+    "packaging": "Gói 5 kg",
+    "images": [
+      {
+        "src": "/images/products/bio-premix-moi.webp",
+        "w": 705,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/bio-premix-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/bio-premix",
+    "registration": {
+      "code": "02-026749",
+      "tccs": "79:2021/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/bio-premix-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/bio-premix-banner-680.webp",
+      "sm": "/images/products/sm/bio-premix-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "kia-c-tat",
+    "name": "KIA C TẠT",
+    "tagline": "Bổ sung vitamin tổng hợp, hỗ trợ giảm stress",
+    "category": "sinh-hoc",
+    "symptoms": [
+      "oxy-stress",
+      "tieu-hoa",
+      "mem-vo"
+    ],
+    "symscore": {
+      "oxy-stress": 11,
+      "tieu-hoa": 2,
+      "mem-vo": 1
+    },
+    "uses": [
+      "Bổ sung vitamin tổng hợp cho tôm, cá",
+      "Hỗ trợ giảm stress, giảm sốc, khi môi trường thay đổi"
+    ],
+    "dose": [
+      "Sử dụng khi thời tiết thay đổi: Dùng 5kg/3.000m³ nước, tạt vào lúc sáng sớm hoặc chiều mát.",
+      "Sử dụng khi bị stress: Dùng 5kg/2.000m³ nước.",
+      "Hòa tan với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao. Mở máy sục khí hoặc quạt nước để sản phẩm phân tán đều.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
+    ],
+    "composition": [
+      "Vitamin C 35% (min): 250 mg/kg",
+      "Ca (dạng CaCO3) (min): 1.000 mg/kg",
+      "Chất đệm (Dextrose) vừa đủ: 1 kg"
+    ],
+    "packaging": "Gói 5 kg",
+    "images": [
+      {
+        "src": "/images/products/kia-c-tat-moi.webp",
+        "w": 705,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/kia-c-tat-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/kia-c-tat",
+    "registration": {
+      "code": "02-028279",
+      "tccs": "85:2021/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/kia-c-tat-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/kia-c-tat-banner-680.webp",
+      "sm": "/images/products/sm/kia-c-tat-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "pro-aq",
+    "name": "PRO AQ",
+    "tagline": "Bổ sung lợi khuẩn, giúp tiêu hóa tốt thức ăn",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "gan-ruot",
+      "mem-vo",
+      "tieu-hoa"
+    ],
+    "symscore": {
+      "gan-ruot": 10,
+      "mem-vo": 4,
+      "tieu-hoa": 2
+    },
+    "uses": [
+      "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
+      "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
+      "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
+    ],
+    "dose": [
+      "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
+      "Trộn vào thức ăn hằng ngày: 5g/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
+      "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Bacillus spp (min): 1 x 10⁹ cfu/kg",
+      "Gồm các chủng Bacillus licheniformis, Bacillus megaterium, Bacillus mesentericus, Bacillus subtilis",
+      "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
+    ],
+    "packaging": "Gói 500 g",
+    "images": [
+      {
+        "src": "/images/products/pro-aq-moi.webp",
+        "w": 674,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/pro-aq-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/pro-aq",
+    "registration": {
+      "code": "01-028280",
+      "tccs": "87:2021/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/pro-aq-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/pro-aq-banner-680.webp",
+      "sm": "/images/products/sm/pro-aq-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "prozyme",
+    "name": "PROZYM",
+    "tagline": "Giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "gan-ruot",
+      "tieu-hoa",
+      "mem-vo"
+    ],
+    "symscore": {
+      "gan-ruot": 10,
+      "tieu-hoa": 8,
+      "mem-vo": 1
+    },
+    "uses": [
+      "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
+      "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
+      "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
+    ],
+    "dose": [
+      "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
+      "Trộn vào thức ăn hằng ngày: 5g/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
+      "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Amylase (min): 30.000 IU/kg",
+      "Protease (min): 35.000 IU/kg",
+      "Chất đệm (dextrose) vừa đủ: 1.000 g"
+    ],
+    "packaging": "Gói 500 g",
+    "images": [
+      {
+        "src": "/images/products/prozyme-moi.webp",
+        "w": 675,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/prozyme-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/prozyme",
+    "registration": {
+      "code": "01-002234",
+      "tccs": "65:2020/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/prozyme-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/prozyme-banner-680.webp",
+      "sm": "/images/products/sm/prozyme-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "aqua-biotic",
+    "name": "AQUA BIOTIC",
+    "tagline": "Bổ sung lợi khuẩn, giúp tiêu hóa tốt thức ăn",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "gan-ruot",
+      "tieu-hoa",
+      "mem-vo"
+    ],
+    "symscore": {
+      "gan-ruot": 13,
+      "tieu-hoa": 5,
+      "mem-vo": 1
+    },
+    "uses": [
+      "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
+      "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
+      "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
+    ],
+    "dose": [
+      "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
+      "Trộn vào thức ăn hằng ngày: 5 ml/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
+      "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Bacillus spp (min): 2 x 10⁹ cfu/lít",
+      "Dung môi (nước) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/aqua-biotic-moi.webp",
+        "w": 389,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/aqua-biotic-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/aqua-biotic",
+    "registration": {
+      "code": "01-001540",
+      "tccs": "73:2020/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/aqua-biotic-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/aqua-biotic-banner-680.webp",
+      "sm": "/images/products/sm/aqua-biotic-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "aminovit",
+    "name": "AMINOVIT",
+    "tagline": "Bổ sung đạm cá, acid amin thiết yếu",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "mem-vo",
+      "gan-ruot",
+      "tieu-hoa"
+    ],
+    "symscore": {
+      "mem-vo": 7,
+      "gan-ruot": 1,
+      "tieu-hoa": 1
+    },
+    "uses": [
+      "Bổ sung đạm cá, acid amin thiết yếu cho tôm, cá. Giúp tôm, cá ham ăn, chóng lớn. Giúp tôm, cá bắt mồi nhanh do có mùi tanh hấp dẫn.",
+      "Hỗ trợ tăng đề kháng, tăng cường hấp thụ chất dinh dưỡng, hạn chế mềm vỏ, chậm lớn, bắt mồi kém"
+    ],
+    "dose": [
+      "Trộn 3-5 ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",
+      "Trường hợp tôm bị bệnh, bắt mồi kém, chậm lớn: Trộn tăng liều gấp đôi, cho ăn 3-5 ngày sau đó cho ăn với liều lượng bình thường.",
+      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Protein (đạm cá) (min): 25%",
+      "Dung môi (nước) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/aminovit-moi.webp",
+        "w": 390,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/aminovit-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/aminovit",
+    "registration": {
+      "code": "01-001544",
+      "tccs": "48:2020/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/aminovit-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/aminovit-banner-680.webp",
+      "sm": "/images/products/sm/aminovit-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "hepaliver-fs",
+    "name": "HEPALIVER-FS",
+    "tagline": "Hỗ trợ bồi bổ gan, giải độc gan",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "gan-ruot",
+      "oxy-stress",
+      "tieu-hoa"
+    ],
+    "symscore": {
+      "gan-ruot": 20,
+      "oxy-stress": 3,
+      "tieu-hoa": 1
+    },
+    "uses": [
+      "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
+      "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm",
+      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+    ],
+    "dose": [
+      "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
+      "Trường hợp tôm bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.",
+      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+    ],
+    "composition": [
+      "Sorbitol (min): 10.000 mg/lít",
+      "Methionine (min): 1.500 mg/lít",
+      "Betain (min): 3.000 mg/lít",
+      "Dung môi (nước) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/hepaliver-fs-moi.webp",
+        "w": 389,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/hepaliver-fs-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/hepaliver-fs",
+    "registration": {
+      "code": "01-002233",
+      "tccs": "55:2020/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/hepaliver-fs-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/hepaliver-fs-banner-680.webp",
+      "sm": "/images/products/sm/hepaliver-fs-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "hepaplus",
+    "name": "HEPAPLUS",
+    "tagline": "Hỗ trợ bồi bổ gan, giải độc gan",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "gan-ruot",
+      "oxy-stress",
+      "tieu-hoa"
+    ],
+    "symscore": {
+      "gan-ruot": 20,
+      "oxy-stress": 3,
+      "tieu-hoa": 1
+    },
+    "uses": [
+      "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
+      "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm",
+      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+    ],
+    "dose": [
+      "Trộn 3-5 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
+      "Trường hợp tôm bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.",
+      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
+    ],
+    "composition": [
+      "Sorbitol (min): 10.000 mg/lít",
+      "Methionine (min): 1.500 mg/lít",
+      "Betain (min): 3.000 mg/lít",
+      "Dung môi (nước) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/hepaplus-moi.webp",
+        "w": 389,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/hepaplus-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "",
+    "registration": {
+      "code": "01-028282",
+      "tccs": "90:2021/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/hepaplus-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/hepaplus-banner-680.webp",
+      "sm": "/images/products/sm/hepaplus-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "premix-ora",
+    "name": "PREMIX ORA",
+    "tagline": "Bổ sung khoáng chất vào thức ăn tôm, cá",
+    "category": "khoang-chat",
+    "symptoms": [
+      "mem-vo"
+    ],
+    "symscore": {
+      "mem-vo": 20
+    },
+    "uses": [
+      "Bổ sung khoáng chất vào thức ăn tôm, cá.",
+      "Giúp tôm, cá hấp thụ khoáng chất nhanh chóng",
+      "Hỗ trợ tôm lột xác và cứng vỏ nhanh,",
+      "Giúp tôm chắc thịt, nặng ký, vỏ bóng đẹp tự nhiên"
+    ],
+    "dose": [
+      "Trộn 3-5 ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",
+      "Trường hợp tôm mềm vỏ khó lột, chậm cứng vỏ, cong thân đục cơ...: Trộn liều gấp đôi",
+      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn",
+      "Thời hạn sử dụng: sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng.",
+      "Lắc kỹ trước khi dùng"
+    ],
+    "composition": [
+      "K (Dạng KCl) (min): 5.000 mg/lít",
+      "Mg (Dạng MgCl2) (min): 1.000 mg/lít",
+      "Dung môi (nước) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 1 lít",
+    "images": [
+      {
+        "src": "/images/products/premix-ora-moi.webp",
+        "w": 390,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/premix-ora-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "",
+    "registration": {
+      "code": "01-063183",
+      "tccs": "04:2026/NOBEN",
+      "shelfLife": "12 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/premix-ora-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/premix-ora-banner-680.webp",
+      "sm": "/images/products/sm/premix-ora-banner.webp"
+    },
+    "isNew": true
+  },
+  {
+    "slug": "mega-cid",
+    "name": "MEGA CID NEW",
+    "tagline": "Bổ sung acid hữu cơ vào thức ăn tôm, cá",
+    "category": "thuc-an-bo-sung",
+    "symptoms": [
+      "gan-ruot"
+    ],
+    "symscore": {
+      "gan-ruot": 17
+    },
+    "uses": [
+      "Bổ sung các acid hữu cơ vào thức ăn cho tôm, cá. Giúp tôm, cá tiêu hóa và hấp thụ thức ăn nhanh và phát triển tốt.",
+      "Hỗ trợ bổ sung vào thức ăn để ngăn ngừa các bệnh đường ruột, gan tụy, tắc ruột, trống đường ruột, phân trắng..."
+    ],
+    "dose": [
+      "Trộn 3ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",
+      "Trường hợp kết hợp để trị bệnh: Trộn 7- 10ml/1kg thức ăn, cho ăn đến khi hết bệnh",
+      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn",
+      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng.",
+      "Lắc kỹ trước khi dùng"
+    ],
+    "composition": [
+      "Propionic acid (min): 10%",
+      "Lactic acid (min): 2,5%",
+      "Dung môi (nước) vừa đủ: 1 lít"
+    ],
+    "packaging": "Chai 500 ml",
+    "images": [
+      {
+        "src": "/images/products/mega-cid-moi.webp",
+        "w": 491,
+        "h": 1009
+      },
+      {
+        "src": "/images/products/mega-cid-nhan.webp",
+        "w": 1100,
+        "h": 1100
+      }
+    ],
+    "old_url": "https://thuocthuysannoben.com/products/mega-cid",
+    "registration": {
+      "code": "01-061789",
+      "tccs": "01:2025/NOBEN",
+      "shelfLife": "24 tháng kể từ ngày sản xuất"
+    },
+    "banner": {
+      "src": "/images/products/mega-cid-banner.webp",
+      "w": 1100,
+      "h": 1100,
+      "mid": "/images/products/mega-cid-banner-680.webp",
+      "sm": "/images/products/sm/mega-cid-banner.webp"
+    },
+    "isNew": true
+  },
+  {
     "slug": "amylac",
     "name": "AMYLAC",
     "tagline": "Chuyên gia tẩy nhớt bạt, nhớt nước cho ao nuôi bạt và nuôi mật độ cao",
@@ -279,58 +1409,6 @@
     }
   },
   {
-    "slug": "bacpower",
-    "name": "BACPOWER",
-    "tagline": "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "khi-doc",
-      "mau-nuoc"
-    ],
-    "symscore": {
-      "khi-doc": 8,
-      "mau-nuoc": 1
-    },
-    "uses": [
-      "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao.",
-      "Giảm khí độc NH3, H2S, cải thiện chất lượng môi trường ao nuôi, giảm mùi hôi",
-      "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi.",
-      "Hỗ trợ làm giảm tảo độc, hỗ trợ cắt tảo Lablab ao nuôi."
-    ],
-    "dose": [
-      "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao với liều lượng như sau:",
-      "Chuẩn bị ao: Dùng 454g/2.000-2.500m<sup>3</sup> nước",
-      "Dùng định kỳ: Dùng 454g/3.000 -5.000 m<sup>3</sup> nước, định kỳ 5-7 ngày sử dụng 1 lần.",
-      "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m<sup>3</sup> nước, dùng liên tục 2 ngày",
-      "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m<sup>3</sup> nước, sử dụng 2 ngày liên tục với liều như trên.",
-      "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
-      "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Bacillus spp (min): 1 × 10⁹ CFU/kg",
-      "Bacillus licheniformis: định danh (+)",
-      "Bacillus megaterium: định danh (+)",
-      "Bacillus mesentericus: định danh (+)",
-      "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
-    ],
-    "packaging": "Gói 227g; Gói 454g; 500g; gói 1kg; gói 2 kg; gói 5kg",
-    "images": [
-      {
-        "src": "/images/products/bacpower.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/bacpower",
-    "registration": {
-      "code": "02-001536",
-      "tccs": "28:2020/NOBEN",
-      "shelfLife": "12 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
     "slug": "ben-bkc-80",
     "name": "BEN BKC 80%",
     "tagline": "Siêu diệt khuẩn, quản lý tảo",
@@ -456,55 +1534,6 @@
     "registration": {
       "code": "02-020769",
       "tccs": "17:2020/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "ben-iq",
-    "name": "BEN IQ",
-    "tagline": "Sát trùng nguồn nước",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "sat-trung",
-      "mang-dom-den",
-      "gan-ruot",
-      "mau-nuoc"
-    ],
-    "symscore": {
-      "sat-trung": 6,
-      "mang-dom-den": 5,
-      "gan-ruot": 3,
-      "mau-nuoc": 1
-    },
-    "uses": [
-      "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
-      "Xử lý môi trường ao nuôi, góp phần hạn chế các tác nhân gây hiện tượng cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang..."
-    ],
-    "dose": [
-      "Chuẩn bị ao nuôi: 1 lít/3.000 m<sup>3</sup> nước.",
-      "Định kỳ: 1 lít/6.000 - 9.000 m<sup>3</sup> nước. 10-15 ngày/lần.",
-      "Tăng liều gấp đôi khi nước bị nhiễm khuẩn nặng.",
-      "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao, tạt vào lúc chiều mát.",
-      "Thời hạn sử dụng sản phẩm: Ngưng sử dụng trước thu hoạch 7-10 ngày",
-      "Lắc đều sản phẩm trước khi sử dụng",
-      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Iodine (min): 1%",
-      "Dung môi (Nước RO) vừa đủ: 1 lít"
-    ],
-    "packaging": "250ml, 500ml, 1 lít, 2 lít, 5 lít; 10 lít; 20 lít",
-    "images": [
-      {
-        "src": "/images/products/ben-iq.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/ben-iq",
-    "registration": {
-      "code": "02-008940",
-      "tccs": "32:2020/NOBEN",
       "shelfLife": "24 tháng kể từ ngày sản xuất"
     }
   },
@@ -792,102 +1821,6 @@
     }
   },
   {
-    "slug": "de-zoo",
-    "name": "DE-ZOO",
-    "tagline": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "mang-dom-den",
-      "gan-ruot",
-      "khi-doc",
-      "sat-trung",
-      "mau-nuoc"
-    ],
-    "symscore": {
-      "mang-dom-den": 16,
-      "gan-ruot": 4,
-      "khi-doc": 4,
-      "sat-trung": 2,
-      "mau-nuoc": 1
-    },
-    "uses": [
-      "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-      "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
-    ],
-    "dose": [
-      "Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.",
-      "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:",
-      "Sử dụng 500ml sản phẩm /1.500 – 2.000 m<sup>3</sup> nước, định kỳ 7-10 ngày sử dụng 1 lần",
-      "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m<sup>3</sup> nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-      "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-      "Ngưng sử dụng trước thu hoạch 15 ngày.",
-      "Lắc đều sản phẩm trước khi sử dụng",
-      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Cu (CuSO4.5H2O) (min): 1.000 ppm",
-      "Dung môi (nước RO) vừa đủ: 1 lít"
-    ],
-    "packaging": "250ml, 500ml, 1 lít, 2 lít, 5 lít",
-    "images": [
-      {
-        "src": "/images/products/de-zoo.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/de-zoo",
-    "registration": {
-      "code": "02-014384",
-      "tccs": "02:2020/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "edta-99",
-    "name": "EDTA 99",
-    "tagline": "Khử kim loại nặng, thuốc trừ sâu, hóa chất, phèn đáy.... tồn dư ở đáy ao",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "khi-doc",
-      "oxy-stress"
-    ],
-    "symscore": {
-      "khi-doc": 12,
-      "oxy-stress": 8
-    },
-    "uses": [
-      "Khử kim loại nặng, thuốc trừ sâu, hóa chất, phèn đáy... tồn dư ở đáy ao.",
-      "Giúp làm sạch nguồn nước ao nuôi."
-    ],
-    "dose": [
-      "Khử kim loại nặng: 0,6 - 1kg EDTA 99/1.000m<sup>3</sup>, định kỳ 7 - 10 ngày.",
-      "Khi tôm nổi đầu, tấp mé, tôm khó lột vỏ do hàm lượng kim loại nặng cao dùng EDTA 99 liều cao gấp 1,5 lần.",
-      "Xử lý tảo tàn, giảm keo nhầy sử dụng: 0,3 - 0,6 kg EDTA 99/1.000m<sup>3</sup>",
-      "Phân hủy thuốc trừ sâu và dư lượng hóa chất, cấp cứu nổi đầu: Sử dụng 1kg EDTA/1.000m<sup>3</sup> nước.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
-    ],
-    "composition": [
-      "Độ ẩm (max): 10%",
-      "EDTA (Ethylendiamine tetraacetic acid) (min): 300 mg/kg",
-      "Chất đệm (Dextrose) vừa đủ: 1 kg"
-    ],
-    "packaging": "0,5 kg; 1 kg; 2 kg; 2,5 kg; 3 kg; 4 kg; 5 kg; 10 kg; 15 kg; 20 kg; 25 kg",
-    "images": [
-      {
-        "src": "/images/products/edta-99.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/edta-99",
-    "registration": {
-      "code": "02-002251",
-      "tccs": "11:2017/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
     "slug": "grand-zeolite-zeo-hat-nhap-khau",
     "name": "GRAND ZEOLITE",
     "tagline": "Làm sạch đáy ao và nguồn nước ao nuôi, hấp thụ nhanh khí độc, cải tạo môi trường ao nuôi",
@@ -979,51 +1912,6 @@
     "registration": {
       "code": "02-020763",
       "tccs": "10:2020/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "kia-c-tat",
-    "name": "KIA C TẠT",
-    "tagline": "Vitaminc tạt xuống ao, chống sốc giảm stress cho tôm, cá",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "oxy-stress",
-      "tieu-hoa",
-      "mem-vo"
-    ],
-    "symscore": {
-      "oxy-stress": 11,
-      "tieu-hoa": 2,
-      "mem-vo": 1
-    },
-    "uses": [
-      "Bổ sung vitamin tổng hợp cho tôm, cá",
-      "Hỗ trợ giảm stress, giảm sốc, khi môi trường thay đổi"
-    ],
-    "dose": [
-      "Sử dụng khi thời tiết thay đổi: Dùng 5kg/3.000m<sup>3</sup> nước, tạt vào lúc sáng sớm hoặc chiều mát.",
-      "Sử dụng khi bị stress: Dùng 5kg/2.000m<sup>3</sup> nước.",
-      "Hòa tan với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao. Mở máy sục khí hoặc quạt nước để sản phẩm phân tán đều.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
-    ],
-    "composition": [
-      "L-Ascorbate-2-Monophosphate (vitamin C 35%) (min): 250 mg/kg",
-      "Vitamin B3 (min): 150 mg/kg",
-      "Chất đệm Dextrose vừa đủ: 1 kg"
-    ],
-    "packaging": "0,5 kg; 1 kg; 2 kg; 2,5 kg; 3 kg; 4 kg; 5 kg; 10 kg; 15 kg; 20 kg; 25 kg",
-    "images": [
-      {
-        "src": "/images/products/kia-c-tat.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/kia-c-tat",
-    "registration": {
-      "code": "02-028279",
-      "tccs": "85:2021/NOBEN",
       "shelfLife": "24 tháng kể từ ngày sản xuất"
     }
   },
@@ -1204,58 +2092,6 @@
       "code": "02-000890",
       "tccs": "01:2016/NOBEN",
       "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "prawnzyme",
-    "name": "PRAWNZYME",
-    "tagline": "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "khi-doc",
-      "mau-nuoc"
-    ],
-    "symscore": {
-      "khi-doc": 8,
-      "mau-nuoc": 1
-    },
-    "uses": [
-      "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao.",
-      "Giảm khí độc NH3, H2S, cải thiện chất lượng môi trường ao nuôi, giảm mùi hôi",
-      "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi.",
-      "Hỗ trợ làm giảm tảo độc, hỗ trợ cắt tảo Lablab ao nuôi."
-    ],
-    "dose": [
-      "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao với liều lượng như sau:",
-      "Chuẩn bị ao: Dùng 454g/2.000-2.500m<sup>3</sup> nước",
-      "Dùng định kỳ: Dùng 454g/3.000 -5.000 m<sup>3</sup> nước, định kỳ 5-7 ngày sử dụng 1 lần.",
-      "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m<sup>3</sup> nước, dùng liên tục 2 ngày",
-      "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m<sup>3</sup> nước, sử dụng 2 ngày liên tục với liều như trên.",
-      "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
-      "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Bacillus spp (min): 1 × 10⁹ CFU/kg",
-      "Bacillus licheniformis: định danh (+)",
-      "Bacillus megaterium: định danh (+)",
-      "Bacillus mesentericus: định danh (+)",
-      "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
-    ],
-    "packaging": "Gói 227g; Gói 454g; 500g; gói 1kg; gói 2 kg; gói 5kg",
-    "images": [
-      {
-        "src": "/images/products/prawnzyme.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/prawnzyme",
-    "registration": {
-      "code": "02-001539",
-      "tccs": "27:2020/NOBEN",
-      "shelfLife": "12 tháng kể từ ngày sản xuất"
     }
   },
   {
@@ -1507,51 +2343,6 @@
       "code": "02-020758",
       "tccs": "04:2020/NOBEN",
       "shelfLife": "12 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "super-aqua-80",
-    "name": "SUPER AQUA 80",
-    "tagline": "Sát trùng nguồn nước",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "mau-nuoc",
-      "sat-trung",
-      "khi-doc"
-    ],
-    "symscore": {
-      "mau-nuoc": 5,
-      "sat-trung": 4,
-      "khi-doc": 1
-    },
-    "uses": [
-      "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
-      "Hỗ trợ trong việc xử lý hiện tượng đen mang, đốm đen, sâu đuôi, hoại tử phụ bộ, đen mình..."
-    ],
-    "dose": [
-      "Trong thời gian chuẩn bị ao: 1,5 lít/1.000m<sup>3</sup> nước để như vậy 2-3 ngày.",
-      "Sát trùng nguồn nước trong quá trình nuôi: 0,5 - 1 lít/1.000m<sup>3</sup> nước.",
-      "Hòa tan với nước gấp 100 lần sau đó phun hoặc tạt đều khắp ao.",
-      "Lắc đều sản phẩm trước khi sử dụng",
-      "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Benzalkonium Chloride (min): 50%",
-      "Dung môi (Nước RO) vừa đủ: 1 lít"
-    ],
-    "packaging": "250ml, 500ml, 1 lít, 2 lít, 5 lít",
-    "images": [
-      {
-        "src": "/images/products/super-aqua-80.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/super-aqua-80",
-    "registration": {
-      "code": "02-020761",
-      "tccs": "12:2020/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
     }
   },
   {
@@ -1823,49 +2614,6 @@
     }
   },
   {
-    "slug": "super-yucca",
-    "name": "SUPER YUCCA",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi thủy sản",
-    "category": "sinh-hoc",
-    "symptoms": [
-      "khi-doc",
-      "oxy-stress"
-    ],
-    "symscore": {
-      "khi-doc": 4,
-      "oxy-stress": 4
-    },
-    "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
-      "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc"
-    ],
-    "dose": [
-      "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi",
-      "Định kỳ: Dùng 1 lít/4.000-6.000m<sup>3</sup> nước, 7 ngày/lần",
-      "Khi ao nuôi có khí độc cao: Dùng 1 lít/3.000-4.000m<sup>3</sup> nước",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng"
-    ],
-    "composition": [
-      "Saponin (dịch chiết cây Yucca schidigera) (min): 2%",
-      "Nước RO vừa đủ: 1 lít"
-    ],
-    "packaging": "500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
-    "images": [
-      {
-        "src": "/images/products/super-yucca.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/super-yucca",
-    "registration": {
-      "code": "02-020760",
-      "tccs": "08:2020/NOBEN",
-      "shelfLife": "12 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
     "slug": "toxic-algae",
     "name": "TOXIC ALGAE",
     "tagline": "Chuyên gia xử lý nhớt nước, xác tảo tàn, váng bọt",
@@ -2102,48 +2850,6 @@
       "code": "02-026752",
       "tccs": "81:2021/NOBEN",
       "shelfLife": null
-    }
-  },
-  {
-    "slug": "bio-premix",
-    "name": "BIO PREMIX",
-    "tagline": "Khoáng cứng vỏ dày, chuyên dùng cho ao nuôi bạt và ao nuôi truyền thống",
-    "category": "khoang-chat",
-    "symptoms": [
-      "mem-vo"
-    ],
-    "symscore": {
-      "mem-vo": 10
-    },
-    "uses": [
-      "Bổ sung khoáng chất cần thiết vào môi trường ao nuôi, giúp cho quá trình lột xác và tạo vỏ của tôm nhanh hơn.",
-      "Giúp tôm lột xác đúng chu kỳ, vỏ cứng dày, thịt săn chắc."
-    ],
-    "dose": [
-      "Trước khi thả giống: Sử dụng 5kg/3.000m<sup>3</sup> nước.",
-      "Định kỳ: Sử dụng 5kg/5.000m<sup>3</sup> nước.",
-      "Hòa sản phẩm với nước sạch rồi tạt đều xuống ao nuôi.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi"
-    ],
-    "composition": [
-      "P (dạng CaHPO4) (min): 2.500 mg/kg",
-      "Mg (dạng MgO) (min): 1.200 mg/kg",
-      "Ca (dạng CaCO3) (min): 2.500 mg/kg",
-      "Chất đệm (Dextrose) vừa đủ: 1 kg"
-    ],
-    "packaging": "0,5 kg; 1 kg; 2 kg; 2,5 kg; 3 kg; 4 kg; 5 kg; 10 kg; 15 kg; 20 kg; 25 kg",
-    "images": [
-      {
-        "src": "/images/products/bio-premix.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/bio-premix",
-    "registration": {
-      "code": "02-026749",
-      "tccs": "79:2021/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
     }
   },
   {
@@ -2659,51 +3365,6 @@
     }
   },
   {
-    "slug": "aminovit",
-    "name": "AMINOVIT",
-    "tagline": "Bổ sung đạm cá, acid amin thiết yếu cho tôm, cá",
-    "category": "thuc-an-bo-sung",
-    "symptoms": [
-      "mem-vo",
-      "gan-ruot",
-      "tieu-hoa"
-    ],
-    "symscore": {
-      "mem-vo": 7,
-      "gan-ruot": 1,
-      "tieu-hoa": 1
-    },
-    "uses": [
-      "Bổ sung đạm cá, acid amin thiết yếu cho tôm, cá. Giúp tôm, cá ham ăn, chóng lớn. Giúp tôm, cá bắt mồi nhanh do có mùi tanh hấp dẫn.",
-      "Hỗ trợ tăng đề kháng, tăng cường hấp thụ chất dinh dưỡng, hạn chế mềm vỏ, chậm lớn, bắt mồi kém"
-    ],
-    "dose": [
-      "Trộn 3-5 ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",
-      "Trường hợp tôm, cá bị bệnh, bắt mồi kém, chậm lớn: Trộn tăng liều gấp đôi, cho ăn 3-5 ngày sau đó cho ăn với liều lượng bình thường.",
-      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Protein (đạm cá) (min): 25%",
-      "Dung môi (nước) vừa đủ: 1 lít"
-    ],
-    "packaging": "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
-    "images": [
-      {
-        "src": "/images/products/aminovit.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/aminovit",
-    "registration": {
-      "code": "01-001544",
-      "tccs": "48:2020/NOBEN",
-      "shelfLife": "12 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
     "slug": "ap-79",
     "name": "AP 79",
     "tagline": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
@@ -2751,52 +3412,6 @@
       "code": "01-002237",
       "tccs": "70:2020/NOBEN",
       "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "aqua-biotic",
-    "name": "AQUA BIOTIC",
-    "tagline": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
-    "category": "thuc-an-bo-sung",
-    "symptoms": [
-      "gan-ruot",
-      "tieu-hoa",
-      "mem-vo"
-    ],
-    "symscore": {
-      "gan-ruot": 13,
-      "tieu-hoa": 5,
-      "mem-vo": 1
-    },
-    "uses": [
-      "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
-      "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
-      "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
-    ],
-    "dose": [
-      "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
-      "Trộn vào thức ăn hằng ngày: 5ml/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
-      "Liều dùng gấp đôi đối với tôm, cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm, cá đứt khúc. Trộn cho ăn đến khi đường ruột tôm, cá trở lại bình thường.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Bacillus spp (min): 2 × 10⁹ CFU/lít",
-      "Dung môi (nước) vừa đủ: 1 lít"
-    ],
-    "packaging": "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
-    "images": [
-      {
-        "src": "/images/products/aqua-biotic.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/aqua-biotic",
-    "registration": {
-      "code": "01-001540",
-      "tccs": "73:2020/NOBEN",
-      "shelfLife": "12 tháng kể từ ngày sản xuất"
     }
   },
   {
@@ -3439,54 +4054,6 @@
     }
   },
   {
-    "slug": "hepaliver-fs",
-    "name": "HEPALIVER-FS",
-    "tagline": "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá",
-    "category": "thuc-an-bo-sung",
-    "symptoms": [
-      "gan-ruot",
-      "oxy-stress",
-      "tieu-hoa"
-    ],
-    "symscore": {
-      "gan-ruot": 20,
-      "oxy-stress": 3,
-      "tieu-hoa": 1
-    },
-    "uses": [
-      "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
-      "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm, cá",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
-    ],
-    "dose": [
-      "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
-      "Trường hợp tôm, cá bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.",
-      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Sorbitol (min): 10.000 mg/lít",
-      "Methionine (min): 1.500 mg/lít",
-      "Betain (min): 3.000 mg/lít",
-      "Dung môi (nước) vừa đủ: 1 lít"
-    ],
-    "packaging": "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
-    "images": [
-      {
-        "src": "/images/products/hepaliver-fs.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/hepaliver-fs",
-    "registration": {
-      "code": "01-002233",
-      "tccs": "55:2020/NOBEN",
-      "shelfLife": "12 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
     "slug": "hepatic",
     "name": "HEPATIC",
     "tagline": "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá",
@@ -3668,50 +4235,6 @@
       "code": "01-001528",
       "tccs": "54:2020/NOBEN",
       "shelfLife": "12 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
-    "slug": "mega-cid",
-    "name": "MEGA CID NEW",
-    "tagline": "Bổ sung các acid hữu cơ vào thức ăn cho tôm, cá",
-    "category": "thuc-an-bo-sung",
-    "symptoms": [
-      "gan-ruot"
-    ],
-    "symscore": {
-      "gan-ruot": 17
-    },
-    "uses": [
-      "Bổ sung các acid hữu cơ vào thức ăn cho tôm, cá. Giúp tôm, cá tiêu hóa và hấp thụ thức ăn nhanh và phát triển tốt.",
-      "Hỗ trợ bổ sung vào thức ăn để ngăn ngừa các bệnh đường ruột, gan tụy, tắc ruột, trống đường ruột, phân trắng..."
-    ],
-    "dose": [
-      "Trộn 3ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",
-      "Trường hợp kết hợp để hỗ trợ xử lý bệnh: Trộn 7- 10ml/1kg thức ăn, cho ăn đến khi hết bệnh",
-      "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng.",
-      "Lắc kỹ trước khi dùng"
-    ],
-    "composition": [
-      "Acid formic (min): 15,9%",
-      "Acid lactic (min): 2,8%",
-      "Acid propionic (min): 3,8%",
-      "Dung môi (nước RO) vừa đủ: 1 lít"
-    ],
-    "packaging": "500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
-    "images": [
-      {
-        "src": "/images/products/mega-cid.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/mega-cid",
-    "registration": {
-      "code": "01-061789",
-      "tccs": "01:2025/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
     }
   },
   {
@@ -3902,56 +4425,6 @@
     }
   },
   {
-    "slug": "pro-aq",
-    "name": "PRO AQ",
-    "tagline": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
-    "category": "thuc-an-bo-sung",
-    "symptoms": [
-      "gan-ruot",
-      "mem-vo",
-      "tieu-hoa"
-    ],
-    "symscore": {
-      "gan-ruot": 10,
-      "mem-vo": 4,
-      "tieu-hoa": 2
-    },
-    "uses": [
-      "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
-      "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
-      "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
-    ],
-    "dose": [
-      "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
-      "Trộn vào thức ăn hằng ngày: 5g/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
-      "Liều dùng gấp đôi đối với tôm, cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm, cá đứt khúc. Trộn cho ăn đến khi đường ruột tôm, cá trở lại bình thường.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Bacillus spp (min): 1 × 10⁹ CFU/kg",
-      "Bacillus licheniformis: định danh (+)",
-      "Bacillus megaterium: định danh (+)",
-      "Bacillus mesentericus: định danh (+)",
-      "Bacillus subtilis: định danh (+)",
-      "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
-    ],
-    "packaging": "454g, 500g, 1kg, 2kg, 5 kg, 10kg",
-    "images": [
-      {
-        "src": "/images/products/pro-aq.webp",
-        "w": 532,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/pro-aq",
-    "registration": {
-      "code": "01-028280",
-      "tccs": "87:2021/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
-    }
-  },
-  {
     "slug": "prolac",
     "name": "PROLAC",
     "tagline": "Nong to đường ruột, hỗ trợ ngừa phân trắng, tăng trọng nhanh",
@@ -3990,53 +4463,6 @@
       "code": "01-001524",
       "tccs": "40:2020/NOBEN",
       "shelfLife": null
-    }
-  },
-  {
-    "slug": "prozyme",
-    "name": "PROZYM",
-    "tagline": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
-    "category": "thuc-an-bo-sung",
-    "symptoms": [
-      "gan-ruot",
-      "tieu-hoa",
-      "mem-vo"
-    ],
-    "symscore": {
-      "gan-ruot": 10,
-      "tieu-hoa": 8,
-      "mem-vo": 1
-    },
-    "uses": [
-      "Bổ sung lợi khuẩn vào thức ăn, giúp tôm, cá tiêu hóa và hấp thụ tốt thức ăn",
-      "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
-      "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
-    ],
-    "dose": [
-      "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
-      "Trộn vào thức ăn hằng ngày: 5g/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
-      "Liều dùng gấp đôi đối với tôm, cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm, cá đứt khúc. Trộn cho ăn đến khi đường ruột tôm, cá trở lại bình thường.",
-      "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-      "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
-    ],
-    "composition": [
-      "Amylase (min): 30.000 IU/kg",
-      "Protease (min): 35.000 IU/kg",
-      "Chất đệm (dextrose) vừa đủ: 1.000 g"
-    ],
-    "packaging": "454g, 500g, 1kg, 2kg, 5 kg, 10kg",
-    "images": [
-      {
-        "src": "/images/products/prozyme.webp",
-        "w": 533,
-        "h": 1009
-      }
-    ],
-    "old_url": "https://thuocthuysannoben.com/products/prozyme",
-    "registration": {
-      "code": "01-002234",
-      "tccs": "65:2020/NOBEN",
-      "shelfLife": "24 tháng kể từ ngày sản xuất"
     }
   },
   {

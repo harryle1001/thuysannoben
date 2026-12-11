@@ -2282,3 +2282,31 @@ html.has-sunrise body { background: transparent; }
 .quote-badge { left: calc(16px + 56px + 12px + env(safe-area-inset-left, 0px)); }
 @media (max-width: 760px) { .quote-badge { left: calc(16px + 52px + 10px + env(safe-area-inset-left, 0px)); } }
 .float-chat__btn .float-chat__tip .vn-flag { width: 18px; height: 12px; fill: initial; }
+
+/* 12/2026: sản phẩm mới (19 SP bao bì mới) — dải banner vuốt ngang, nhãn "Mới", ảnh banner ở trang sản phẩm */
+.pcard__new {
+  position: absolute; top: var(--space-2); left: var(--space-2); z-index: 2;
+  padding: 0.236em 0.618em; border-radius: 999px;
+  background: var(--sun); color: var(--link);
+  font-weight: 800; font-size: var(--step--1); letter-spacing: 0.04em; line-height: 1.618;
+  box-shadow: 0 6px 16px -10px rgba(11, 35, 71, 0.6);
+}
+.newprod__track {
+  list-style: none; display: grid; grid-auto-flow: column; grid-auto-columns: 61.8%;
+  gap: var(--space-5); overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; padding-bottom: var(--space-3); scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+@media (min-width: 680px) { .newprod__track { grid-auto-columns: 38.2%; } }
+@media (min-width: 1100px) { .newprod__track { grid-auto-columns: calc((100% - 2 * var(--space-5)) / 3.236); } }
+.newprod__item { scroll-snap-align: start; }
+.newprod__item a { display: grid; gap: var(--space-2); color: inherit; text-decoration: none; }
+.newprod__img { position: relative; display: block; border-radius: var(--radius-m); overflow: hidden; box-shadow: inset 0 0 0 1px var(--line); }
+.newprod__img img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; transition: transform 424ms var(--ease); }
+.newprod__item a:hover .newprod__img img { transform: scale(1.03); }
+.newprod__name { font-weight: 800; font-size: var(--step-2); line-height: 1.272; }
+.newprod__meta { color: var(--muted); font-size: var(--step--1); line-height: 1.618; }
+.product__banner { position: relative; display: block; border-radius: var(--radius-m); overflow: hidden; box-shadow: 0 26px 42px -30px rgba(11, 35, 71, 0.55); grid-column: 1 / -1; }
+.product__banner img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; }
+@media (prefers-reduced-motion: reduce) { .newprod__img img { transition: none; } }
+.product__banner .pcard__new, .newprod__img .pcard__new { top: auto; bottom: var(--space-3); left: var(--space-3); }
