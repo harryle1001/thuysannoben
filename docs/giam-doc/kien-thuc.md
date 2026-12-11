@@ -17,6 +17,8 @@
 
 - 2026-12-11: Chữ trang trí trên nhãn (huy hiệu, khẩu hiệu) cũng là công bố — "công nghệ cao", "số 1", "diệt" cần căn cứ (chứng nhận/TCCS). Soát nhãn phải đọc cả SVG/huy hiệu trong build.js, không chỉ file thành phần JSON.
 
+- 2026-12-12: Bao bì mới dùng lại tên/mã cũ dễ kéo theo nội dung cũ: MEGA CID NEW mang liều+thành phần MEGA CID 62:2020; PRO ALGA NEW mượn mã của SUPER CUT ALGA. Soát SP mới: đối chiếu mã tiếp nhận với ho-so-san-pham/data.json và kiểm 2 SP không trùng mã.
+
 ## Thị trường
 - Xuất khẩu tôm 9T/2026 ~3,7 tỷ USD, +11% (VASEP qua VOV); VN chịu áp lực giá (Vietnam Seafood Summit 11/11/2026, Tiền Phong). Giá tôm thẻ tháng 11/2026 theo size: vẫn chưa có số.
 - Miền Nam 11–3 là mùa bệnh tôm (dự thảo KH PCDB 2026, Cục Thủy sản/Cà Mau, 3/2026) — giả thuyết nguồn, chưa mở bản gốc.

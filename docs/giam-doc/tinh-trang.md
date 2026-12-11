@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-12 — NGÀY
+- 7 commit: #30 đưa 19 SP bao bì mới lên web (thêm VH-GLUBENCO PRO, PRO ALGA NEW, HEPAPLUS, PREMIX ORA), link Shopee chân trang; #31–35 ~500 ảnh sàn (public/images/lazada, anh-san-3..7); thẻ Zalo. Không SP nào trong HIDDEN, không thấy khóa bí mật. Web chạy 1,2 s.
+- CẦN SỬA (đang công khai): PRO ALGA NEW `content/products.json:292` mã 02-000889 trùng SUPER CUT ALGA (:2434) — hồ sơ: mã này là SUPER CUT ALGA TCCS 23:2020, liều 100 g/1.500 m³; web ghi 09:2026, 227 g/1.500 m³.
+- CẦN SỬA: MEGA CID NEW `:1077-1119` (01-061789, TCCS 01:2025 nhóm khoáng-vitamin, liều 1-3 ml/kg) — web chép liều/thành phần acid của MEGA CID cũ 62:2020 và dòng :1093 "kết hợp để trị bệnh".
+- Tồn: KIA C TẠT, BEN IQ, HEPAPLUS đã lên web dù chưa thấy tờ TCCS gốc; repo phình thêm ~500 ảnh sàn.
+
 ## 2026-12-11 — NGÀY
 - 9 commit: trang /chung-nhan thêm 6 khung giấy gốc (ISO, 3 hợp quy, thử nghiệm HEPATOL-V/G7 — không SP nào trong HIDDEN); còn lại chỉ `brand/` (nhãn vi sinh "1 x 10⁹ cfu/kg", bỏ chữ Zalo, huy hiệu vi sinh, bộ nhà in, ảnh Shopee). Web ĐẠT, 1,3 s, không thấy khóa bí mật.
 - CẦN SỬA (nhãn, trước in): huy hiệu "VI SINH ✦ CÔNG NGHỆ CAO" (`brand/bo-nhan-T/sang/build.js`, commit 4354514/e36fd97) — "công nghệ cao" là cụm từ có chứng nhận theo luật; không có trong TCCS → đổi chữ (vd "Vi sinh Bacillus").
