@@ -26,3 +26,5 @@
 - Mỹ ra kết luận cuối POR20 thuế chống bán phá giá tôm VN ngày 3/11/2026 (vnbusiness.vn); mức chung 25,76% (VCCI, 15/5/2026).
 - QCVN 97:2025/BNNMT về hóa chất, chế phẩm xử lý môi trường hiệu lực 25/5/2026 (thuvienphapluat.vn) — cần soát nhãn theo QCVN này.
 - Giá/khuyến mãi chế phẩm vi sinh đối thủ: chưa tìm được trên web.
+
+- 2026-12-13: Lỗi TCCS không nằm yên ở một chỗ — sửa web chưa xong thì nhãn sai đã lan sang ảnh sàn (MEGA CID NEW "Propionic acid 10%" trên ảnh v8). Ảnh có in nhãn cũng là nội dung sản phẩm: chốt tờ TCCS + nhãn gốc TRƯỚC, rồi mới làm ảnh/banner hàng loạt; SP chưa chốt thì không đưa vào đợt ảnh.

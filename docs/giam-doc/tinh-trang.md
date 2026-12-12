@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-13 — NGÀY
+- 4 commit: #36 script xuất file in decal (`brand/bo-nhan-T/sang/file-in-decal.py`); #37 tệp xác minh Zalo Platform (`public/zalo_verifier…html`, mã xác minh công khai, không phải khóa bí mật); #38–39 ảnh sàn v8 `public/images/anh-san-8/` (40 ảnh, trang web không dùng tới). Không SP nào trong HIDDEN. Web chạy 1,3 s.
+- CẦN SỬA (ảnh sàn, sắp đăng): `anh-san-8/mega-cid-new/mega-cid-new-5.jpg` nhãn ghi "ACID HỮU CƠ · Propionic acid 10%" — trái TCCS 01:2025 (nhóm khoáng-vitamin) như lệch 12/12; 9/40 ảnh thuộc 5 SP chưa chốt TCCS (BEN IQ, KIA C TẠT, MEGA CID NEW, PRO ALGA NEW, HEPAPLUS).
+- `pro-alga-new-7.jpg` ghi "Cu (CuSO4.5H2O) 1.000 ppm" — mã 02-000889 vẫn trùng SUPER CUT ALGA, chưa xác nhận.
+- Tồn: lỗi web PRO ALGA NEW `content/products.json:292`, MEGA CID NEW `:1077-1119` (12/12) chưa sửa.
+
 ## 2026-12-12 — NGÀY
 - 7 commit: #30 đưa 19 SP bao bì mới lên web (thêm VH-GLUBENCO PRO, PRO ALGA NEW, HEPAPLUS, PREMIX ORA), link Shopee chân trang; #31–35 ~500 ảnh sàn (public/images/lazada, anh-san-3..7); thẻ Zalo. Không SP nào trong HIDDEN, không thấy khóa bí mật. Web chạy 1,2 s.
 - CẦN SỬA (đang công khai): PRO ALGA NEW `content/products.json:292` mã 02-000889 trùng SUPER CUT ALGA (:2434) — hồ sơ: mã này là SUPER CUT ALGA TCCS 23:2020, liều 100 g/1.500 m³; web ghi 09:2026, 227 g/1.500 m³.
