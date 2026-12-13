@@ -17,16 +17,17 @@ Giám đốc cập nhật Thứ Hai (phương án doanh thu) và ngày 1 hằng 
 - Chưa có mục tiêu số → không chấm được. Đã làm trên web: sửa TCCS theo CSDL Cục, +15 bài kiến thức, PDF tuyển đại lý 6 trang. Doanh thu thật: chưa có số.
 
 ## Phương án doanh thu
-Xếp hạng 30/11/2026 (tuần 1), giữ nguyên 1/12. Lý do: miền Nam tháng 11–3 là mùa bệnh (EHP, AHPND, phân trắng — KH PCDB 2026); giá tôm thấp nên nhà nuôi siết chi phí → bán phòng bệnh rẻ, qua đại lý sẵn có, ít vốn nhất.
+Xếp hạng 14/12/2026 (tuần 3). Giữ thứ tự 1-2, phương án 3 đổi thành sàn TMĐT (đã có link Shopee trên web + ~500 ảnh sàn). Lý do: tháng 12–1 là vụ nghịch/rét miền Nam, nhà nuôi giữ ao qua Tết → cần vi sinh, khoáng, xử lý nước; giá tôm 2026 thấp (Tuổi Trẻ 8/2026: giảm 10–25%) nên nhà nuôi siết chi phí; QCVN 97:2025 hiệu lực 25/5/2026 + TT 16/2026 (9/3/2026) → hàng có công bố hợp quy là lợi thế. Đối thủ: chưa thấy khuyến mãi đại lý công khai tháng 12 (tìm 14/12).
 
-| # | Phương án | Ai trả | Giá/biên | Chi phí | Ước tính/tháng (giả định) | Rủi ro | Bước đầu | Trạng thái |
+| # | Phương án | Ai trả | Giá/biên | Chi phí | Ước tính/tháng (giả định) | Rủi ro | Bước đầu tuần này | Trạng thái |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Chiến dịch "phòng bệnh vụ nghịch" qua đại lý hiện có + đại lý mới: bộ vi sinh + men + beta-glucan/vitamin (không kháng sinh) kèm bài kỹ thuật web và PDF tuyển đại lý | Đại lý cấp 1/2 | giả thuyết: chiết khấu đại lý như hiện hành | in tờ rơi, mẫu thử, công nợ | chưa ước tính — cần số đại lý đang mua + doanh số 11/2025 | công nợ kéo dài khi giá tôm thấp | phòng KD gửi PDF + 3 sản phẩm qua Zalo cho 10 đại lý Cà Mau/Bạc Liêu/Sóc Trăng, ghi phản hồi | ĐỀ XUẤT |
-| 2 | Gia công OEM cho đại lý/thương hiệu nhỏ muốn hàng riêng giá rẻ | Doanh nghiệp | giả thuyết | sản xuất, hồ sơ công bố | chưa ước tính | phụ thuộc vài khách; khách tự lo mã số | soạn bảng giá gia công 3 dạng | ĐỀ XUẤT |
-| 3 | Bán trực tiếp nhà nuôi qua bài kỹ thuật/video + Zalo | Nhà nuôi | giả thuyết | nội dung, giao hàng | chưa ước tính | giành khách của đại lý | gắn nút Zalo + đại lý gần nhất cuối mỗi bài bệnh | ĐỀ XUẤT |
+| 1 | "Giữ ao qua rét – vụ Tết" qua đại lý: vi sinh + khoáng + EDTA + men, báo giá thùng, PDF tuyển đại lý | Đại lý cấp 1/2 | giả thuyết: chiết khấu hiện hành | mẫu thử, công nợ | chưa ước tính — vẫn thiếu số đại lý + doanh số 12/2025 (hạn 15/12) | công nợ kéo dài khi giá tôm thấp | KD gửi PDF + báo giá thùng 3 SP cho 10 đại lý Cà Mau/Bạc Liêu/Sóc Trăng, đơn đầu trả ngay | ĐỀ XUẤT |
+| 2 | Gia công OEM bột/nước/viên | Doanh nghiệp, đại lý muốn hàng riêng | giả thuyết | sản xuất, hồ sơ | chưa ước tính | ít khách, khách tự lo mã số | chốt bảng giá 3 dạng (hạn 31/12) | ĐỀ XUẤT |
+| 3 | Sàn TMĐT (Shopee) + Zalo cho nhà nuôi nhỏ lẻ | Nhà nuôi | giả thuyết: giá lẻ, trừ phí sàn | phí sàn, giao hàng | chưa ước tính | SP chưa chốt TCCS (BEN IQ, HEPAPLUS, MEGA CID NEW, PRO ALGA NEW, KIA C TẠT) lên sàn → bị báo cáo/gỡ | chỉ đăng SP đã khớp TCCS; ghi số đơn/tuần | ĐỀ XUẤT |
 
 ## Quyết định đang chờ chủ công ty
 - (1/12) Duyệt 3 mục tiêu quý ở trên (hoặc sửa số).
 - (1/12) Chiết khấu khung cho đại lý mới + hạn công nợ tối đa (đề xuất: đơn đầu trả ngay, sau đó ≤ 30 ngày) — giả thuyết, chờ anh.
 - (30/11) Số TCCS AQUALAC-FS / PRO AQ / BIOZYME: commit bfeb7d0 đổi 2020 → 2021 theo CSDL Cục Thủy sản; file đối chiếu TCCS ghi 86:2020. Theo bản nào? Cần xem tờ TCCS gốc.
 - (30/11) Cho giám đốc số liệu thật: số đại lý đang mua, doanh số tháng 11–12/2025, chiết khấu, công nợ quá hạn — để ước tính phương án 1.
+- (14/12) Chỉ cho đăng sàn/ảnh sàn các SP đã có tờ TCCS gốc? (anh-san-9 có BEN IQ, HEPAPLUS chưa chốt.)

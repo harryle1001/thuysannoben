@@ -2,6 +2,11 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-14 — TUẦN 3
+- 5 commit: #40–41 decal 19 nhãn (chỉ brand/); #42–43 hotline web 0934 246 420 (origin đúng, web thật đúng; bản local nhánh claude/render-noben còn 0913 — chưa pull); #44 anh-san-9 (9 ảnh, trang web không dùng). Không SP HIDDEN, không khóa bí mật. Web 1,4 s.
+- Rủi ro: anh-san-9 có BEN IQ, HEPAPLUS (chưa có tờ TCCS). Tồn: PRO ALGA NEW `content/products.json:292`, MEGA CID NEW `:1077-1119`.
+- Chiến lược: giữ hạng 1 đại lý · 2 OEM · 3 đổi sang sàn TMĐT. Hạn số liệu nền 15/12 sắp trễ.
+
 ## 2026-12-13 — NGÀY
 - 4 commit: #36 script xuất file in decal (`brand/bo-nhan-T/sang/file-in-decal.py`); #37 tệp xác minh Zalo Platform (`public/zalo_verifier…html`, mã xác minh công khai, không phải khóa bí mật); #38–39 ảnh sàn v8 `public/images/anh-san-8/` (40 ảnh, trang web không dùng tới). Không SP nào trong HIDDEN. Web chạy 1,3 s.
 - CẦN SỬA (ảnh sàn, sắp đăng): `anh-san-8/mega-cid-new/mega-cid-new-5.jpg` nhãn ghi "ACID HỮU CƠ · Propionic acid 10%" — trái TCCS 01:2025 (nhóm khoáng-vitamin) như lệch 12/12; 9/40 ảnh thuộc 5 SP chưa chốt TCCS (BEN IQ, KIA C TẠT, MEGA CID NEW, PRO ALGA NEW, HEPAPLUS).
@@ -53,7 +58,4 @@
 - Lệch: TCCS AQUALAC-FS/PRO AQ/BIOZYME 2021 (web, CSDL) vs 86:2020 (`38 TCCS-TA tccs/Doi chieu bao gia - TCCS.html:73`) → chờ anh.
 - Ảnh bìa tên `su-dung-prazi-s-...` (sản phẩm ẩn) vẫn dùng ở `content/kien-thuc/benh-hoai-tu-gan-tuy-nhp-tren-tom.md:9`, `gan-tuy-tom-cau-tao-chuc-nang-cach-kiem-tra.md:9`.
 - Xếp hạng phương án: 1 đại lý mùa bệnh · 2 OEM · 3 trực tiếp. Chưa có số doanh thu thật.
-
-## 2026-11-30 — nhận việc
-- Giám đốc `giam-doc-noben` (Opus) + `nv-nghien-cuu` (Haiku). Báo cáo chung lúc 3:33.
-- Repo có 43 thay đổi chưa commit — giám đốc chỉ đọc, không đụng.
+

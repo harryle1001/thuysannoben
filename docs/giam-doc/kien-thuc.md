@@ -28,3 +28,5 @@
 - Giá/khuyến mãi chế phẩm vi sinh đối thủ: chưa tìm được trên web.
 
 - 2026-12-13: Lỗi TCCS không nằm yên ở một chỗ — sửa web chưa xong thì nhãn sai đã lan sang ảnh sàn (MEGA CID NEW "Propionic acid 10%" trên ảnh v8). Ảnh có in nhãn cũng là nội dung sản phẩm: chốt tờ TCCS + nhãn gốc TRƯỚC, rồi mới làm ảnh/banner hàng loạt; SP chưa chốt thì không đưa vào đợt ảnh.
+
+- 2026-12-14: Tìm web tin ngành theo tuần gần như không ra giá tôm/dịch bệnh mới (báo đăng chậm, tóm tắt cũ dễ lẫn năm). Số giá tôm tuần phải lấy từ đại lý/thương lái mình — biến đại lý thành nguồn tin hằng tuần, vừa giữ quan hệ.
