@@ -23,3 +23,4 @@ __pycache__/
 
 # Bảng giá nội bộ (giá NET) – không đưa lên git
 brand/bo-nhan-T/sang/out-chuan/BANG-GIA-NET-*.xlsx
+brand/bo-nhan-T/sang/out-decal/

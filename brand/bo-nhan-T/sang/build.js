@@ -200,6 +200,8 @@ const cau = (x) => { let t = String(x).trim().replace(/\.{3,}/g, '…').replace(
 const vn = (d) => (/việt nam\s*$/i.test(d) ? d : `${String(d).trim().replace(/[,.]\s*$/, '')}, Việt Nam`);
 // Dòng "lưu ý" (Lưu ý, ngưng trước thu hoạch, thời hạn sử dụng, lắc đều, ủ sục khí…) tách sang mục Lưu ý ở mặt trái.
 const LUU_Y = /^(lưu ý|ngưng sử dụng|thời hạn sử dụng|lắc đều|lắc kỹ|có thể ủ|không sử dụng)/i;
+// Bản in decal (IN_DECAL=1): bỏ bóng đổ mềm (raster xám dưới chữ/logo, in ra bị nhòe quanh chữ trắng); chữ trắng sạch, nét gọn.
+const IN_DECAL_CSS = '.name{text-shadow:none!important}.logo,.vs-badge{filter:none!important}';
 const hdsd = (p) => p.huong_dan.filter((x) => !/tránh xa trẻ em|tầm tay trẻ em/i.test(x));
 const luuY = (p) => hdsd(p).filter((x) => LUU_Y.test(x.trim())).map((x) => x.trim().replace(/^lưu ý\s*:\s*/i, ''));
 function left(p) {
@@ -377,7 +379,7 @@ ${KIEU === 'chuan' ? `.ic-tem{position:absolute;left:0;right:0;top:${BLEED + H *
 }
 
 function html(p, c) {
-  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${esc(p.ten)} – ${esc(c.ten)}</title><style>${css(c)}</style></head>
+  return `<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>${esc(p.ten)} – ${esc(c.ten)}</title><style>${css(c)}${process.env.IN_DECAL === '1' ? IN_DECAL_CSS : ''}</style></head>
 <body><div class="sheet bleed">${left(p)}${front(p, c)}${right(p)}${bands(c, 't')}${bands(c, 'b')}</div>
 <script>
 window.__doFit=()=>{
