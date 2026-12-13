@@ -26,7 +26,7 @@ const PHI = 1.61803, B = 3, M = 6; // tràn lề, vùng dấu xén (mm)
     const [W, H] = KT.tui[p.the_tich] || KT.tui_mac_dinh;
     const SEAL = H / PHI ** 5, BOT = H / PHI ** 7, CH = H - SEAL - BOT, FW = +(100 * W / CH).toFixed(1), k = CH / 100, u = SEAL / 18;
     const col = MAUSP[p.slug] || MAU[p.loai] || '#0c2a63';
-    const ink = process.env.MAU_JSON ? col : '#0c2a63', nen = process.env.MAU_JSON ? '#f6f1e6' : '#fff';
+    const ink = process.env.MAU_JSON ? col : '#0c2a63', nen = process.env.MAU_JSON ? (process.env.IN_DECAL === '1' ? '#ffffff' : '#f6f1e6') : '#fff'; // decal: mặt sau nền trắng (anh chốt 13/12)
     const html = fs.readFileSync(path.join(TUI, '..', `nhan-tui-${FW}`, `${p.slug}-concept-t.html`), 'utf8');
     await page.setContent(html, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
