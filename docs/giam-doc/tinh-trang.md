@@ -4,6 +4,7 @@
 
 ## 2026-12-10 — NGÀY
 - 20 commit: hotline đổi 0913 489 429 (Zalo/WhatsApp 0934 246 420), bỏ chatbot, link FB/TikTok, llms.txt, tiêu đề SEO, bài VinaCert 6 SP (không SP nào trong HIDDEN), lõi `src/phi.js`, nhãn BACPOWER/PRAWNZYME/PRO ALGA NEW, báo giá men vi sinh. Không sót hotline cũ, không thấy khóa bí mật → web ĐẠT, 0,7 s.
+- 13/12: hotline web đổi sang 0934 246 420 (trùng Zalo/WhatsApp), PR #42.
 - CẦN SỬA (nhãn, chưa in): PRO ALGA NEW `brand/bo-nhan-T/nhan/san-pham-son-ha.json` lấy liều/công dụng "như SUPER CUT ALGA"; kho TCCS không có tờ PRO ALGA NEW/02-000889 → cần tờ gốc trước khi in.
 - Báo giá `brand/bao-gia/men-vi-sinh.js:29` THUNG chai 20, gói 30 cố định: chai 500 ml (30/thùng), gói 227 g loại 50 gói chưa tách.
 - Tồn: ảnh bìa tên prazi 2 bài; lệch năm TCCS 2020/2021; KIA C TẠT listing.
