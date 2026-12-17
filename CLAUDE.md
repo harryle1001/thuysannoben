@@ -26,3 +26,6 @@ Từ 20/11/2026, mọi nội dung về sản phẩm (thành phần, công dụng
 For unfamiliar or complex features, research existing open-source projects on GitHub before implementing. Compare their approaches, architecture, licenses, and trade-offs. Choose the most suitable solution for the current project instead of reinventing the wheel.
 - Tính năng lạ/phức tạp: tìm 2–3 dự án GitHub, so cách làm, giấy phép (ưu tiên MIT/Apache/BSD), độ mới, số sao; chọn cái hợp nhất rồi mới viết.
 - Đọc mã trước khi cài/chép; nguồn đáng ngờ thì hỏi anh. Ghi nguồn + giấy phép trong commit/PR.
+
+# SEO (17/12/2026)
+Định hướng SEO chung 3 công ty (chia từ khóa, kế hoạch bài, vai agent, cách audit): repo Obsidian-Vault `chung/seo-3-cty.md`. Sau mỗi đợt sửa web, chạy audit `cong-cu/seo-audit/crawl.py` trong vault.
