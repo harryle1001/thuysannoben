@@ -21,3 +21,8 @@ Từ 20/11/2026, mọi nội dung về sản phẩm (thành phần, công dụng
 # Lõi code φ (khóa cứng 10/12/2026)
 - Hằng số và thang token dùng chung: `src/phi.js` (PHI, SPACE, TYPE, DURATION, BREAKPOINT, SPLIT, RATIO, step, split, xpForLevel). CSS: biến `--phi` và các thang trong `:root` của `public/css/main.css`.
 - Code mới (server, script, ảnh, animation, game) lấy số từ thang này, không viết số tùy tiện. Không ghi chữ nhắc quy tắc lên trang khách.
+
+# Tìm mã nguồn mở trước khi tự viết (anh chốt 17/12/2026, mọi phiên)
+For unfamiliar or complex features, research existing open-source projects on GitHub before implementing. Compare their approaches, architecture, licenses, and trade-offs. Choose the most suitable solution for the current project instead of reinventing the wheel.
+- Tính năng lạ/phức tạp: tìm 2–3 dự án GitHub, so cách làm, giấy phép (ưu tiên MIT/Apache/BSD), độ mới, số sao; chọn cái hợp nhất rồi mới viết.
+- Đọc mã trước khi cài/chép; nguồn đáng ngờ thì hỏi anh. Ghi nguồn + giấy phép trong commit/PR.
