@@ -1,0 +1,29 @@
+# Nhóm sản phẩm → nền Flow (10/12). Ký hiệu để gọi: A sát trùng, B vi sinh, C khoáng, D dinh dưỡng.
+# Dưới mỗi hình gửi anh: tên SP, quy cách, ký hiệu.
+
+## A – Sát trùng, xử lý nước (nền aqua)
+A1 SUPER AQUA 80 1L | super-aqua-80_1L_tach-nen_chai_truoc.png
+A2 VH-GLUBENCO PRO 1L | vh-glubenco-pro_1L_tach-nen_chai_truoc.png
+A3 BEN IQ 1L | ben-iq_1L_tach-nen_chai_truoc.png
+A4 MEGA CID NEW 500ml | mega-cid-new_500ml_tach-nen_chai_truoc.png
+
+## B – Vi sinh (nền xanh lá sinh học)
+B1 BACPOWER 227g (túi decal) | bacpower_227g_decal_truoc.jpg
+B2 PRAWNZYME 227g (túi decal) | prawnzyme_227g_decal_truoc.jpg
+B3 PRO AQ 500g (túi decal) | pro-aq_500g_decal_truoc.jpg
+B4 AQUA BIOTIC 1L | aqua-biotic_1L_tach-nen_chai_truoc.png
+
+## C – Khoáng, xử lý đáy, tảo (nền đá cát khoáng)
+C1 EDTA 99 3kg (bao) | edta-99_3kg_tach-nen_bao_truoc.png
+C2 KIA C TẠT 5kg (bao) | kia-c-tat_5kg_tach-nen_bao_truoc.png
+C3 BIO PREMIX 5kg (bao) | bio-premix_5kg_tach-nen_bao_truoc.png
+C4 SUPER YUCCA 1L | super-yucca_1L_tach-nen_chai_truoc.png
+C5 PRO ALGA NEW 227g (túi decal) | pro-alga-new_227g_decal_truoc.jpg
+C6 DE-ZOO 1L | de-zoo_1L_tach-nen_chai_truoc.png
+
+## D – Dinh dưỡng, bổ gan (nền hổ phách)
+D1 HEPALIVER-FS 1L | hepaliver-fs_1L_tach-nen_chai_truoc.png
+D2 HEPAPLUS 1L | hepaplus_1L_tach-nen_chai_truoc.png
+D3 AMINOVIT 1L | aminovit_1L_tach-nen_chai_truoc.png
+D4 PREMIX ORA 1L | premix-ora_1L_tach-nen_chai_truoc.png
+D5 PROZYM 500g (túi decal) | prozym_500g_decal_truoc.jpg
