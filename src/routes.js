@@ -394,7 +394,7 @@ router.get('/san-pham/:slug', (req, res, next) => {
   const tagS = strip(p.tagline), use0 = strip(p.uses[0]);
   const lead = use0 && use0.toLowerCase() !== tagS.toLowerCase() && !use0.toLowerCase().startsWith(tagS.toLowerCase().slice(0, 30)) ? `${tagS}. ${use0}` : tagS;
   const hc = strip((p.composition || [])[0]).replace(/\s*\(min\)/i, '').replace(/:\s*/, ' ');
-  const desc = `${p.name}: ${lead}.${hc ? ` Thành phần: ${hc}.` : ''}${p.packaging ? ` Quy cách: ${strip(p.packaging)}.` : ''} Nhà máy Noben ISO 9001:2015, gọi ${c.company.hotline}.`;
+  const desc = `${p.name}: ${lead}.${hc ? ` Thành phần: ${hc}.` : ''}${p.packaging ? ` Quy cách: ${strip(p.packaging)}.` : ''} Nhà máy ISO 9001:2015, gọi ${c.company.hotline}.`;
   const related = c.relatedProducts(p, 10);
   const solutions = p.symptoms.map((s) => c.symptomBySlug[s] && c.symptomBySlug[s].solution).filter(Boolean);
   const faq = productFaq(p, related, solutions);
