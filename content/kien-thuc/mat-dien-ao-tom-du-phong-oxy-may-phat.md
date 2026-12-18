@@ -91,7 +91,7 @@ Thể tích ao tính thế nào để ra đúng số kg, xem bài [cách tính t
 Sản phẩm Noben hỗ trợ sau sự cố (liều theo hồ sơ TCCS):
 
 - [VITA C TẠT](/san-pham/vita-c-tat) (TCCS 02:2022/NOBEN): hỗ trợ giảm stress, giảm sốc khi môi trường thay đổi. Khi tôm bị stress: **5 kg/2.000 m³ nước**, hòa tan rồi tạt đều khắp ao, mở quạt cho sản phẩm phân tán.
-- [SUPER YUCCA](/san-pham/super-yucca) (TCCS 08:2020/NOBEN): hấp thu khí độc NH₃. Khi ao có khí độc cao: **1 lít/3.000 đến 4.000 m³ nước**, pha loãng với 20 lít nước rồi tạt.
+- [SUPER YUCCA](/san-pham/super-yucca) (TCCS 08:2020/NOBEN): hấp thụ khí độc NH₃. Khi ao có khí độc cao: **1 lít/3.000 đến 4.000 m³ nước**, pha loãng với 20 lít nước rồi tạt.
 
 Xem thêm trang [giải pháp thiếu oxy, sốc stress](/giai-phap/thieu-oxy-soc-stress).
 

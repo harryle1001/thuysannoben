@@ -72,7 +72,7 @@ Cách làm đã được công bố:
 
 Xi phông lấy bùn ra khỏi ao, còn vi sinh giúp phân hủy phần chất thải mịn còn lại trên bạt và trong nước. Dùng theo hướng dẫn trên nhãn:
 
-- [SUPER YUCCA](/san-pham/super-yucca): hấp thu khí độc NH₃, hỗ trợ cấp cứu khi tôm nổi đầu do khí độc.
+- [SUPER YUCCA](/san-pham/super-yucca): hấp thụ khí độc NH₃, hỗ trợ cấp cứu khi tôm nổi đầu do khí độc.
 - [VITA C TẠT](/san-pham/vita-c-tat): vitamin C tạt xuống ao, hỗ trợ chống sốc, giảm stress khi môi trường thay đổi hoặc khi tôm mới lột.
 
 Không dùng vi sinh cùng lúc với hóa chất diệt khuẩn. Quy đổi liều theo thể tích ao bằng [công cụ tính liều](/tinh-lieu), và xem thêm trang giải pháp [khí độc, đáy ao, nhớt bạt](/giai-phap/khi-doc-day-ao-nhot-bat). Ao có đáy bẩn kéo dài, bà con gọi/Zalo 0934 246 420 để kỹ thuật viên Noben tư vấn.

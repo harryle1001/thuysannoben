@@ -490,7 +490,7 @@
   {
     "slug": "super-yucca",
     "name": "SUPER YUCCA",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi",
+    "tagline": "Hấp thụ các khí độc NH3 trong ao nuôi",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -501,7 +501,7 @@
       "oxy-stress": 4
     },
     "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản.",
       "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc,"
     ],
     "dose": [
@@ -2348,7 +2348,7 @@
   {
     "slug": "super-bioca",
     "name": "SUPER BIOCA",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi thủy sản",
+    "tagline": "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -2359,7 +2359,7 @@
       "oxy-stress": 4
     },
     "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản.",
       "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc"
     ],
     "dose": [
@@ -2684,7 +2684,7 @@
   {
     "slug": "yucca-99",
     "name": "YUCCA 99",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi thủy sản",
+    "tagline": "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -2695,7 +2695,7 @@
       "oxy-stress": 4
     },
     "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản.",
       "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc"
     ],
     "dose": [

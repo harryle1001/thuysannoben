@@ -76,7 +76,7 @@ Không nên tạt hóa chất cắt tảo, diệt khuẩn trong lúc tôm đang 
 
 Nhiều trường hợp tôm nổi đầu do cả thiếu oxy lẫn khí độc. Lúc đó bà con kết hợp:
 
-- [SUPER YUCCA](/san-pham/super-yucca) để hấp thu khí độc NH3, hỗ trợ cấp cứu khi tôm nổi đầu do khí độc.
+- [SUPER YUCCA](/san-pham/super-yucca) để hấp thụ khí độc NH3, hỗ trợ cấp cứu khi tôm nổi đầu do khí độc.
 - [EDTA 99](/san-pham/edta-99) khi tôm nổi đầu, tấp mé do hàm lượng kim loại nặng cao, hoặc cần phân hủy dư lượng hóa chất.
 
 Mỗi sản phẩm dùng theo liều riêng trên nhãn. Nếu chưa rõ nguyên nhân, gọi kỹ thuật viên trước khi dùng nhiều loại cùng lúc.
