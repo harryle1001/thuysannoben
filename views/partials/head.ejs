@@ -10,7 +10,7 @@
   // mô tả tối đa ~158 ký tự: cắt ở cuối câu hoặc cuối từ, không để dở dang
   const desc = desc0.length <= 158 ? desc0 : (() => {
     // giữ trọn câu theo thứ tự, bỏ câu không vừa; nếu vẫn ngắn (<120) thì cắt theo từ để tận dụng chỗ
-    const ss = desc0.match(/[^.!?]+[.!?]+(\s|$)|[^.!?]+$/g) || [desc0];
+    const ss = desc0.match(/[\s\S]+?[.!?](?=\s|$)|[\s\S]+$/g) || [desc0]; // dấu chấm trong số (1.000 ppm, CuSO4.5H2O) không phải hết câu
     let out = ss[0].trim().length <= 158 ? ss[0].trim() : '';
     for (const s of ss.slice(1)) { const t = s.trim(); if (out && (out + ' ' + t).length <= 158) out += ' ' + t; }
     if (out.length >= 120) return out;

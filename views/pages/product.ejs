@@ -26,21 +26,21 @@
     <div class="product__views">
       <% if (p.labelImg) { %>
       <a class="product__view" href="<%= p.labelImg.src %>" data-lb="<%= p.labelImg.src %>" data-caption="Nhãn đầy đủ của <%= p.name %>">
-        <%- img(p.labelImg, { alt: '', sizes: '64px' }) %>
+        <%- img(p.labelImg, { alt: 'Nhãn đầy đủ ' + p.name, sizes: '64px' }) %>
         <span><strong>Xem nhãn đầy đủ</strong><small>Phóng to để đọc thành phần, liều dùng</small></span>
       </a>
       <% } %>
       <% if (p.cutout) { %>
       <a class="product__view" href="<%= p.image.src %>" data-lb="<%= p.image.src %>" data-caption="<%= p.name %>">
-        <%- img(p.image, { alt: '', sizes: '64px' }) %>
+        <%- img(p.image, { alt: 'Bao bì ' + p.name + ' ảnh 4K', sizes: '64px' }) %>
         <span><strong>Ảnh bao bì 4K</strong><small>Phóng to xem bao bì</small></span>
       </a>
       <% } %>
       <% if (p.banner) { %>
-      <a class="product__view" href="<%= p.image.src %>" data-lb="<%= p.image.src %>" data-caption="<%= p.name %>"><%- img(p.image, { alt: '', sizes: '64px' }) %><span><strong>Bao bì</strong><small><%= p.packaging %></small></span></a>
+      <a class="product__view" href="<%= p.image.src %>" data-lb="<%= p.image.src %>" data-caption="<%= p.name %>"><%- img(p.image, { alt: 'Bao bì ' + p.name + (p.packaging ? ' ' + p.packaging : ''), sizes: '64px' }) %><span><strong>Bao bì</strong><small><%= p.packaging %></small></span></a>
       <% } %>
       <% p.images.slice(1).forEach((im, i) => { %>
-      <a class="product__view" href="<%= im.src %>" data-lb="<%= im.src %>" data-caption="<%= p.name %>"><%- img(im, { alt: '', sizes: '64px' }) %><span><strong><%= p.banner && i === 0 ? 'Nhãn mặt trước' : 'Ảnh ' + (i + 2) %></strong></span></a>
+      <a class="product__view" href="<%= im.src %>" data-lb="<%= im.src %>" data-caption="<%= p.name %>"><%- img(im, { alt: p.name + ' ảnh ' + (i + 2), sizes: '64px' }) %><span><strong><%= p.banner && i === 0 ? 'Nhãn mặt trước' : 'Ảnh ' + (i + 2) %></strong></span></a>
       <% }) %>
     </div>
   </div>
