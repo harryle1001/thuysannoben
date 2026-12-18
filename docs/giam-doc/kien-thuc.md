@@ -1,6 +1,7 @@
 # Sổ kiến thức — Noben
 
-## Bài học
+- 2026-12-19: Commit SEO có thể thay đổi cách cắt mô tả và alt ảnh mà không thay dữ liệu TCCS; khi soát phải tách metadata khỏi nội dung sản phẩm, đồng thời kiểm số có dấu chấm như `1.000 ppm` và `CuSO4.5H2O` không bị cắt sai.
+
 - 2026-11-30: Nội dung sản phẩm theo hồ sơ TCCS (từ 20/11/2026); sản phẩm kháng sinh/trị ký sinh trùng ẩn khỏi web.
 
 - 2026-11-30: CSDL Cục Thủy sản và hồ sơ TCCS có thể lệch nhau (năm số TCCS) — luôn đối chiếu tờ TCCS gốc trước khi sửa web/nhãn. Tên file ảnh cũng là nội dung công khai: không để tên sản phẩm ẩn.
