@@ -29,3 +29,7 @@ For unfamiliar or complex features, research existing open-source projects on Gi
 
 # SEO (17/12/2026)
 Định hướng SEO chung 3 công ty (chia từ khóa, kế hoạch bài, vai agent, cách audit): repo Obsidian-Vault `chung/seo-3-cty.md`. Sau mỗi đợt sửa web, chạy audit `cong-cu/seo-audit/crawl.py` trong vault.
+
+# Phân việc rẻ cho OpenCode (anh chốt 18/12/2026, mọi phiên)
+- Việc lặp/rẻ (dịch, nháp mô tả, đổi tên file, sửa code nhỏ, tóm tắt): giao OpenCode + XAH DeepSeek V4.1 Flash trên máy SEVERLAB qua `opencode-cli` ("giao OpenCode: <việc> trong <repo>"), Claude kiểm lại kết quả rồi mới dùng.
+- Việc cần chuẩn (nhãn/TCCS, web khách thấy, quyết định, giá) giữ Claude, không giao OpenCode.
