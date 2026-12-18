@@ -76,7 +76,7 @@ Mô hình ở Bình Sơn (Quảng Ngãi, 2018) trên ao đất 5.000 m², hình 
 Đáy ao tôm vẫn tích tụ chất thải theo thời gian. Khi cần, các sản phẩm sau hỗ trợ đúng công dụng ghi trên nhãn:
 
 - [AQUA BAC](/san-pham/aqua-bac): phân hủy mùn bã hữu cơ, phân tôm ở đáy ao; giảm khí độc NH₃, H₂S, giảm mùi hôi.
-- [SUPER YUCCA](/san-pham/super-yucca): hấp thu khí độc NH₃, cấp cứu khi tôm nổi đầu do khí độc.
+- [SUPER YUCCA](/san-pham/super-yucca): hấp thụ khí độc NH₃, cấp cứu khi tôm nổi đầu do khí độc.
 
 Liều theo nhãn; dùng [công cụ tính liều](/tinh-lieu) để quy đổi theo diện tích, độ sâu ao. Cần tư vấn bố trí mô hình, bà con gọi/Zalo 0934 246 420 để kỹ thuật viên Noben hỗ trợ.
 

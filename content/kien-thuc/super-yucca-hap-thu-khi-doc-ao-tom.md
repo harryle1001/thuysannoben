@@ -3,7 +3,7 @@ title: 5 giờ sáng tôm nổi đầu vì khí độc: dùng SUPER YUCCA, yucca
 seo_title: SUPER YUCCA: yucca xử lý khí độc khi tôm nổi đầu
 description: Tôm nổi đầu lúc sáng sớm do khí độc NH3? SUPER YUCCA là yucca xử lý khí độc của NOBEN, hấp thu NH3, cấp cứu khi tôm nổi đầu. Các bước xử lý và liều đúng TCCS.
 category: san-pham
-keywords: SUPER YUCCA NOBEN, yucca xử lý khí độc, yucca cho ao tôm, hấp thu khí độc NH3, tôm nổi đầu buổi sáng, cấp cứu tôm nổi đầu do khí độc, saponin yucca cho tôm, xử lý NH3 ao tôm, khí độc đáy ao tôm thẻ, yucca nước cho ao nuôi, yucca xử lý khí độc Cà Mau, yucca xử lý khí độc Bạc Liêu, yucca xử lý khí độc Bến Tre
+keywords: SUPER YUCCA NOBEN, yucca xử lý khí độc, yucca cho ao tôm, hấp thụ khí độc NH3, tôm nổi đầu buổi sáng, cấp cứu tôm nổi đầu do khí độc, saponin yucca cho tôm, xử lý NH3 ao tôm, khí độc đáy ao tôm thẻ, yucca nước cho ao nuôi, yucca xử lý khí độc Cà Mau, yucca xử lý khí độc Bạc Liêu, yucca xử lý khí độc Bến Tre
 products: super-yucca, oxy-99, aqua-bac, edta-99
 date: 2026-11-22
 updated: 2026-11-22
@@ -36,9 +36,9 @@ Oxy là việc đầu tiên. Chạy hết quạt, máy sục khí, ưu tiên khu
 
 Khi tôm nổi đầu do thiếu oxy, bà con có thể dùng [OXY 99](/san-pham/oxy-99) theo liều trên nhãn (2 đến 3 kg/1.000 m³ nước, rải đều trực tiếp trên mặt ao).
 
-### Bước 3: Hấp thu khí độc bằng SUPER YUCCA
+### Bước 3: Hấp thụ khí độc bằng SUPER YUCCA
 
-[SUPER YUCCA](/san-pham/super-yucca) được dùng để hấp thu khí độc NH3 trong ao và hỗ trợ cấp cứu khi tôm nổi đầu do khí độc. Khi ao có khí độc cao, liều theo hồ sơ là **1 lít/3.000 đến 4.000 m³ nước**. Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao.
+[SUPER YUCCA](/san-pham/super-yucca) được dùng để hấp thụ khí độc NH3 trong ao và hỗ trợ cấp cứu khi tôm nổi đầu do khí độc. Khi ao có khí độc cao, liều theo hồ sơ là **1 lít/3.000 đến 4.000 m³ nước**. Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao.
 
 ### Bước 4: Ngưng cữ ăn sáng
 
@@ -106,7 +106,7 @@ Có. Hồ sơ sản phẩm hướng dẫn pha loãng với 20 lít nước rồi
 
 ### SUPER YUCCA có thay được quạt nước không?
 
-Không. Yucca hỗ trợ hấp thu khí độc NH3, còn oxy vẫn phải đến từ quạt, sục khí. Khi tôm nổi đầu, luôn bật quạt trước.
+Không. Yucca hỗ trợ hấp thụ khí độc NH3, còn oxy vẫn phải đến từ quạt, sục khí. Khi tôm nổi đầu, luôn bật quạt trước.
 
 ### Dùng SUPER YUCCA chung với vi sinh được không?
 
@@ -114,6 +114,6 @@ SUPER YUCCA xử lý khí độc tức thời, vi sinh xử lý nguồn sinh kh�
 
 ### Ao nuôi cá có dùng SUPER YUCCA được không?
 
-Được. Theo hồ sơ, sản phẩm hấp thu khí độc NH3 trong ao nuôi thủy sản.
+Được. Theo hồ sơ, sản phẩm hấp thụ khí độc NH3 trong ao nuôi thủy sản.
 
 Bà con đang gặp tôm nổi đầu, cần hướng dẫn ngay, gọi hoặc nhắn Zalo **0934 246 420**, hoặc tìm đại lý NOBEN gần nhất tại [trang đại lý](/dai-ly). Gửi câu hỏi chi tiết tại [liên hệ](/lien-he).

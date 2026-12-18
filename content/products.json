@@ -490,7 +490,7 @@
   {
     "slug": "super-yucca",
     "name": "SUPER YUCCA",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi",
+    "tagline": "Hấp thụ các khí độc NH3 trong ao nuôi",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -501,8 +501,8 @@
       "oxy-stress": 4
     },
     "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
-      "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc,"
+      "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ khí độc, hỗ trợ xử lý khi tôm nổi đầu do khí độc,"
     ],
     "dose": [
       "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi",
@@ -911,7 +911,7 @@
     "uses": [
       "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
       "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+      "Giúp phục hồi và chuyển màu gan, giúp hỗ trợ cải thiện các hiện tượng về gan."
     ],
     "dose": [
       "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
@@ -973,7 +973,7 @@
     "uses": [
       "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
       "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+      "Giúp phục hồi và chuyển màu gan, giúp hỗ trợ cải thiện các hiện tượng về gan."
     ],
     "dose": [
       "Trộn 3-5 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
@@ -1368,7 +1368,7 @@
   {
     "slug": "aqua-yucca",
     "name": "AQUA YUCCA",
-    "tagline": "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu, làm sạch môi trường",
+    "tagline": "Hấp thụ khí độc, hỗ trợ xử lý khi tôm nổi đầu, làm sạch môi trường",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -1381,7 +1381,7 @@
     "uses": [
       "Xử lý cải tạo môi trường ao nuôi trồng thủy sản, làm giảm khí độc NH3.",
       "Giúp làm trong nước, ổn định pH, gia tăng Oxy hòa tan.",
-      "Hỗ trợ cấp cứu nổi đầu do khí độc gây ra"
+      "Hỗ trợ xử lý nổi đầu do khí độc gây ra"
     ],
     "dose": [
       "Xử lý định kỳ: 1-2kg/1.000m<sup>3</sup> nước, định kỳ 7-10 ngày/lần",
@@ -2348,7 +2348,7 @@
   {
     "slug": "super-bioca",
     "name": "SUPER BIOCA",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi thủy sản",
+    "tagline": "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -2359,8 +2359,8 @@
       "oxy-stress": 4
     },
     "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
-      "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc"
+      "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ khí độc, hỗ trợ xử lý khi tôm nổi đầu do khí độc"
     ],
     "dose": [
       "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi",
@@ -2684,7 +2684,7 @@
   {
     "slug": "yucca-99",
     "name": "YUCCA 99",
-    "tagline": "Hấp thu các khí độc NH3 trong ao nuôi thủy sản",
+    "tagline": "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản",
     "category": "sinh-hoc",
     "symptoms": [
       "khi-doc",
@@ -2695,8 +2695,8 @@
       "oxy-stress": 4
     },
     "uses": [
-      "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
-      "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc"
+      "Hấp thụ các khí độc NH3 trong ao nuôi thủy sản.",
+      "Hấp thụ khí độc, hỗ trợ xử lý khi tôm nổi đầu do khí độc"
     ],
     "dose": [
       "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi",
@@ -3276,7 +3276,7 @@
   {
     "slug": "vita-c-tat",
     "name": "VITA C TAT NEW",
-    "tagline": "Vitaminc tạt xuống ao, chống sốc giảm stress cho tôm, cá",
+    "tagline": "Vitamin C tạt xuống ao, chống sốc giảm stress cho tôm, cá",
     "category": "khoang-chat",
     "symptoms": [
       "oxy-stress",
@@ -4071,7 +4071,7 @@
     "uses": [
       "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
       "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm, cá",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+      "Giúp phục hồi và chuyển màu gan, giúp hỗ trợ cải thiện các hiện tượng về gan."
     ],
     "dose": [
       "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
@@ -4207,7 +4207,7 @@
     "uses": [
       "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
       "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm, cá",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+      "Giúp phục hồi và chuyển màu gan, giúp hỗ trợ cải thiện các hiện tượng về gan."
     ],
     "dose": [
       "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
@@ -4351,7 +4351,7 @@
     "uses": [
       "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
       "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm, cá",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+      "Giúp phục hồi và chuyển màu gan, giúp hỗ trợ cải thiện các hiện tượng về gan."
     ],
     "dose": [
       "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
@@ -4788,7 +4788,7 @@
     "uses": [
       "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm, cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
       "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm, cá",
-      "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+      "Giúp phục hồi và chuyển màu gan, giúp hỗ trợ cải thiện các hiện tượng về gan."
     ],
     "dose": [
       "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
