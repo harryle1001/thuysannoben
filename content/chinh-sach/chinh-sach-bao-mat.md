@@ -23,6 +23,7 @@ Chúng tôi chỉ thu thập thông tin cần thiết để:
 | Họ tên, số điện thoại | Khi Quý khách gửi form liên hệ, yêu cầu gọi lại hoặc đặt hàng |
 | Tỉnh, thành phố, địa chỉ nhận hàng | Khi đặt hàng hoặc yêu cầu giao hàng |
 | Sản phẩm quan tâm, nội dung lời nhắn | Khi Quý khách gửi yêu cầu tư vấn |
+| Email (không bắt buộc) | Khi Quý khách điền lúc đặt hàng |
 | Tên doanh nghiệp, mã số thuế, email | Khi Quý khách cần hóa đơn hoặc hợp tác đại lý, gia công |
 | Nội dung câu hỏi gửi cho Trợ lý Noben | Khi Quý khách trò chuyện với trợ lý tự động trên website |
 | Dữ liệu kỹ thuật cơ bản (địa chỉ IP, loại trình duyệt) | Tự động khi truy cập, dùng để bảo vệ website khỏi gửi tin rác và tấn công |

@@ -2,14 +2,19 @@
 const fs = require('fs');
 const path = require('path');
 
-// Minimal .env loader so the app runs without extra dependencies.
-const envFile = path.join(__dirname, '.env');
-if (fs.existsSync(envFile)) {
-  for (const line of fs.readFileSync(envFile, 'utf8').split('\n')) {
+// Minimal .env loader so the app runs without extra dependencies. Real environment variables always win.
+function loadEnv(file) {
+  if (!fs.existsSync(file)) return;
+  for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
     const m = line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
     if (m && process.env[m[1]] === undefined) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
   }
 }
+loadEnv(path.join(__dirname, '.env'));
+// Private settings on the hosting account (mail password): in the data folder, so a redeploy keeps them.
+const privateEnv = require('./src/datadir').file('rieng.env');
+loadEnv(privateEnv);
+fs.chmod(privateEnv, 0o600, () => {}); // chỉ tài khoản hosting đọc được
 
 const express = require('express');
 const compression = require('compression');

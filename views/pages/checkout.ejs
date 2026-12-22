@@ -49,6 +49,7 @@
           <div class="field"><label for="c-phone">Số điện thoại / Zalo</label><input id="c-phone" name="phone" value="<%= v.phone || '' %>" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"<%- bad('phone') %>><%- err('phone') %></div>
         </div>
         <div class="field"><label for="c-addr">Địa chỉ nhận hàng</label><input id="c-addr" name="address" value="<%= v.address || '' %>" autocomplete="street-address" required minlength="10" maxlength="240" placeholder="Số nhà hoặc ấp, xã/phường, tỉnh/thành"<%- bad('address') %>><%- err('address') %></div>
+        <div class="field"><label for="c-email">Email <span class="opt">(không bắt buộc)</span></label><input id="c-email" name="email" value="<%= v.email || '' %>" type="email" inputmode="email" autocomplete="email" maxlength="120"<%- bad('email') %>><%- err('email') %></div>
         <div class="field"><label for="c-note">Ghi chú <span class="opt">(không bắt buộc)</span></label><textarea id="c-note" name="note" rows="2" maxlength="1000"><%= v.note || '' %></textarea></div>
       </div>
     </div>

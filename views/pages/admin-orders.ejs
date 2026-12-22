@@ -17,7 +17,7 @@
             <td><form class="aleads__status" method="post" action="/quan-tri/don-hang/trang-thai"><input type="hidden" name="code" value="<%= o.code %>"><select name="status" aria-label="Trạng thái đơn <%= o.code %>"><% statuses.forEach((s) => { %><option<%= s === o.status ? ' selected' : '' %>><%= s %></option><% }) %></select><button class="btn btn--line aleads__save" type="submit">Lưu</button></form></td>
             <td><% o.items.forEach((i) => { %><%= i.name %> × <%= i.qty %><br><% }) %></td>
             <td><strong><%= vnd(o.total) %></strong></td>
-            <td><%= o.name %><br><a href="<%= tel(o.phone) %>"><%= o.phone %></a></td>
+            <td><%= o.name %><br><a href="<%= tel(o.phone) %>"><%= o.phone %></a><% if (o.email) { %><br><small><%= o.email %></small><% } %></td>
             <td class="aleads__msg"><%= o.address %><% if (o.note) { %><br><small><%= o.note %></small><% } %></td>
           </tr>
           <% }) %>
