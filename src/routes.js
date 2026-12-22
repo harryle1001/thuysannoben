@@ -444,6 +444,31 @@ router.get('/tuyen-dai-ly', (req, res) => {
     jsonld: [crumbs([['Trang chủ', '/'], ['Hệ thống đại lý', '/dai-ly'], ['Tuyển đại lý', '/tuyen-dai-ly']]), seo.faqPage(DEALER_FAQ), seo.processVideo()].filter(Boolean),
   });
 });
+const FARM_FAQ = [
+  { q: 'Trại nuôi mua bao nhiêu thì được giá sỉ?', a: '<p>Giá sỉ tính theo số lượng và danh mục của trại. Phòng kinh doanh gửi bảng giá cụ thể khi gọi lại.</p>' },
+  { q: 'Noben có giao hàng tận trại ở tỉnh xa không?', a: '<p>Có. Noben giao hàng toàn quốc từ nhà máy tại Củ Chi, TP.HCM qua nhà xe và đơn vị vận chuyển. Xem thêm <a href="/chinh-sach/chinh-sach-van-chuyen">chính sách vận chuyển</a>.</p>' },
+  { q: 'Có kỹ thuật viên hỗ trợ trại không?', a: '<p>Có. Kỹ thuật viên Noben lên lịch dùng sản phẩm theo giai đoạn nuôi và hỗ trợ khi ao gặp ca khó.</p>' },
+  { q: 'Sản phẩm có giấy tờ lưu hành không?', a: '<p>Mỗi sản phẩm có mã số lưu hành và tiêu chuẩn cơ sở (TCCS) in trên nhãn, sản xuất tại nhà máy đạt ISO 9001:2015. Xem <a href="/chung-nhan">chứng nhận</a>.</p>' },
+];
+router.get('/mua-si-trai-nuoi', (req, res) => {
+  const ranges = c.categories.map((cat) => {
+    const list = c.products.filter((p) => p.category === cat.slug);
+    return { cat, count: list.length, items: list.filter((p) => p.cutout).slice(0, 3) };
+  });
+  res.render('lp/dealer', {
+    variant: 'farm',
+    meta: {
+      preloadImage: '/media/noben-hero-poster.webp',
+      title: 'Thuốc thủy sản giá sỉ cho trang trại nuôi tôm, cá | Noben',
+      description: `Trại nuôi tôm, cá mua thẳng từ nhà máy Noben: đủ ${c.products.length} sản phẩm, kỹ thuật viên lên phác đồ theo từng ao, giao tận trại toàn quốc. Liên hệ nhận bảng giá sỉ.`,
+      image: '/images/brand/banner-1.webp',
+    },
+    productCount: c.products.length,
+    ranges,
+    faq: FARM_FAQ,
+    jsonld: [crumbs([['Trang chủ', '/'], ['Mua sỉ cho trại nuôi', '/mua-si-trai-nuoi']]), seo.faqPage(FARM_FAQ)].filter(Boolean),
+  });
+});
 router.get('/lp/:slug', (req, res, next) => {
   const lp = LANDINGS.find((x) => x.slug === req.params.slug);
   if (lp && lp.type === 'combo') return renderCombo(lp, res);
@@ -1050,6 +1075,7 @@ router.get('/sitemap.xml', (req, res) => {
     ...Object.keys(c.pages).map((s) => ({ loc: `/chinh-sach/${s}`, priority: '0.3', changefreq: 'yearly' })),
     { loc: '/dai-ly', priority: '0.7', changefreq: 'weekly' },
     { loc: '/tuyen-dai-ly', priority: '0.7', changefreq: 'monthly' },
+    { loc: '/mua-si-trai-nuoi', priority: '0.7', changefreq: 'monthly' },
     ...LANDINGS.filter((x) => x.index).map((x) => ({ loc: `/lp/${x.slug}`, priority: '0.7', changefreq: 'monthly', images: x.hero_image ? [x.hero_image.src] : [] })),
     { loc: '/video', priority: '0.7', changefreq: 'monthly', videos: c.videos },
     // /xoay-360 (bao bì mẫu mới) tạm bỏ khỏi sitemap từ 02/12/2026

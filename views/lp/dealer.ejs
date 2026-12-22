@@ -1,7 +1,17 @@
 <%- include('_top') %>
 <%
-  const form = (fid, title) => include('_form', { fid, title, sub: 'Noben gọi lại trong giờ làm việc, gửi bảng giá đại lý và chính sách chiết khấu.', need: 'Làm đại lý', fields: 'dealer', button: 'Đăng ký làm đại lý', success: 'Đã nhận đăng ký. Phòng kinh doanh Noben sẽ gọi lại cho bạn trong giờ làm việc.' });
-  const benefits = [
+  const farm = locals.variant === 'farm';
+  const form = (fid, title) => include('_form', farm
+    ? { fid, title, sub: 'Noben gọi lại trong giờ làm việc, gửi bảng giá sỉ theo số lượng và phác đồ cho trại.', need: 'Mua sỉ trại nuôi', fields: 'farm', button: 'Nhận bảng giá sỉ', success: 'Đã nhận. Phòng kinh doanh Noben sẽ gọi lại cho trại trong giờ làm việc.' }
+    : { fid, title, sub: 'Noben gọi lại trong giờ làm việc, gửi bảng giá đại lý và chính sách chiết khấu.', need: 'Làm đại lý', fields: 'dealer', button: 'Đăng ký làm đại lý', success: 'Đã nhận đăng ký. Phòng kinh doanh Noben sẽ gọi lại cho bạn trong giờ làm việc.' });
+  const benefits = farm ? [
+    ['i-factory', 'lpf-b1', 'Mua thẳng từ nhà máy', 'lpf-b1-d', 'Noben trực tiếp sản xuất tại Củ Chi. Trại nuôi đặt hàng với phòng kinh doanh, không qua nhiều tầng trung gian. Liên hệ để nhận bảng giá sỉ theo số lượng.'],
+    ['i-package', 'lpf-b2', 'Đủ ' + productCount + ' sản phẩm cho cả vụ', 'lpf-b2-d', 'Cải tạo ao, vi sinh xử lý đáy, khoáng, thức ăn bổ sung, sản phẩm gan ruột. Một đầu mối cho cả vụ nuôi.'],
+    ['i-chat', 'lpf-b3', 'Phác đồ theo từng ao', 'lpf-b3-d', 'Kỹ thuật viên lên lịch dùng sản phẩm theo ngày tuổi, mật độ và tình trạng ao, hỗ trợ khi ao gặp ca khó.'],
+    ['i-shield', 'lpf-b4', 'Giấy tờ rõ ràng', 'lpf-b4-d', 'Mỗi sản phẩm có mã số lưu hành và TCCS in trên nhãn, nhà máy đạt ISO 9001:2015. Thuận tiện khi trại cần hồ sơ truy xuất.'],
+    ['i-pin', 'lpf-b5', 'Giao hàng tận trại', 'lpf-b5-d', 'Giao toàn quốc từ nhà máy qua nhà xe và đơn vị vận chuyển, hàng đóng thùng chắc chắn.'],
+    ['i-file', 'lpf-b6', 'Đóng thùng sẵn, dễ trữ kho', 'lpf-b6-d', 'Chai 1 lít 20 chai/thùng, chai 500 ml 30 chai/thùng, gói 227 g 30 hoặc 50 gói/thùng, bao khoáng 5 kg 6 bao/thùng.'],
+  ] : [
     ['i-factory', 'lpd-b1', 'Giá gốc từ nhà máy', 'lpd-b1-d', 'Noben trực tiếp sản xuất tại Củ Chi, không qua trung gian. Đại lý nhập đúng giá nhà máy, biên lợi nhuận rõ ràng.'],
     ['i-package', 'lpd-b2', 'Một nguồn hàng, đủ ' + productCount + ' sản phẩm', 'lpd-b2-d', 'Vi sinh, khoáng, thức ăn bổ sung, sản phẩm gan ruột, gây màu nước, diệt ốc. Nhập một nơi, đủ hàng cho cả vụ nuôi.'],
     ['i-chat', 'lpd-b3', 'Kỹ thuật viên đồng hành', 'lpd-b3-d', 'Đội kỹ thuật hỗ trợ đại lý tư vấn cho bà con tại ao, xử lý ca khó và hướng dẫn phác đồ theo từng giai đoạn nuôi.'],
@@ -9,7 +19,12 @@
     ['i-pin', 'lpd-b5', 'Có tên trên bản đồ đại lý', 'lpd-b5-d', 'Đại lý được đưa lên hệ thống đại lý của website thuysannoben.com kèm địa chỉ, số điện thoại, nút chỉ đường. Bà con trong vùng tìm đến bạn.'],
     ['i-file', 'lpd-b6', 'Chiết khấu theo sản lượng', 'lpd-b6-d', 'Mức chiết khấu và thưởng doanh số theo sản lượng nhập, trao đổi trực tiếp khi Noben gọi lại. Có tài liệu, catalogue hỗ trợ bán hàng.'],
   ];
-  const steps = [
+  const steps = farm ? [
+    ['lpf-s1', 'Để lại số', 'lpf-s1-d', 'Họ tên, số điện thoại và tỉnh của trại. Mất chưa tới một phút.'],
+    ['lpf-s2', 'Noben gọi tư vấn', 'lpf-s2-d', 'Phòng kinh doanh hỏi diện tích, đối tượng nuôi, giai đoạn ao rồi gửi bảng giá sỉ.'],
+    ['lpf-s3', 'Lên phác đồ, chốt đơn', 'lpf-s3-d', 'Kỹ thuật viên đề xuất danh mục cho cả vụ, trại chọn số lượng và cách giao hàng, thanh toán.'],
+    ['lpf-s4', 'Giao hàng, theo dõi ao', 'lpf-s4-d', 'Hàng giao tận trại, kỹ thuật viên theo dõi và điều chỉnh khi ao thay đổi.'],
+  ] : [
     ['lpd-s1', 'Đăng ký', 'lpd-s1-d', 'Để lại họ tên, số điện thoại và khu vực. Mất chưa tới một phút.'],
     ['lpd-s2', 'Noben gọi tư vấn', 'lpd-s2-d', 'Phòng kinh doanh gọi lại trong giờ làm việc, gửi bảng giá đại lý, chính sách và danh mục sản phẩm.'],
     ['lpd-s3', 'Thỏa thuận hợp tác', 'lpd-s3-d', 'Thống nhất khu vực, sản lượng, chiết khấu và phương thức giao hàng, thanh toán.'],
@@ -25,32 +40,32 @@
   </div>
   <div class="wrap lp-hero__grid">
     <div class="lp-hero__copy">
-      <p class="lp-kicker"><%- tx('lpd-kicker', 'Chương trình hợp tác đại lý ' + new Date().getFullYear()) %></p>
-      <h1 id="lp-title" class="lp-hero__title"><%- tx('lpd-title', 'Trở thành đại lý thuốc thủy sản Noben') %></h1>
-      <p class="lp-hero__lead"><%- tx('lpd-lead', 'Nhập hàng trực tiếp từ nhà máy, đủ ' + productCount + ' sản phẩm cho ao tôm, cá, có kỹ thuật viên đồng hành. Noben đang mở rộng đại lý tại các vùng nuôi trên cả nước.') %></p>
+      <p class="lp-kicker"><%- (farm ? tx('lpf-kicker', 'Dành cho trang trại, hợp tác xã nuôi tôm, cá') : tx('lpd-kicker', 'Chương trình hợp tác đại lý ' + new Date().getFullYear())) %></p>
+      <h1 id="lp-title" class="lp-hero__title"><%- (farm ? tx('lpf-title', 'Thuốc thủy sản giá sỉ cho trang trại nuôi') : tx('lpd-title', 'Trở thành đại lý thuốc thủy sản Noben')) %></h1>
+      <p class="lp-hero__lead"><%- (farm ? tx('lpf-lead', 'Trại nuôi mua thẳng từ nhà máy Noben, đủ ' + productCount + ' sản phẩm cho ao tôm, cá, có kỹ thuật viên lên phác đồ theo từng ao. Để lại số để nhận bảng giá sỉ.') : tx('lpd-lead', 'Nhập hàng trực tiếp từ nhà máy, đủ ' + productCount + ' sản phẩm cho ao tôm, cá, có kỹ thuật viên đồng hành. Noben đang mở rộng đại lý tại các vùng nuôi trên cả nước.')) %></p>
       <ul class="lp-checks">
-        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><%- tx('lpd-h1', 'Giá nhà máy, chiết khấu theo sản lượng') %></li>
-        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><%- tx('lpd-h2', 'Hỗ trợ kỹ thuật tại ao cho khách của đại lý') %></li>
-        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><%- tx('lpd-h3', 'Giao hàng toàn quốc, có tên trên bản đồ đại lý') %></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><%- (farm ? tx('lpf-h1', 'Mua thẳng nhà máy, giao tận trại') : tx('lpd-h1', 'Giá nhà máy, chiết khấu theo sản lượng')) %></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><%- (farm ? tx('lpf-h2', 'Phác đồ theo từng giai đoạn nuôi') : tx('lpd-h2', 'Hỗ trợ kỹ thuật tại ao cho khách của đại lý')) %></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><%- (farm ? tx('lpf-h3', 'Mã số lưu hành, TCCS rõ trên nhãn') : tx('lpd-h3', 'Giao hàng toàn quốc, có tên trên bản đồ đại lý')) %></li>
       </ul>
       <div class="lp-proof">
         <span><strong><%= company.founded_years %>+</strong> năm sản xuất</span>
         <span><strong><%= productCount %></strong> sản phẩm</span>
         <span><strong>ISO</strong> 9001:2015</span>
       </div>
-      <p class="lp-doc"><a class="btn btn--sun" href="/tai-lieu/tai-lieu-tuyen-dai-ly-noben.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>Tải tài liệu tuyển đại lý (PDF)</a></p>
+      <% if (farm) { %><p class="lp-doc"><a class="btn btn--sun" href="<%= zaloUrl %>" target="_blank" rel="noopener">Nhắn Zalo <%= company.zalo_display %></a></p><% } else { %><p class="lp-doc"><a class="btn btn--sun" href="/tai-lieu/tai-lieu-tuyen-dai-ly-noben.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>Tải tài liệu tuyển đại lý (PDF)</a></p><% } %>
     </div>
-    <div class="lp-hero__form" id="dang-ky"><%- form('lpd', 'Đăng ký làm đại lý') %></div>
+    <div class="lp-hero__form" id="dang-ky"><%- form('lpd', farm ? 'Nhận bảng giá sỉ cho trại' : 'Đăng ký làm đại lý') %></div>
   </div>
 </section>
 
-<% if (locals.film) { %><%- include('../partials/product-video', { v: film, id: 'lp-video', name: film.name, kicker: 'Phim ' + film.duration + ' giây', title: 'Làm đại lý Noben: nhìn nhanh trong ' + film.duration + ' giây', lead: film.description }) %><% } %>
+<% if (locals.film && !farm) { %><%- include('../partials/product-video', { v: film, id: 'lp-video', name: film.name, kicker: 'Phim ' + film.duration + ' giây', title: 'Làm đại lý Noben: nhìn nhanh trong ' + film.duration + ' giây', lead: film.description }) %><% } %>
 
 <section class="section" aria-labelledby="lp-why">
   <div class="wrap">
     <header class="lp-head">
-      <p class="lp-eyebrow">Quyền lợi đại lý</p>
-      <h2 id="lp-why" class="h2"><%- tx('lpd-why', 'Vì sao đại lý chọn Noben') %></h2>
+      <p class="lp-eyebrow"><%= farm ? 'Quyền lợi trại nuôi' : 'Quyền lợi đại lý' %></p>
+      <h2 id="lp-why" class="h2"><%- (farm ? tx('lpf-why', 'Vì sao trại nuôi chọn Noben') : tx('lpd-why', 'Vì sao đại lý chọn Noben')) %></h2>
     </header>
     <div class="lp-cards">
       <% benefits.forEach(([ico, k, t, kd, d]) => { %>
@@ -83,7 +98,7 @@
   <div class="wrap">
     <header class="lp-head">
       <p class="lp-eyebrow">Quy trình</p>
-      <h2 id="lp-steps" class="h2"><%- tx('lpd-steps', '4 bước để trở thành đại lý') %></h2>
+      <h2 id="lp-steps" class="h2"><%- (farm ? tx('lpf-steps', '4 bước nhận hàng giá sỉ') : tx('lpd-steps', '4 bước để trở thành đại lý')) %></h2>
     </header>
     <ol class="lp-steps">
       <% steps.forEach(([k, t, kd, d]) => { %><li><h3><%- tx(k, t) %></h3><p><%- tx(kd, d) %></p></li><% }) %>
@@ -95,7 +110,11 @@
 
 <section class="section" aria-labelledby="lp-req">
   <div class="wrap lp-two">
-    <div>
+    <% if (farm) { %><div>
+      <p class="lp-eyebrow">Bạn là cửa hàng?</p>
+      <h2 id="lp-req" class="h2">Muốn bán lại cho bà con trong vùng</h2>
+      <p class="lead">Cửa hàng thuốc, vật tư thủy sản muốn nhập về bán lại xem chương trình <a href="/tuyen-dai-ly">tuyển đại lý Noben</a>.</p>
+    </div><% } else { %><div>
       <p class="lp-eyebrow">Điều kiện hợp tác</p>
       <h2 id="lp-req" class="h2"><%- tx('lpd-req', 'Noben tìm đại lý như thế nào') %></h2>
       <ul class="ticks lp-ticks">
@@ -104,7 +123,8 @@
         <li><svg class="ico"><use href="#i-check"/></svg><span><%- tx('lpd-r3', 'Kinh doanh uy tín, bán đúng hàng chính hãng, đúng hướng dẫn trên nhãn') %></span></li>
         <li><svg class="ico"><use href="#i-check"/></svg><span><%- tx('lpd-r4', 'Kỹ thuật viên, trang trại lớn muốn mở điểm bán cũng được chào đón') %></span></li>
       </ul>
-    </div>
+      <p>Trang trại muốn mua giá sỉ để dùng: xem <a href="/mua-si-trai-nuoi">thuốc thủy sản giá sỉ cho trại nuôi</a>.</p>
+    </div><% } %>
     <div>
       <p class="lp-eyebrow">Hỏi đáp</p>
       <h2 class="h2">Câu hỏi thường gặp</h2>
@@ -118,12 +138,12 @@
 <section class="lp-final" aria-labelledby="lp-final-title">
   <div class="wrap lp-final__grid">
     <div>
-      <h2 id="lp-final-title" class="h2"><%- tx('lpd-final', 'Mở rộng kinh doanh cùng Noben ngay mùa vụ này') %></h2>
-      <p class="lead"><%- tx('lpd-final-lead', 'Đăng ký hoặc gọi trực tiếp phòng kinh doanh để nhận bảng giá đại lý.') %></p>
+      <h2 id="lp-final-title" class="h2"><%- (farm ? tx('lpf-final', 'Chuẩn bị hàng cho vụ nuôi tới') : tx('lpd-final', 'Mở rộng kinh doanh cùng Noben ngay mùa vụ này')) %></h2>
+      <p class="lead"><%- (farm ? tx('lpf-final-lead', 'Để lại số hoặc gọi phòng kinh doanh để nhận bảng giá sỉ.') : tx('lpd-final-lead', 'Đăng ký hoặc gọi trực tiếp phòng kinh doanh để nhận bảng giá đại lý.')) %></p>
       <a class="phone-big" href="<%= tel(company.hotline) %>"><svg class="ico"><use href="#i-phone"/></svg><%= company.hotline %></a>
       <p class="lp-final__alt">Phòng kinh doanh: <% company.phones.forEach((p, i) => { %><a href="<%= tel(p) %>"><%= p %></a><%= i < company.phones.length - 1 ? ', ' : '' %><% }) %></p>
     </div>
-    <%- form('lpd2', 'Nhận bảng giá đại lý') %>
+    <%- form('lpd2', farm ? 'Nhận bảng giá sỉ' : 'Nhận bảng giá đại lý') %>
   </div>
 </section>
-<%- include('_bottom', { ctaShort: 'Đăng ký đại lý' }) %>
+<%- include('_bottom', { ctaShort: farm ? 'Nhận giá sỉ' : 'Đăng ký đại lý' }) %>

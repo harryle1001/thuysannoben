@@ -17,6 +17,16 @@
       <option>Khác</option>
     </select>
   </div>
+  <% } else if (locals.fields === 'farm') { %>
+  <div class="field"><label for="<%= fid %>-msg">Quy mô trại <span class="opt">(không bắt buộc)</span></label>
+    <select id="<%= fid %>-msg" name="message">
+      <option>Dưới 1 ha mặt nước</option>
+      <option>Từ 1 đến 5 ha</option>
+      <option>Trên 5 ha</option>
+      <option>Hợp tác xã, nhóm hộ nuôi</option>
+      <option>Khác</option>
+    </select>
+  </div>
   <% } else if (locals.fields === 'oem') { %>
   <div class="field"><label for="<%= fid %>-msg">Bạn cần <span class="opt">(không bắt buộc)</span></label>
     <select id="<%= fid %>-msg" name="message">
