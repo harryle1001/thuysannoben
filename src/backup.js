@@ -1,7 +1,7 @@
 'use strict';
 // Backups of customer data as .tar.gz (opens with 7-Zip, WinRAR, macOS and `tar -xzf`).
 // Holds leads, lead status, reviews, review photos and on-page edits. Never holds passwords:
-// those live only in environment variables, not in the data folder.
+// those live in environment variables or in rieng.env, which is not in the list below.
 // A copy is made once a day into DATA_DIR/backups/, keeping the 30 most recent.
 const fs = require('fs');
 const path = require('path');

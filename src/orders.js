@@ -36,6 +36,7 @@ function validate(body, { products, canTransfer }) {
   const order = {
     name: clean(body.name, 80),
     phone: clean(body.phone, 20),
+    email: clean(body.email, 120),
     address: clean(body.address, 240),
     note: String(body.note || '').trim().slice(0, 1000),
     pay: body.pay === 'ck' && canTransfer ? 'ck' : 'goi',
@@ -47,6 +48,7 @@ function validate(body, { products, canTransfer }) {
   if (items.length && !errors.items && body.tong && Number(body.tong) !== order.total) errors.items = `Tổng tiền đã được cập nhật thành ${vnd(order.total)}. Kiểm tra lại rồi bấm đặt hàng.`;
   if (order.name.length < 2) errors.name = 'Nhập họ tên người nhận hàng.';
   if (!/^(0|84)\d{8,10}$/.test(order.phone.replace(/\D/g, ''))) errors.phone = 'Số điện thoại chưa đúng. Ví dụ: 0934 246 420.';
+  if (order.email && !/^[^\s@<>,;:"]+@[^\s@<>,;:"]+\.[^\s@<>,;:"]+$/.test(order.email)) errors.email = 'Email chưa đúng. Có thể để trống.';
   if (order.address.length < 10) errors.address = 'Nhập địa chỉ đầy đủ: số nhà hoặc ấp, xã/phường, tỉnh/thành.';
   if (body.pay === 'ck' && !canTransfer) errors.pay = 'Chuyển khoản tạm thời chưa dùng được, Noben sẽ gọi xác nhận đơn.';
   if (body.dong_y !== '1') errors.dong_y = 'Đánh dấu đồng ý để đặt hàng.';
@@ -98,6 +100,7 @@ function mailText(o, siteUrl) {
     'NGƯỜI NHẬN',
     `Họ tên: ${o.name}`,
     `Điện thoại: ${o.phone}`,
+    `Email: ${o.email || '-'}`,
     `Địa chỉ: ${o.address}`,
     `Ghi chú: ${o.note || '-'}`,
     '',

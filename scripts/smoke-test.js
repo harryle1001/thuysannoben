@@ -109,6 +109,10 @@ server.stdout.on('data', async (chunk) => {
   await extra('đúng 19 sản phẩm có giá, đều có trong danh mục', async () => Object.keys(shop.gia).length === 19 && Object.entries(shop.gia).every(([s, g]) => Number.isInteger(g) && g > 0 && allProducts.some((p) => p.slug === s && p.isNew)));
   await extra('đặt sản phẩm không bán online bị từ chối', async () => (await buy({ sl_rimix: '1' })).status === 422);
   await extra('tổng tiền trình duyệt gửi sai bị từ chối', async () => (await buy({ 'sl_ben-iq': '1', tong: '1000' })).status === 422);
+  await extra('thiếu tên, số điện thoại, địa chỉ hoặc email sai bị từ chối', async () => {
+    for (const bad of [{ name: '' }, { phone: '' }, { address: '' }, { email: 'sai-email' }]) if ((await buy({ 'sl_ben-iq': '1', ...bad })).status !== 422) return false;
+    return true;
+  });
   await extra('đặt hàng lưu đúng tổng, trang đơn có khóa', async () => {
     const r = await buy({ 'sl_ben-iq': '2', 'sl_bio-premix': '1' });
     const o = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'orders.jsonl'), 'utf8').trim());
