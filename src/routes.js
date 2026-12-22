@@ -355,6 +355,7 @@ function cutWords(str, n) {
 function productTitle(p) {
   const tail = ' | Noben';
   const head = `${p.name} – `;
+  if (p.seoTitle) return p.seoTitle + tail;
   if (p.name.length > 34) return cutWords(p.name, 64 - tail.length) + tail;
   const room = 64 - head.length - tail.length;
   const tag = plain(p.tagline);
