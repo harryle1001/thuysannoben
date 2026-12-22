@@ -1,0 +1,30 @@
+<%- include('../partials/header') %>
+<section class="section section--top-tight">
+  <div class="wrap aleads">
+    <h1 class="page-head__title">Đơn hàng trên web</h1>
+    <p class="lead"><%= list.length %> đơn. Đối chiếu tài khoản ngân hàng theo mã đơn rồi đổi trạng thái.</p>
+    <% if (mail !== 'san-sang') { %><p class="form__status is-error"><%= { 'chua-cau-hinh': 'Chưa cấu hình hộp thư gửi (SMTP), đơn chỉ lưu tại đây.', 'loi': 'Không đăng nhập được hộp thư gửi. Kiểm tra SMTP_USER, SMTP_PASS trên Hostinger.', 'dang-kiem-tra': 'Đang kiểm tra hộp thư gửi…' }[mail] %></p><% } %>
+    <% if (saved) { %><p class="form__status is-ok" role="status">Đã lưu trạng thái.</p><% } %>
+    <p><a href="/quan-tri/lien-he">Khách liên hệ</a></p>
+    <% if (!list.length) { %><p>Chưa có đơn nào.</p><% } else { %>
+    <div class="table-wrap">
+      <table class="table aleads__table">
+        <thead><tr><th>Mã đơn</th><th>Trạng thái</th><th>Sản phẩm</th><th>Tổng</th><th>Người nhận</th><th>Địa chỉ, ghi chú</th></tr></thead>
+        <tbody>
+          <% list.forEach((o) => { %>
+          <tr>
+            <td><a href="/don-hang/<%= o.code %>?k=<%= o.token %>"><strong><%= o.code %></strong></a><br><small><%= new Date(o.at).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh' }) %></small></td>
+            <td><form class="aleads__status" method="post" action="/quan-tri/don-hang/trang-thai"><input type="hidden" name="code" value="<%= o.code %>"><select name="status" aria-label="Trạng thái đơn <%= o.code %>"><% statuses.forEach((s) => { %><option<%= s === o.status ? ' selected' : '' %>><%= s %></option><% }) %></select><button class="btn btn--line aleads__save" type="submit">Lưu</button></form></td>
+            <td><% o.items.forEach((i) => { %><%= i.name %> × <%= i.qty %><br><% }) %></td>
+            <td><strong><%= vnd(o.total) %></strong></td>
+            <td><%= o.name %><br><a href="<%= tel(o.phone) %>"><%= o.phone %></a></td>
+            <td class="aleads__msg"><%= o.address %><% if (o.note) { %><br><small><%= o.note %></small><% } %></td>
+          </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+    <% } %>
+  </div>
+</section>
+<%- include('../partials/footer', { noCart: true }) %>

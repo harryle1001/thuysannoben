@@ -1,0 +1,8 @@
+<div class="buy<%= locals.big ? ' buy--big' : '' %>" data-buy="<%= p.slug %>" data-name="<%= p.name %>">
+  <a class="btn btn--sun btn--block buy__add" href="/thanh-toan?sp=<%= p.slug %>" data-buy-add aria-label="Mua hàng <%= p.name %>">Mua hàng</a>
+  <div class="step" data-buy-step role="group" aria-label="Số lượng <%= p.name %>" hidden>
+    <button type="button" data-step="-1" aria-label="Bớt 1 <%= p.name %>">−</button>
+    <output data-buy-n>1</output>
+    <button type="button" data-step="1" aria-label="Thêm 1 <%= p.name %>">+</button>
+  </div>
+</div>

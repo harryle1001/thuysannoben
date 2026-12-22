@@ -1,0 +1,27 @@
+<% const store = Boolean(locals.store); const H = store ? 'h1' : 'h2'; %>
+<section class="section shop<%= store ? ' section--top-tight' : '' %>" id="mua-hang" aria-labelledby="shop-title">
+  <div class="wrap">
+    <header class="section-head">
+      <div>
+        <<%= H %> id="shop-title" class="h2"><%- store ? tx('store-title', 'Cửa hàng Noben') : tx('home-shop', 'Mua hàng trực tiếp từ nhà máy') %></<%= H %>>
+        <p class="section-head__lead"><%- tx('home-shop-lead', 'Miễn phí giao hàng toàn quốc cho đơn lẻ đặt trên website. Chọn sản phẩm, điền địa chỉ nhận hàng là xong.') %></p>
+      </div>
+      <% if (store) { %><a class="text-link" href="/mua-si-trai-nuoi">Mua số lượng lớn</a><% } else { %><a class="text-link" href="/store">Vào cửa hàng</a><% } %>
+    </header>
+    <ul class="shop__grid<%= store ? '' : ' is-short' %>">
+      <% items.forEach((p) => { %>
+      <li class="shop__item">
+        <a class="shop__link" href="<%= p.url %>">
+          <span class="shop__img"><img src="<%= p.banner.sm %>" srcset="<%= p.banner.sm %> 360w, <%= p.banner.mid %> 680w" sizes="(min-width: 1100px) 285px, (min-width: 680px) 30vw, 46vw" width="<%= p.banner.w %>" height="<%= p.banner.h %>" alt="<%= p.name %> – <%= p.tagline %>" loading="lazy" decoding="async"></span>
+          <span class="shop__name"><%= p.name %></span>
+          <span class="shop__meta"><%= p.packaging %></span>
+          <span class="shop__use"><%= p.tagline %></span>
+        </a>
+        <p class="shop__price"><%= vnd(p.price) %></p>
+        <%- include('buy-button', { p }) %>
+      </li>
+      <% }) %>
+    </ul>
+    <% if (!store) { %><p class="shop__more"><a class="btn btn--line" href="/store">Xem đủ <%= items.length %> sản phẩm</a></p><% } %>
+  </div>
+</section>

@@ -2,7 +2,7 @@
 title: Hướng dẫn thanh toán
 description: Các phương thức thanh toán khi mua hàng tại {{TEN}}: chuyển khoản ngân hàng, thanh toán tại công ty, thời hạn thanh toán và xuất hóa đơn.
 order: 2
-updated: 2026-11-10
+updated: 2026-12-23
 ---
 
 {{TEN}} áp dụng các phương thức thanh toán dưới đây. Phương thức cụ thể cho từng đơn hàng được thống nhất khi nhân viên kinh doanh xác nhận đơn với Quý khách.
@@ -13,7 +13,9 @@ Quý khách chuyển khoản vào tài khoản của công ty:
 
 {{KHOI_NGAN_HANG}}
 
-**Nội dung chuyển khoản:** Tên người mua, số điện thoại và mã đơn hàng (nếu có). Ví dụ: `Nguyen Van A 0912345678 don hang`.
+**Đơn đặt trên website:** sau khi đặt hàng, trang đơn hàng hiện mã QR có sẵn số tiền và mã đơn. Quý khách mở ứng dụng ngân hàng, quét mã rồi xác nhận. Giữ nguyên nội dung chuyển khoản là mã đơn để công ty đối chiếu.
+
+**Đơn đặt qua điện thoại, Zalo:** nội dung chuyển khoản ghi tên người mua, số điện thoại và mã đơn hàng (nếu có). Ví dụ: `Nguyen Van A 0912345678 don hang`.
 
 Lưu ý:
 

@@ -4,21 +4,10 @@
 const fs = require('fs');
 const data = require('./datadir');
 const webhook = require('./webhook');
+const { transporter } = require('./mail');
 
 const file = data.file('leads.jsonl');
 const NEEDS = ['Mua sản phẩm', 'Yêu cầu báo giá', 'Làm đại lý', 'Mua sỉ trại nuôi', 'Gia công sản phẩm', 'Tư vấn kỹ thuật', 'Đăng ký nhận tin', 'Ứng tuyển', 'Khác'];
-
-let transporter = null;
-if (process.env.SMTP_HOST && process.env.SMTP_USER && process.env.SMTP_PASS) {
-  const nodemailer = require('nodemailer');
-  const port = Number(process.env.SMTP_PORT || 465);
-  transporter = nodemailer.createTransport({
-    host: process.env.SMTP_HOST,
-    port,
-    secure: port === 465,
-    auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
-  });
-}
 
 const clean = (v, max) => String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, max);
 

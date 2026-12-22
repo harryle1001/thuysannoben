@@ -2,7 +2,7 @@
 title: Chính sách vận chuyển và giao nhận
 description: Hình thức giao hàng, phạm vi, thời gian và phí vận chuyển, trách nhiệm các bên và quy định kiểm hàng khi mua sản phẩm của {{TEN}}.
 order: 3
-updated: 2026-11-10
+updated: 2026-12-23
 ---
 
 Chính sách này quy định cách {{TEN}} giao hàng đến Quý khách, thời gian, chi phí và trách nhiệm của mỗi bên trong quá trình vận chuyển.
@@ -39,8 +39,9 @@ Thời gian giao hàng có thể kéo dài do thời tiết, thiên tai, dịch 
 
 ## Phí vận chuyển
 
-- Phí vận chuyển phụ thuộc vào khối lượng, kích thước kiện hàng, địa chỉ nhận và hình thức vận chuyển, và **được thông báo rõ khi xác nhận đơn hàng** trước khi Quý khách thanh toán.
-- Phí vận chuyển cho đơn hàng đại lý áp dụng theo hợp đồng hoặc thỏa thuận riêng.
+- **Đơn hàng lẻ đặt và thanh toán tại website {{WEBSITE}} được miễn phí giao hàng toàn quốc.** Tổng tiền hiện ở trang thanh toán là số tiền Quý khách phải trả.
+- Với đơn đặt qua điện thoại, Zalo và đơn mua sỉ, phí vận chuyển phụ thuộc vào khối lượng, kích thước kiện hàng, địa chỉ nhận và hình thức vận chuyển, và **được thông báo rõ khi xác nhận đơn hàng** trước khi Quý khách thanh toán.
+- Phí vận chuyển cho đơn hàng đại lý, trại nuôi áp dụng theo hợp đồng hoặc thỏa thuận riêng.
 - Quý khách không phải trả bất kỳ khoản phí phát sinh nào ngoài số tiền đã được thông báo và đồng ý.
 
 ## Kiểm tra hàng khi nhận

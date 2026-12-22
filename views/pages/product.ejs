@@ -66,8 +66,16 @@
       <% solutions.forEach((s, i) => { %><a href="<%= s.url %>"><%= s.symptomInfo.label %></a><%= i < solutions.length - 1 ? ', ' : '' %><% }) %>
     </p>
     <% } %>
+    <% if (p.price) { %>
+    <div class="pbuy">
+      <p class="pbuy__price"><%= vnd(p.price) %><small><%= p.packaging %> · Miễn phí giao hàng</small></p>
+      <%- include('../partials/buy-button', { p, big: true }) %>
+    </div>
+    <% } else { %>
+    <p class="pbuy pbuy__price">Giá: Liên hệ<small>Gọi hoặc nhắn Zalo <%= company.hotline %> để nhận báo giá</small></p>
+    <% } %>
     <div class="buy-box">
-      <p class="buy-box__title">Đặt hàng hoặc hỏi giá đại lý</p>
+      <p class="buy-box__title"><%= p.price ? 'Hỏi kỹ thuật hoặc giá đại lý' : 'Đặt hàng hoặc hỏi giá đại lý' %></p>
       <a class="btn btn--sun btn--block" href="<%= tel(company.hotline) %>"><svg class="ico"><use href="#i-phone"/></svg>Gọi <%= company.hotline %></a>
       <div class="buy-box__row">
         <a class="btn btn--line" href="<%= zaloUrl %>" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg>Nhắn Zalo</a>

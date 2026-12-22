@@ -1,0 +1,11 @@
+<%- include('../partials/header') %>
+<div class="wrap">
+  <%- include('../partials/crumbs', { items: [['Cửa hàng']] }) %>
+</div>
+<%- include('../partials/shop', { items, store: true }) %>
+<section class="section section--top-tight">
+  <div class="wrap">
+    <p class="lead">Các sản phẩm khác của Noben chưa bán trên website. <a href="/san-pham">Xem toàn bộ sản phẩm</a> và gọi <a href="<%= tel(company.hotline) %>"><%= company.hotline %></a> để nhận báo giá.</p>
+  </div>
+</section>
+<%- include('../partials/footer') %>

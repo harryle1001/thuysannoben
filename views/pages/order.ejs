@@ -1,0 +1,42 @@
+<%- include('../partials/header') %>
+<section class="khead">
+  <div class="wrap">
+    <%- include('../partials/crumbs', { items: [['Đơn hàng ' + o.code]] }) %>
+    <h1 class="khead__title"><%= showQr ? 'Quét mã để thanh toán' : 'Đã nhận đơn hàng' %></h1>
+    <p class="khead__lead"><%= showQr ? 'Đơn hàng đã được ghi nhận. Mở ứng dụng ngân hàng, quét mã QR, kiểm tra tên người nhận rồi xác nhận.' : 'Nhân viên Noben sẽ gọi lại trong giờ làm việc để xác nhận đơn và hướng dẫn thanh toán.' %></p>
+  </div>
+</section>
+<section class="section section--top-tight">
+  <div class="wrap checkout" data-order-done="<%= o.code %>">
+    <% if (showQr) { %>
+    <div class="form--card checkout__main payqr">
+      <figure class="payqr__fig">
+        <img src="<%= qrUrl %>" width="424" height="424" alt="Mã QR chuyển khoản <%= vnd(o.total) %>, nội dung <%= o.code %>">
+        <figcaption><a class="btn btn--line btn--block" href="<%= qrUrl %>&amp;tai=1" download="QR-<%= o.code %>.png">Lưu mã QR về máy</a><small>Đang xem trên điện thoại: lưu mã, mở ứng dụng ngân hàng, chọn quét ảnh từ thư viện.</small></figcaption>
+      </figure>
+      <dl class="payinfo">
+        <div><dt>Ngân hàng</dt><dd><%= company.bank_name %></dd></div>
+        <div><dt>Chủ tài khoản</dt><dd><%= company.bank_holder %></dd></div>
+        <div><dt>Số tài khoản</dt><dd><%= company.bank_account %> <button type="button" data-copy="<%= company.bank_account %>">Sao chép</button></dd></div>
+        <div><dt>Số tiền</dt><dd class="payinfo__money"><%= vnd(o.total) %> <button type="button" data-copy="<%= o.total %>">Sao chép</button></dd></div>
+        <div><dt>Nội dung</dt><dd><%= o.code %> <button type="button" data-copy="<%= o.code %>">Sao chép</button></dd></div>
+      </dl>
+    </div>
+    <% } %>
+    <aside class="checkout__side form--card">
+      <h2 class="form__title">Đơn hàng <%= o.code %></h2>
+      <p class="ostatus"><%= status %></p>
+      <ul class="olist">
+        <% o.items.forEach((i) => { %><li><span><%= i.name %><small><%= i.packaging %> × <%= i.qty %></small></span><strong><%= vnd(i.price * i.qty) %></strong></li><% }) %>
+      </ul>
+      <dl class="ctotal">
+        <div><dt>Giao hàng</dt><dd>Miễn phí</dd></div>
+        <div class="ctotal__all"><dt>Tổng cộng</dt><dd><%= vnd(o.total) %></dd></div>
+      </dl>
+      <% if (showQr) { %><p class="checkout__help">Chuyển khoản xong, Noben đối chiếu tài khoản rồi gọi xác nhận trước khi giao. Cần nhanh, gửi ảnh giao dịch qua Zalo.</p><% } %>
+      <a class="btn btn--line btn--block" href="<%= zaloUrl %>" target="_blank" rel="noopener">Nhắn Zalo <%= company.zalo_display %></a>
+      <a class="btn btn--line btn--block" href="<%= tel(company.hotline) %>">Gọi <%= company.hotline %></a>
+    </aside>
+  </div>
+</section>
+<%- include('../partials/footer', { noCart: true }) %>

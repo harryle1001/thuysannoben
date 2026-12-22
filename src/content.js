@@ -49,6 +49,8 @@ const productVideos = read('product-videos');
 const models3d = read('model-3d');
 // Protocol (phác đồ) and dealer films, keyed by landing slug ("dai-ly" = /tuyen-dai-ly).
 const landingVideos = read('landing-videos');
+// Giá bán lẻ của các sản phẩm đặt mua được ngay trên web: { chuyen_khoan, gia: { slug: đồng } }.
+const shop = read('gia-ban');
 const texts = {};
 
 const categoryBySlug = Object.fromEntries(categories.map((c) => [c.slug, c]));
@@ -113,6 +115,7 @@ function refreshProduct(p) {
   const lbl = webpSize(path.join(__dirname, '..', 'public', 'images', 'products-label', `${p.slug}.webp`));
   p.labelImg = lbl && !OLD_PHOTOS ? { src: `/images/products-label/${p.slug}.webp`, ...lbl } : null;
   p.video = productVideos[p.slug] || null;
+  p.price = shop.gia[p.slug] || 0;
   p.search = fold([p.name, p.tagline, ...p.uses].join(' ').replace(/<[^>]+>/g, ' '));
 }
 
@@ -192,7 +195,8 @@ for (const p of posts) {
      categories.<slug>.blurb    texts.home-hero-title
    "rich" values keep simple formatting (bold, lists, superscript); "text" values are plain. */
 const FIELDS = {
-  company: { hotline: 'text', address: 'text', email: 'text', vision: 'text', mission: 'text', 'phones.*': 'text', 'values.*': 'text', 'overview.*': 'text', tax_id: 'text', reg_date: 'text', reg_place: 'text', representative: 'text', bank_name: 'text', bank_account: 'text', bank_holder: 'text', bct_url: 'text' },
+  // Tài khoản ngân hàng cố ý không cho sửa trên trang: mã QR thu tiền lấy từ content/company.json.
+  company: { hotline: 'text', address: 'text', email: 'text', vision: 'text', mission: 'text', 'phones.*': 'text', 'values.*': 'text', 'overview.*': 'text', tax_id: 'text', reg_date: 'text', reg_place: 'text', representative: 'text', bct_url: 'text' },
   products: { name: 'text', tagline: 'text', packaging: 'text', 'uses.*': 'rich', 'dose.*': 'rich', 'composition.*': 'rich' },
   posts: { title: 'text', excerpt: 'text', body: 'rich' },
   categories: { name: 'text', blurb: 'text' },
@@ -369,6 +373,7 @@ module.exports = {
   relatedProducts,
   productsMentioned,
   landingVideos,
+  shop,
   videos,
   fold,
   saveEdits,

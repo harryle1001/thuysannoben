@@ -1,0 +1,25 @@
+{
+  "ghi_chu": "Giá bán lẻ trên web, đồng/đơn vị. Đổi giá sửa ở đây. chuyen_khoan=false thì ẩn mã QR, khách chỉ đặt đơn chờ gọi xác nhận.",
+  "chuyen_khoan": true,
+  "gia": {
+    "super-aqua-80": 418000,
+    "vh-glubenco-pro": 298000,
+    "ben-iq": 418000,
+    "de-zoo": 630000,
+    "pro-alga-new": 278000,
+    "edta-99": 316000,
+    "bacpower": 333000,
+    "prawnzyme": 333000,
+    "super-yucca": 333000,
+    "bio-premix": 158000,
+    "kia-c-tat": 246000,
+    "pro-aq": 228000,
+    "prozyme": 228000,
+    "aqua-biotic": 298000,
+    "aminovit": 298000,
+    "hepaliver-fs": 278000,
+    "hepaplus": 278000,
+    "premix-ora": 263000,
+    "mega-cid": 488000
+  }
+}

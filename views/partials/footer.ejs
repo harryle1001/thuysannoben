@@ -38,6 +38,7 @@
       <h2 class="site-footer__title">Sản phẩm</h2>
       <ul class="link-list">
         <% for (const cat of categories) { %><li><a href="/san-pham/nhom/<%= cat.slug %>"><%= cat.name %></a></li><% } %>
+        <li><a href="/store">Cửa hàng</a></li>
         <li><a href="/san-pham">Tất cả sản phẩm</a></li>
         <li><a href="/tinh-lieu">Tính liều theo ao</a></li>
         <li><a href="/lich-cham-soc">Lịch chăm sóc tôm</a></li>
@@ -92,6 +93,12 @@
 </footer>
 
 
+<% if (!locals.noCart) { const priced = shopPrices; %>
+<div class="cartbar" data-cart-bar data-prices="<%= JSON.stringify(priced) %>" hidden>
+  <p class="cartbar__sum" aria-live="polite"><span data-cart-count></span><strong data-cart-total></strong></p>
+  <a class="btn btn--sun" href="/thanh-toan">Thanh toán</a>
+</div>
+<% } %>
 <a class="quote-badge" href="/bao-gia" data-quote-badge hidden><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>Báo giá <span class="quote-badge__n" data-quote-count>0</span></a>
 
 <div class="float-chat" role="group" aria-label="Nhắn tin với Noben">
