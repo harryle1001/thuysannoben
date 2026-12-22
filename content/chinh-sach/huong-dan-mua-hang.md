@@ -2,7 +2,7 @@
 title: Hướng dẫn mua hàng
 description: Quy trình đặt mua thuốc thủy sản, chế phẩm sinh học, khoáng chất tại {{TEN}}: chọn sản phẩm, gửi yêu cầu, xác nhận đơn, thanh toán, giao nhận và hỗ trợ sau bán hàng.
 order: 1
-updated: 2026-11-10
+updated: 2026-12-23
 ---
 
 Trang này hướng dẫn Quý khách các bước mua hàng tại website {{WEBSITE}} của {{TEN}}. Quý khách có thể đặt hàng trực tuyến trên website, qua điện thoại, Zalo hoặc mua trực tiếp tại công ty.
@@ -11,6 +11,7 @@ Trang này hướng dẫn Quý khách các bước mua hàng tại website {{WEB
 
 | Cách đặt hàng | Thông tin |
 | --- | --- |
+| Đặt mua trên website | Bấm **Mua hàng** ở sản phẩm có giá, rồi vào [Thanh toán](/thanh-toan) |
 | Gọi điện thoại | Hotline {{HOTLINE}}, phòng kinh doanh {{DIEN_THOAI}} |
 | Nhắn tin Zalo | Zalo {{HOTLINE}} |
 | Gửi yêu cầu trên website | Bấm nút "Gửi yêu cầu" trên trang sản phẩm hoặc điền form tại trang [Liên hệ](/lien-he) |
@@ -23,7 +24,11 @@ Trang này hướng dẫn Quý khách các bước mua hàng tại website {{WEB
 
 Quý khách xem sản phẩm tại mục [Sản phẩm](/san-pham), có thể lọc theo nhóm sản phẩm hoặc theo vấn đề ao nuôi đang gặp. Mỗi trang sản phẩm có công dụng, hướng dẫn sử dụng và hình ảnh nhãn bao bì để Quý khách tham khảo.
 
-### Bước 2: Gửi yêu cầu đặt hàng
+### Bước 2: Đặt hàng
+
+**Sản phẩm có giá trên website:** bấm **Mua hàng**, chọn số lượng rồi bấm **Thanh toán**. Quý khách điền họ tên, số điện thoại, địa chỉ nhận hàng, chọn cách thanh toán và bấm **Đặt hàng**. Đơn hàng lẻ đặt trên website được miễn phí giao hàng.
+
+**Sản phẩm chưa có giá, mua số lượng lớn:** gửi yêu cầu để được báo giá.
 
 Trên trang sản phẩm, bấm **Gửi yêu cầu** hoặc **Gọi** để liên hệ. Khi gửi yêu cầu qua website, Quý khách điền:
 
@@ -49,7 +54,8 @@ Kỹ thuật viên hướng dẫn cách sử dụng sản phẩm phù hợp vớ
 
 ## Giá bán và hóa đơn
 
-- Giá sản phẩm được báo khi xác nhận đơn hàng, tùy quy cách, số lượng và khu vực giao hàng. Giá đã báo được giữ nguyên cho đơn hàng đã xác nhận.
+- Sản phẩm có giá niêm yết trên website được bán đúng giá đó tại thời điểm đặt hàng.
+- Giá các sản phẩm khác được báo khi xác nhận đơn hàng, tùy quy cách, số lượng và khu vực giao hàng. Giá đã báo được giữ nguyên cho đơn hàng đã xác nhận.
 - Giá bán cho đại lý áp dụng theo thỏa thuận hoặc hợp đồng đại lý.
 - {{TEN}} xuất hóa đơn theo quy định của pháp luật cho mọi đơn hàng.
 

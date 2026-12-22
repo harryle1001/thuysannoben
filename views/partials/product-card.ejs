@@ -10,6 +10,7 @@
       <p class="cat-tag cat-tag--<%= p.category %>"><%= p.categoryInfo.name %></p>
       <h3 class="pcard__name"><%- ef(`products.${p.slug}.name`, p.name) %></h3>
       <p class="pcard__tagline"><%- ef(`products.${p.slug}.tagline`, p.tagline) %></p>
+      <% if (locals.lang !== 'en') { %><p class="pcard__price"><%= p.price ? vnd(p.price) : 'Liên hệ' %></p><% } %>
       <span class="pcard__cta">Xem chi tiết</span>
     </div>
   </a>

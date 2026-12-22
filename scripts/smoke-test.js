@@ -33,6 +33,11 @@ const checks = [
   ['/chung-nhan', 200],
   ['/gia-cong', 200],
   ['/lien-he', 200],
+  ['/store', 200],
+  ['/thanh-toan', 200],
+  ['/thanh-toan?sp=bacpower', 200],
+  ['/don-hang/NB0101AAAAA', 404],
+  ['/quan-tri/don-hang', 303, '/quan-tri/dang-nhap?next=/quan-tri/don-hang'],
   ['/tinh-lieu', 200],
   ['/video', 200],
   ['/tuyen-dai-ly', 200],
@@ -97,6 +102,25 @@ server.stdout.on('data', async (chunk) => {
   await extra('/healthz báo ghi được dữ liệu', async () => (await (await fetch(base + '/healthz')).json()).dataWritable === true);
   await extra('form dry-run không lưu', async () => (await form(true)).dryRun === true && leadCount() === 0);
   await extra('form thật lưu vào DATA_DIR', async () => (await form(false)).ok === true && leadCount() === 1);
+  // Đặt hàng: giá lấy từ máy chủ, sản phẩm không có giá bị từ chối, trang đơn cần đúng khóa, QR đúng tài khoản và số tiền.
+  const buy = (body) => fetch(base + '/thanh-toan', { method: 'POST', redirect: 'manual', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ name: 'Kiểm thử', phone: '0900000000', address: 'Ấp 1, xã Kiểm Thử, tỉnh Cà Mau', pay: 'ck', dong_y: '1', ...body }) });
+  const shop = require('../content/gia-ban.json');
+  const allProducts = require('../content/products.json');
+  await extra('đúng 19 sản phẩm có giá, đều có trong danh mục', async () => Object.keys(shop.gia).length === 19 && Object.entries(shop.gia).every(([s, g]) => Number.isInteger(g) && g > 0 && allProducts.some((p) => p.slug === s && p.isNew)));
+  await extra('đặt sản phẩm không bán online bị từ chối', async () => (await buy({ sl_rimix: '1' })).status === 422);
+  await extra('tổng tiền trình duyệt gửi sai bị từ chối', async () => (await buy({ 'sl_ben-iq': '1', tong: '1000' })).status === 422);
+  await extra('đặt hàng lưu đúng tổng, trang đơn có khóa', async () => {
+    const r = await buy({ 'sl_ben-iq': '2', 'sl_bio-premix': '1' });
+    const o = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'orders.jsonl'), 'utf8').trim());
+    const loc = r.headers.get('location');
+    const page = await (await fetch(base + loc)).text();
+    return r.status === 303 && o.total === shop.gia['ben-iq'] * 2 + shop.gia['bio-premix'] && page.includes(o.code) && !page.includes('0900000000') && (await fetch(`${base}/don-hang/${o.code}?k=sai`)).status === 404;
+  });
+  // Chuỗi mẫu đã so khớp với thư viện vietnam-qr-pay 23/12/2026.
+  await extra('chuỗi VietQR đúng chuẩn', async () => {
+    const co = require('../content/company.json');
+    return require('../src/vietqr').payload({ bin: co.bank_bin, account: co.bank_account, amount: 2000, content: 'NB2312THU1' }) === '00020101021238530010A0000007270123000697041601092205688680208QRIBFTTA5303704540420005802VN62140810NB2312THU1630416A7';
+  });
   server.kill();
   fs.rmSync(DATA_DIR, { recursive: true, force: true });
   console.log(failed ? `\n${failed} kiểm tra thất bại` : '\nTất cả kiểm tra đều đạt');

@@ -104,6 +104,7 @@ function product(p) {
     manufacturer: { '@id': ORG_ID, '@type': 'Organization', name: c.company.legal },
     category: p.categoryInfo.name,
     audience: { '@type': 'Audience', audienceType: 'Người nuôi tôm, cá và đại lý thuốc thủy sản' },
+    ...(p.price ? { offers: { '@type': 'Offer', url: abs(p.url), price: p.price, priceCurrency: 'VND', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/NewCondition', seller: { '@id': ORG_ID } } } : {}),
   };
 }
 

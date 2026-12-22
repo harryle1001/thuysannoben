@@ -89,7 +89,7 @@ let writableCache = { at: 0, ok: false };
 app.get('/healthz', (req, res) => {
   if (Date.now() - writableCache.at > 60 * 1000) writableCache = { at: Date.now(), ok: dataDir.isWritable() };
   res.set('Cache-Control', 'no-store').set('X-Robots-Tag', 'noindex');
-  res.json({ ok: writableCache.ok, uptime: Math.round(process.uptime()), dataWritable: writableCache.ok, dataLocation: dataDir.SOURCE, migratedFiles: dataDir.migratedCount, commit: COMMIT });
+  res.json({ ok: writableCache.ok, uptime: Math.round(process.uptime()), dataWritable: writableCache.ok, dataLocation: dataDir.SOURCE, migratedFiles: dataDir.migratedCount, mail: require('./src/mail').state(), commit: COMMIT });
 });
 
 app.use(routes);

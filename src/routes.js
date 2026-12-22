@@ -8,6 +8,9 @@ const backup = require('./backup');
 const seo = require('./seo');
 const policies = require('./policies');
 const chat = require('./chat');
+const orders = require('./orders');
+const mail = require('./mail');
+const vietqr = require('./vietqr');
 const dealers = require('./dealers');
 const en = require('./en');
 
@@ -57,6 +60,8 @@ router.use((req, res, next) => {
       .join('');
     return `<img src="${i.src}" width="${i.w}" height="${i.h}"${attrs}>`;
   };
+  res.locals.vnd = orders.vnd;
+  res.locals.shopPrices = c.shop.gia;
   res.locals.jsonld = [];
   const enPath = en.enFor(req.path);
   res.locals.alt = enPath ? { vi: req.path.replace(/\/$/, '') || '/', en: enPath } : null;
@@ -376,7 +381,8 @@ function productFaq(p, related, solutions) {
   if (solutions.length) {
     faq.push({ q: `${p.name} dùng khi ao tôm gặp vấn đề gì?`, a: `<p>${esc(p.name)} thường được dùng trong phác đồ xử lý: ${solutions.map((s) => `<a href="${s.url}">${esc(s.symptomInfo.label.toLowerCase())}</a>`).join(', ')}.</p>` });
   }
-  faq.push({ q: `${p.name} giá bao nhiêu?`, a: `<p>Giá ${esc(p.name)} tùy quy cách đóng gói, số lượng và khu vực giao hàng. Noben là nhà sản xuất nên báo giá trực tiếp từ nhà máy, có giá riêng cho đại lý. Gọi hoặc nhắn Zalo <a href="tel:${co.hotline.replace(/\D/g, '')}">${esc(co.hotline)}</a> để nhận báo giá trong ngày.</p>` });
+  if (p.price) faq.push({ q: `${p.name} giá bao nhiêu?`, a: `<p>Giá bán lẻ ${esc(p.name)}${p.packaging ? ` ${esc(p.packaging.toLowerCase())}` : ''} là <strong>${orders.vnd(p.price)}</strong>, miễn phí giao hàng khi đặt trên website. Đặt mua ngay tại <a href="/thanh-toan?sp=${p.slug}">trang thanh toán</a>. Đại lý và khách mua số lượng lớn gọi hoặc nhắn Zalo <a href="tel:${co.hotline.replace(/\D/g, '')}">${esc(co.hotline)}</a> để nhận báo giá.</p>` });
+  else faq.push({ q: `${p.name} giá bao nhiêu?`, a: `<p>Giá ${esc(p.name)} tùy quy cách đóng gói, số lượng và khu vực giao hàng. Noben là nhà sản xuất nên báo giá trực tiếp từ nhà máy, có giá riêng cho đại lý. Gọi hoặc nhắn Zalo <a href="tel:${co.hotline.replace(/\D/g, '')}">${esc(co.hotline)}</a> để nhận báo giá trong ngày.</p>` });
   faq.push({ q: `Mua ${p.name} chính hãng ở đâu?`, a: `<p>Mua trực tiếp từ ${esc(co.name)} (nhà máy tại Củ Chi, TP.HCM) qua hotline ${esc(co.hotline)}, Zalo hoặc <a href="/lien-he?san-pham=${p.slug}">form liên hệ</a>, hoặc tại các đại lý thuốc thủy sản phân phối sản phẩm Noben. Noben giao hàng toàn quốc, xem <a href="/chinh-sach/huong-dan-mua-hang">hướng dẫn mua hàng</a> và <a href="/chinh-sach/chinh-sach-van-chuyen">chính sách vận chuyển</a>.</p>` });
   if (related.length) {
     faq.push({ q: `Có thể dùng ${p.name} cùng sản phẩm nào?`, a: `<p>Sản phẩm Noben thường phối hợp cho cùng vấn đề ao nuôi: ${related.slice(0, 4).map((r) => `<a href="${r.url}">${esc(r.name)}</a>`).join(', ')}. Nên hỏi kỹ thuật viên trước khi phối hợp để có liều và thời điểm phù hợp.</p>` });
@@ -802,6 +808,80 @@ router.post('/lien-he', async (req, res, next) => {
 });
 
 
+// ---------- Mua hàng: chọn sản phẩm, thanh toán, trang đơn có mã QR ----------
+const canTransfer = () => c.shop.chuyen_khoan === true;
+function renderCheckout(req, res, { status = 200, values = {}, qty = {}, errors = {} } = {}) {
+  res.status(status).set('Cache-Control', 'private, no-store').render('pages/checkout', {
+    meta: { title: 'Thanh toán đơn hàng – Thủy sản Noben', noindex: true },
+    items: c.products.filter((p) => p.price),
+    canTransfer: canTransfer(),
+    maxQty: orders.MAX_QTY,
+    values, qty, errors,
+  });
+}
+router.get('/store', (req, res) => {
+  const items = c.products.filter((p) => p.price);
+  res.render('pages/store', {
+    meta: {
+      title: 'Cửa hàng Noben: mua thuốc thủy sản giá nhà máy',
+      description: `Mua online ${items.length} sản phẩm Noben cho ao tôm, cá: xử lý nước, vi sinh đáy ao, khoáng, dinh dưỡng. Có giá niêm yết, miễn phí giao hàng, chuyển khoản bằng mã QR.`,
+    },
+    items,
+    jsonld: [crumbs([['Trang chủ', '/'], ['Cửa hàng', '/store']]), seo.itemList('Cửa hàng Noben', items)],
+  });
+});
+router.get(['/cua-hang', '/shop'], (req, res) => res.redirect(301, '/store'));
+router.get('/thanh-toan', (req, res) => {
+  const p = c.productBySlug[String(req.query.sp || '')];
+  renderCheckout(req, res, { qty: p && p.price ? { [p.slug]: 1 } : {} });
+});
+router.post('/thanh-toan', async (req, res, next) => {
+  try {
+    if (!auth.sameOrigin(req)) return res.status(403).send('Yêu cầu không hợp lệ.');
+    if (req.body.website) return res.redirect(303, '/'); // honeypot
+    const { order, qty, errors } = orders.validate(req.body, { products: c.products, canTransfer: canTransfer() });
+    if (Object.keys(errors).length) return renderCheckout(req, res, { status: 422, values: order, qty, errors });
+    if (orders.throttled(req.ip)) {
+      return renderCheckout(req, res, { status: 429, values: order, qty, errors: { form: `Bạn đã đặt nhiều đơn liên tiếp. Vui lòng thử lại sau 10 phút hoặc gọi ${c.company.hotline}.` } });
+    }
+    const saved = await orders.save(order, { ip: req.ip, siteUrl: SITE_URL });
+    res.redirect(303, `/don-hang/${saved.code}?k=${saved.token}`);
+  } catch (err) {
+    next(err);
+  }
+});
+// Trang đơn chỉ mở được bằng khóa riêng trong đường dẫn và không hiện tên, số điện thoại, địa chỉ khách.
+async function orderFor(req) {
+  const o = await orders.find(req.params.code);
+  return o && auth.safeEqual(String(req.query.k || ''), o.token) ? o : null;
+}
+const orderQr = (o) => vietqr.payload({ bin: c.company.bank_bin, account: c.company.bank_account, amount: o.total, content: o.code });
+router.get('/don-hang/:code', async (req, res, next) => {
+  try {
+    const o = await orderFor(req);
+    if (!o) return next();
+    res.locals.gaId = ''; // đường dẫn có khóa riêng của đơn, không gửi cho Google Analytics
+    res.set('Cache-Control', 'private, no-store').render('pages/order', {
+      meta: { title: `Đơn hàng ${o.code} – Thủy sản Noben`, noindex: true },
+      o, status: (await orders.statuses())[o.code] || orders.firstStatus(o),
+      showQr: o.pay === 'ck' && canTransfer(),
+      qrUrl: `/don-hang/${o.code}/qr.png?k=${o.token}`,
+    });
+  } catch (err) {
+    next(err);
+  }
+});
+router.get('/don-hang/:code/qr.png', async (req, res, next) => {
+  try {
+    const o = await orderFor(req);
+    if (!o || o.pay !== 'ck' || !canTransfer()) return next();
+    if (req.query.tai) res.set('Content-Disposition', `attachment; filename="QR-${o.code}.png"`);
+    res.set('Cache-Control', 'private, no-store').type('png').send(vietqr.png(orderQr(o)));
+  } catch (err) {
+    next(err);
+  }
+});
+
 // ---------- Đại lý ----------
 const PER_PAGE = 24;
 function renderDealers(req, res, province) {
@@ -926,6 +1006,28 @@ router.post('/quan-tri/lien-he/trang-thai', async (req, res, next) => {
     if (json) return res.status(ok ? 200 : 400).json({ ok });
     const back = String(req.body.back || '').replace(/[^\w=&%.+-]/g, '');
     res.redirect(303, '/quan-tri/lien-he?' + (back ? back + '&' : '') + 'saved=1');
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Đơn hàng đặt trên web.
+router.get('/quan-tri/don-hang', async (req, res, next) => {
+  try {
+    if (!adminOk(req)) return res.redirect(303, '/quan-tri/dang-nhap?next=/quan-tri/don-hang');
+    const st = await orders.statuses();
+    const list = (await orders.list()).map((o) => ({ ...o, status: st[o.code] || orders.firstStatus(o) }));
+    res.set('Cache-Control', 'private, no-store').render('pages/admin-orders', { meta: { title: 'Đơn hàng', noindex: true }, list, statuses: orders.STATUSES, mail: mail.state(), saved: req.query.saved === '1' });
+  } catch (err) {
+    next(err);
+  }
+});
+router.post('/quan-tri/don-hang/trang-thai', async (req, res, next) => {
+  try {
+    if (!auth.isAdmin(req)) return res.redirect(303, '/quan-tri/dang-nhap?next=/quan-tri/don-hang');
+    if (!auth.sameOrigin(req)) return res.status(403).send('Yêu cầu không hợp lệ.');
+    const ok = await orders.setStatus(req.body.code, req.body.status);
+    res.redirect(303, '/quan-tri/don-hang' + (ok ? '?saved=1' : ''));
   } catch (err) {
     next(err);
   }
@@ -1057,12 +1159,13 @@ router.get('/lich-cham-soc', (req, res) => {
 const INDEXNOW_KEY = (() => { try { return require('fs').readFileSync(require('path').join(__dirname, '..', 'content', 'indexnow-key.txt'), 'utf8').trim(); } catch { return ''; } })();
 if (INDEXNOW_KEY) router.get(`/${INDEXNOW_KEY}.txt`, (req, res) => res.type('text/plain').send(INDEXNOW_KEY));
 
-router.get('/robots.txt', (req, res) => res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /quan-tri/\nDisallow: /*?q=\nSitemap: ${SITE_URL}/sitemap.xml\n`));
+router.get('/robots.txt', (req, res) => res.type('text/plain').send(`User-agent: *\nAllow: /\nDisallow: /quan-tri/\nDisallow: /don-hang/\nDisallow: /*?q=\nSitemap: ${SITE_URL}/sitemap.xml\n`));
 const xmlEsc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 router.get('/sitemap.xml', (req, res) => {
   const today = new Date().toISOString().slice(0, 10);
   const entries = [
     { loc: '/', priority: '1.0', changefreq: 'weekly', images: ['/images/brand/banner-1.webp'] },
+    { loc: '/store', priority: '0.9', changefreq: 'weekly' },
     { loc: '/san-pham', priority: '0.9', changefreq: 'weekly' },
     { loc: '/ky-thuat-nuoi', priority: '0.9', changefreq: 'weekly' },
     { loc: '/giai-phap', priority: '0.9', changefreq: 'monthly' },

@@ -61,9 +61,10 @@
   "reg_date": "",
   "reg_place": "",
   "representative": "",
-  "bank_name": "",
-  "bank_account": "",
-  "bank_holder": "",
+  "bank_name": "ACB (Ngân hàng TMCP Á Châu)",
+  "bank_bin": "970416",
+  "bank_account": "220568868",
+  "bank_holder": "CONG TY TNHH NO BEN",
   "bct_url": "",
   "ga_id": "G-29W5LWFN7D"
 }

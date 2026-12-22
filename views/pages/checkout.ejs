@@ -1,0 +1,77 @@
+<%- include('../partials/header') %>
+<%
+  const v = values;
+  const err = (k) => `<p class="field__error" id="e-${k}">${errors[k] || ''}</p>`;
+  const bad = (k) => (errors[k] ? ` aria-invalid="true" aria-describedby="e-${k}"` : '');
+  const pay = v.pay || (canTransfer ? 'ck' : 'goi');
+%>
+<section class="khead">
+  <div class="wrap">
+    <%- include('../partials/crumbs', { items: [['Thanh toán']] }) %>
+    <h1 class="khead__title">Thanh toán</h1>
+    <p class="khead__lead">Miễn phí giao hàng toàn quốc cho đơn lẻ đặt trên website.</p>
+  </div>
+</section>
+<section class="section section--top-tight">
+  <form class="wrap checkout" action="/thanh-toan" method="post" data-checkout>
+    <div class="form--card checkout__main">
+      <% if (errors.form) { %><p class="form__status is-error" role="alert"><%= errors.form %></p><% } %>
+      <h2 class="h3">Sản phẩm</h2>
+      <% if (errors.items) { %><p class="field__error" role="alert"><%= errors.items %></p><% } %>
+      <ul class="citems">
+        <% items.forEach((p) => { const n = qty[p.slug] || 0; %>
+        <li class="citem" data-item data-slug="<%= p.slug %>" data-price="<%= p.price %>"<% if (!n) { %> hidden<% } %>>
+          <img class="citem__img" src="<%= p.banner ? p.banner.sm : p.image.src %>" alt="" width="68" height="68" loading="lazy">
+          <div class="citem__text"><a href="<%= p.url %>"><%= p.name %></a><small><%= p.packaging %> · <%= vnd(p.price) %></small></div>
+          <div class="step">
+            <button type="button" data-step="-1" aria-label="Bớt 1 <%= p.name %>">−</button>
+            <input type="number" name="sl_<%= p.slug %>" value="<%= n %>" min="0" max="<%= maxQty %>" inputmode="numeric" aria-label="Số lượng <%= p.name %>">
+            <button type="button" data-step="1" aria-label="Thêm 1 <%= p.name %>">+</button>
+          </div>
+          <strong class="citem__sum" data-sum><%= vnd(p.price * n) %></strong>
+        </li>
+        <% }) %>
+      </ul>
+      <p class="checkout__empty" data-empty hidden>Chưa có sản phẩm nào. Chọn thêm ở danh sách bên dưới.</p>
+      <details class="cadd" data-add>
+        <summary>Chọn thêm sản phẩm</summary>
+        <ul>
+          <% items.forEach((p) => { %>
+          <li data-add-row="<%= p.slug %>"><span><%= p.name %><small><%= p.packaging %> · <%= vnd(p.price) %></small></span><button class="btn btn--line btn--sm" type="button" data-add-slug="<%= p.slug %>" aria-label="Thêm <%= p.name %>">Thêm</button></li>
+          <% }) %>
+        </ul>
+      </details>
+
+      <h2 class="h3 checkout__h">Người nhận hàng</h2>
+      <div class="form">
+        <div class="form__row">
+          <div class="field"><label for="c-name">Họ tên</label><input id="c-name" name="name" value="<%= v.name || '' %>" autocomplete="name" required minlength="2" maxlength="80"<%- bad('name') %>><%- err('name') %></div>
+          <div class="field"><label for="c-phone">Số điện thoại / Zalo</label><input id="c-phone" name="phone" value="<%= v.phone || '' %>" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"<%- bad('phone') %>><%- err('phone') %></div>
+        </div>
+        <div class="field"><label for="c-addr">Địa chỉ nhận hàng</label><input id="c-addr" name="address" value="<%= v.address || '' %>" autocomplete="street-address" required minlength="10" maxlength="240" placeholder="Số nhà hoặc ấp, xã/phường, tỉnh/thành"<%- bad('address') %>><%- err('address') %></div>
+        <div class="field"><label for="c-note">Ghi chú <span class="opt">(không bắt buộc)</span></label><textarea id="c-note" name="note" rows="2" maxlength="1000"><%= v.note || '' %></textarea></div>
+      </div>
+    </div>
+
+    <aside class="checkout__side form--card">
+      <h2 class="form__title">Cách thanh toán</h2>
+      <% if (canTransfer) { %>
+      <label class="payopt"><input type="radio" name="pay" value="ck"<%= pay === 'ck' ? ' checked' : '' %>><span><strong>Chuyển khoản bằng mã QR</strong><small>Mã QR ngân hàng có sẵn số tiền và mã đơn, hiện ngay sau khi đặt hàng.</small></span></label>
+      <% } %>
+      <label class="payopt"><input type="radio" name="pay" value="goi"<%= pay === 'goi' ? ' checked' : '' %>><span><strong>Noben gọi xác nhận trước</strong><small>Nhân viên gọi lại trong giờ làm việc, thanh toán sau khi xác nhận.</small></span></label>
+      <%- err('pay') %>
+      <dl class="ctotal">
+        <div><dt>Tiền hàng</dt><dd data-total>0đ</dd></div>
+        <div><dt>Giao hàng</dt><dd>Miễn phí</dd></div>
+        <div class="ctotal__all"><dt>Tổng cộng</dt><dd data-total>0đ</dd></div>
+      </dl>
+      <label class="agree"><input type="checkbox" name="dong_y" value="1" required<%- bad('dong_y') %>><span>Tôi đồng ý với <a href="/chinh-sach/dieu-khoan-su-dung" target="_blank">điều khoản</a>, <a href="/chinh-sach/chinh-sach-van-chuyen" target="_blank">giao hàng</a>, <a href="/chinh-sach/chinh-sach-doi-tra" target="_blank">đổi trả</a> và <a href="/chinh-sach/chinh-sach-bao-mat" target="_blank">bảo mật thông tin</a>.</span></label>
+      <%- err('dong_y') %>
+      <input type="hidden" name="tong" value="" data-total-field>
+      <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="btn btn--sun btn--block btn--lg" type="submit" data-submit>Đặt hàng</button>
+      <p class="checkout__help">Cần giúp? Gọi <a href="<%= tel(company.hotline) %>"><%= company.hotline %></a> hoặc <a href="<%= zaloUrl %>" target="_blank" rel="noopener">nhắn Zalo</a>.</p>
+    </aside>
+  </form>
+</section>
+<%- include('../partials/footer', { noCart: true }) %>
