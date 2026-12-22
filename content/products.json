@@ -55,7 +55,8 @@
       "mid": "/images/products/super-aqua-80-banner-680.webp",
       "sm": "/images/products/sm/super-aqua-80-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "SUPER AQUA 80 – BKC 50% sát trùng nước ao tôm"
   },
   {
     "slug": "vh-glubenco-pro",
@@ -114,7 +115,8 @@
       "mid": "/images/products/vh-glubenco-pro-banner-680.webp",
       "sm": "/images/products/sm/vh-glubenco-pro-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "VH-GLUBENCO PRO – Glutaraldehyde sát trùng ao"
   },
   {
     "slug": "ben-iq",
@@ -177,7 +179,8 @@
       "mid": "/images/products/ben-iq-banner-680.webp",
       "sm": "/images/products/sm/ben-iq-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "BEN IQ – Iodine PVP sát trùng nước ao tôm"
   },
   {
     "slug": "de-zoo",
@@ -242,7 +245,8 @@
       "mid": "/images/products/de-zoo-banner-680.webp",
       "sm": "/images/products/sm/de-zoo-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "DE-ZOO – Đồng sunfat dạng nước cắt tảo ao tôm"
   },
   {
     "slug": "pro-alga-new",
@@ -300,7 +304,8 @@
       "mid": "/images/products/pro-alga-new-banner-680.webp",
       "sm": "/images/products/sm/pro-alga-new-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "PRO ALGA NEW – Bột cắt tảo sợi, tảo lam ao tôm"
   },
   {
     "slug": "edta-99",
@@ -357,7 +362,8 @@
       "mid": "/images/products/edta-99-banner-680.webp",
       "sm": "/images/products/sm/edta-99-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "EDTA 99 – Khử kim loại nặng, phèn đáy ao tôm"
   },
   {
     "slug": "bacpower",
@@ -421,7 +427,8 @@
       "mid": "/images/products/bacpower-banner-680.webp",
       "sm": "/images/products/sm/bacpower-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "BACPOWER – Vi sinh Bacillus xử lý đáy ao tôm"
   },
   {
     "slug": "prawnzyme",
@@ -485,7 +492,8 @@
       "mid": "/images/products/prawnzyme-banner-680.webp",
       "sm": "/images/products/sm/prawnzyme-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "PRAWNZYME – Vi sinh phân hủy mùn bã đáy ao"
   },
   {
     "slug": "super-yucca",
@@ -541,7 +549,8 @@
       "mid": "/images/products/super-yucca-banner-680.webp",
       "sm": "/images/products/sm/super-yucca-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "SUPER YUCCA – Yucca nước hấp thu khí độc NH3"
   },
   {
     "slug": "bio-premix",
@@ -596,7 +605,8 @@
       "mid": "/images/products/bio-premix-banner-680.webp",
       "sm": "/images/products/sm/bio-premix-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "BIO PREMIX – Khoáng tạt ao Ca, Mg, P cho tôm"
   },
   {
     "slug": "kia-c-tat",
@@ -654,7 +664,8 @@
       "mid": "/images/products/kia-c-tat-banner-680.webp",
       "sm": "/images/products/sm/kia-c-tat-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "KIA C TẠT – Vitamin C tạt ao giảm stress tôm"
   },
   {
     "slug": "pro-aq",
@@ -714,7 +725,8 @@
       "mid": "/images/products/pro-aq-banner-680.webp",
       "sm": "/images/products/sm/pro-aq-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "PRO AQ – Men vi sinh Bacillus trộn thức ăn tôm"
   },
   {
     "slug": "prozyme",
@@ -774,7 +786,8 @@
       "mid": "/images/products/prozyme-banner-680.webp",
       "sm": "/images/products/sm/prozyme-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "PROZYM – Men tiêu hóa enzyme cho tôm, cá"
   },
   {
     "slug": "aqua-biotic",
@@ -833,7 +846,8 @@
       "mid": "/images/products/aqua-biotic-banner-680.webp",
       "sm": "/images/products/sm/aqua-biotic-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "AQUA BIOTIC – Men vi sinh dạng nước cho tôm"
   },
   {
     "slug": "aminovit",
@@ -891,7 +905,8 @@
       "mid": "/images/products/aminovit-banner-680.webp",
       "sm": "/images/products/sm/aminovit-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "AMINOVIT – Đạm cá, acid amin giúp tôm ham ăn"
   },
   {
     "slug": "hepaliver-fs",
@@ -953,7 +968,8 @@
       "mid": "/images/products/hepaliver-fs-banner-680.webp",
       "sm": "/images/products/sm/hepaliver-fs-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "HEPALIVER-FS – Bổ gan sorbitol cho tôm, cá"
   },
   {
     "slug": "hepaplus",
@@ -1013,7 +1029,8 @@
       "mid": "/images/products/hepaplus-banner-680.webp",
       "sm": "/images/products/sm/hepaplus-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "HEPAPLUS – Bổ gan, giải độc gan cho tôm, cá"
   },
   {
     "slug": "premix-ora",
@@ -1071,7 +1088,8 @@
       "mid": "/images/products/premix-ora-banner-680.webp",
       "sm": "/images/products/sm/premix-ora-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "PREMIX ORA – Khoáng nước K, Mg trộn thức ăn tôm"
   },
   {
     "slug": "mega-cid",
@@ -1127,7 +1145,8 @@
       "mid": "/images/products/mega-cid-banner-680.webp",
       "sm": "/images/products/sm/mega-cid-banner.webp"
     },
-    "isNew": true
+    "isNew": true,
+    "seoTitle": "MEGA CID NEW – Acid hữu cơ trộn thức ăn tôm, cá"
   },
   {
     "slug": "amylac",
