@@ -9,3 +9,8 @@
 - Ảnh bìa tên `su-dung-prazi-s-...` (sản phẩm ẩn) vẫn dùng ở `content/kien-thuc/benh-hoai-tu-gan-tuy-nhp-tren-tom.md:9`, `gan-tuy-tom-cau-tao-chuc-nang-cach-kiem-tra.md:9`.
 - Xếp hạng phương án: 1 đại lý mùa bệnh · 2 OEM · 3 trực tiếp. Chưa có số doanh thu thật.
 
+
+## 2026-12-01 — THÁNG 1
+- Commit dad2f6c: PDF tuyển đại lý 6 trang; lấy `c.products` (đã lọc HIDDEN), không ghi giá/chiết khấu → ĐẠT. Web chạy 4,3 s (chậm hơn 3,2 s).
+- Còn tồn: ảnh bìa tên prazi ở 2 bài kiến thức; lệch năm TCCS 2020/2021 chưa giải.
+- Viết định hướng 12 tháng + 3 mục tiêu quý (12/2026–2/2027) trong chien-luoc.md.

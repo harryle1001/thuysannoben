@@ -2,6 +2,13 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-24 — NGÀY
+- 4 commit mới #55–58: SEO 19 SP, landing giá sỉ, cửa hàng/giỏ/QR, email đơn hàng; web vẫn sống theo ngữ cảnh 1,2 s.
+- CẦN SỬA: #55 đưa tiêu đề SEO cho PRO ALGA NEW, BEN IQ, KIA C TẠT, HEPAPLUS, MEGA CID NEW khi hồ sơ TCCS còn thiếu/lệch; tham chiếu `content/products.json:177-305,463-488,986-1010,3675-3710` và tồn cũ 12/12–14/12.
+- CẦN SỬA: #58 đã thêm email vào đơn và trang quản trị, nhưng `src/orders.js:103` mới ghi email trong thư; không thấy lỗi an toàn hay khóa bí mật bị commit. Cần test đơn thật ở hosting sau khi anh kiểm tra cấu hình riêng.
+- Giá bán #57 là dữ liệu thương mại, không phải nội dung TCCS; chưa có căn cứ để kết luận giá/quy cách mới sai. Danh sách HIDDEN vẫn giữ kháng sinh và trị ký sinh trùng.
+- Không sửa code; còn 1 tệp ZIP chưa commit của anh, giữ nguyên.
+
 ## 2026-12-19 — NGÀY
 - 5 commit mới: #48–50 chỉ đổi CLAUDE.md/.claude/agents SEO; #52 sửa mô tả SEO, alt ảnh sản phẩm và cắt mô tả. Không đổi thành phần, công dụng, liều dùng, quy cách, mã số hay HIDDEN.
 - Đối chiếu #52: giữ đúng số trong mô tả như `1.000 ppm`, `CuSO4.5H2O`; alt ảnh là metadata SEO, không phải nội dung TCCS. Không thấy khóa bí mật trong các file liên quan.
@@ -52,8 +59,3 @@
 - 20 commit: +6 bài kiến thức (sản phẩm gợi ý không dính HIDDEN), 62 bài bỏ SP ẩn, SORBEST sửa theo TCCS (web+EN+nhãn), EN bỏ "treat" cho bệnh, chlorine 30 ppm/7 ngày theo Cục TS&KN, tốc độ/CLS, nút gọi nổi → ĐẠT. Không thấy khóa bí mật.
 - Web chạy 1,2 s (01/12: 4,3 s).
 - Còn tồn: ảnh bìa tên `su-dung-prazi-s-...` ở `content/kien-thuc/benh-hoai-tu-gan-tuy-nhp-tren-tom.md:9`, `gan-tuy-tom-cau-tao-chuc-nang-cach-kiem-tra.md:9`; lệch năm TCCS 2020/2021 chờ anh.
-
-## 2026-12-01 — THÁNG 1
-- Commit dad2f6c: PDF tuyển đại lý 6 trang; lấy `c.products` (đã lọc HIDDEN), không ghi giá/chiết khấu → ĐẠT. Web chạy 4,3 s (chậm hơn 3,2 s).
-- Còn tồn: ảnh bìa tên prazi ở 2 bài kiến thức; lệch năm TCCS 2020/2021 chưa giải.
-- Viết định hướng 12 tháng + 3 mục tiêu quý (12/2026–2/2027) trong chien-luoc.md.
