@@ -29,6 +29,7 @@ LY = {}          # layer (OCG) của trang đang dựng; rỗng = bản in outli
 CHI_TK = False   # chỉ dựng lớp thiết kế (để xuất SVG)
 VUNG = []        # vùng dọc (pt) của phần nhãn trên mỗi trang decal túi: chữ ngoài vùng (dải xé) bỏ khỏi SVG
 
+CHI = set(filter(None, os.environ.get("CHI", "").split(",")))  # CHI=slug1,slug2: chỉ dựng vài SP, giữ số thứ tự
 DATA = json.load(open(os.path.join(ROOT, "nhan", "san-pham-son-ha.json"), encoding="utf-8"))["san_pham"]
 KT = json.load(open(os.path.join(ROOT, "kich-thuoc.json"), encoding="utf-8"))
 FONT = next((f for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/arial.ttf",
@@ -106,9 +107,11 @@ def dat_tui(doc, src, W, H, chu):
         nen = px(sp, tx0 + 1 * f, ty0 + (SEAL + CH / 2) * f) if i == 0 else px(sp, (tx0 + tx1) / 2, ty0 + (SEAL + 1) * f)
         pg, trim = khung(doc, w, h)
         if not CHI_TK: pg.draw_rect(trim + (-B * MM, -B * MM, B * MM, B * MM), color=None, fill=nen, oc=LY.get("nen", 0))
-        clip = fitz.Rect((tx0 - B * f) * MM, (ty0 + SEAL * f) * MM, (tx1 + B * f) * MM, (ty0 + (H - BOT) * f) * MM)
+        # thụt vùng cắt vào HT mm: bỏ sợi màu của dải xé/dải hàn và mép tràn lề nguồn dính ở rìa vùng cắt
+        HT = 0.3; NG = B - 3 * HT
+        clip = fitz.Rect((tx0 - NG * f) * MM, (ty0 + (SEAL + HT) * f) * MM, (tx1 + NG * f) * MM, (ty0 + (H - BOT - HT) * f) * MM)
         ah = CH * sc; y0 = (h - ah) / 2
-        dst = fitz.Rect(trim.x0 - B * sc * MM, trim.y0 + y0 * MM, trim.x1 + B * sc * MM, trim.y0 + (y0 + ah) * MM)
+        dst = fitz.Rect(trim.x0 - NG * sc * MM, trim.y0 + (y0 + HT * sc) * MM, trim.x1 + NG * sc * MM, trim.y0 + (y0 + ah - HT * sc) * MM)
         pg.show_pdf_page(dst, s, i, clip=clip, oc=LY.get("tk", 0)); VUNG.append((dst.y0, dst.y1))
         dau_xen(pg, trim, f"{chu} · decal mặt {mat}")
     return [(w, h), (w, h)]
@@ -310,6 +313,7 @@ def dung(p, qc, ten, SRC):
 SRC = gs_giu_chu if SUA else (lambda a: a)
 ds = []
 for n, p in enumerate(DATA, 1):
+    if CHI and p["slug"] not in CHI: continue
     qc = QC[p["the_tich"]]; slug = p["slug"]
     ten = p["ten"]; name = f"{n:02d}-{slug.upper()}_{qc}"
     doc, sizes, dan = dung(p, qc, ten, SRC)
@@ -340,7 +344,7 @@ TOP = os.path.dirname(OUT)
 gop = fitz.open()
 for x in ds:
     gop.insert_pdf(fitz.open(os.path.join(OUT, x["file"])))
-gop.save(os.path.join(OUT, "00-TAT-CA-DECAL-NOBEN-19SP.pdf"), garbage=3, deflate=True)
+if len(ds) > 1: gop.save(os.path.join(OUT, f"00-TAT-CA-DECAL-NOBEN-{len(ds)}SP.pdf"), garbage=3, deflate=True)
 
 kt = ["KIỂM TRA KỸ THUẬT FILE IN DECAL (tự động)", ""]
 for x in ds:
@@ -388,7 +392,7 @@ for x in ds:
     im.thumbnail((TH * 1.618, TH)); cells.append((im, f"{x['stt']:02d} {x['ten']} {x['qc']} · {x['w']:g}×{x['h']:g} mm"))
 cw = int(TH * 1.618); cols = 5; rows = (len(cells) + cols - 1) // cols
 sheet = Image.new("RGB", (cols * (cw + G) + G, rows * (TH + 42 + G) + G + 42), "#f6f1e6")
-dr = ImageDraw.Draw(sheet); dr.text((G, 12), f"NOBEN – FILE IN DECAL 19 SP ({NGAY}) · đường hồng = đường bế", fill="#2f5e50", font=fnt)
+dr = ImageDraw.Draw(sheet); dr.text((G, 12), f"NOBEN – FILE IN DECAL {len(ds)} SP ({NGAY}) · đường hồng = đường bế", fill="#2f5e50", font=fnt)
 for k, (im, t) in enumerate(cells):
     cx = G + (k % cols) * (cw + G); cy = 42 + G + (k // cols) * (TH + 42 + G)
     sheet.paste(im, (cx + (cw - im.width) // 2, cy + TH - im.height)); dr.text((cx, cy + TH + 10), t, fill="#222", font=fnt)
