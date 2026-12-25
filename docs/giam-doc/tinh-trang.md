@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-26 — NGÀY
+- 1 commit #59: nhãn 4 dòng Cu (CuSO4.5H2O) 1.000 → 500 ppm (PRO ALGA NEW, DE-ZOO + 2 SP nhượng), zeolite viết liền, sửa rìa decal túi; file in PDF đã xuất lại. Chỉ `brand/`, không đụng web/HIDDEN, không khóa bí mật. Web 1,1 s.
+- CẦN SỬA: nhãn lệch TCCS — chính commit ghi "Hồ sơ TCCS vẫn ghi min 1.000 ppm". Dòng: `brand/bo-nhan-T/nhan/san-pham-son-ha.json:140,177`, `san-pham-nhuong.json:258,293` (bản origin).
+- Lệch 3 nơi: web `content/products.json:398,444,828,1630,1807` vẫn 1.000 ppm (khớp TCCS) ≠ nhãn mới 500. Chưa in decal tới khi hồ sơ TCCS/công bố sửa xong.
+- Bản local đang ở b27d2d2, chưa pull #59. Tồn: PRO ALGA NEW mã 02-000889, MEGA CID NEW, BEN IQ/KIA C TẠT/HEPAPLUS chưa có tờ gốc; #58 email đơn chưa test thật.
+
 ## 2026-12-24 — NGÀY
 - 4 commit mới #55–58: SEO 19 SP, landing giá sỉ, cửa hàng/giỏ/QR, email đơn hàng; web vẫn sống theo ngữ cảnh 1,2 s.
 - CẦN SỬA: #55 đưa tiêu đề SEO cho PRO ALGA NEW, BEN IQ, KIA C TẠT, HEPAPLUS, MEGA CID NEW khi hồ sơ TCCS còn thiếu/lệch; tham chiếu `content/products.json:177-305,463-488,986-1010,3675-3710` và tồn cũ 12/12–14/12.
@@ -54,8 +60,3 @@
 - HEPAPLUS `:606` đổi tên + liều 3-5 ml/kg theo CSDL — cần tờ TCCS 90:2021 xác nhận.
 - Repo phình: ảnh gốc 3-4 MB/ảnh trong `brand/bo-nhan-T/sang/` — nên chuyển ra ngoài repo web.
 - Web chạy 1,6 s. Tồn: ảnh bìa tên prazi ở 2 bài; lệch năm TCCS 2020/2021.
-
-## 2026-12-03 — NGÀY
-- 20 commit: +6 bài kiến thức (sản phẩm gợi ý không dính HIDDEN), 62 bài bỏ SP ẩn, SORBEST sửa theo TCCS (web+EN+nhãn), EN bỏ "treat" cho bệnh, chlorine 30 ppm/7 ngày theo Cục TS&KN, tốc độ/CLS, nút gọi nổi → ĐẠT. Không thấy khóa bí mật.
-- Web chạy 1,2 s (01/12: 4,3 s).
-- Còn tồn: ảnh bìa tên `su-dung-prazi-s-...` ở `content/kien-thuc/benh-hoai-tu-gan-tuy-nhp-tren-tom.md:9`, `gan-tuy-tom-cau-tao-chuc-nang-cach-kiem-tra.md:9`; lệch năm TCCS 2020/2021 chờ anh.

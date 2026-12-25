@@ -1,5 +1,7 @@
 # Sổ kiến thức — Noben
 
+- 2026-12-26: Hạ hàm lượng hoạt chất (Cu 1.000 → 500 ppm) là thay đổi chỉ tiêu chất lượng đã công bố, không phải sửa chữ: thứ tự đúng là sửa hồ sơ TCCS/công bố trước → rồi mới in nhãn → rồi web. Làm ngược thì nhãn in ra lệch hồ sơ, đoàn kiểm tra lấy mẫu là vi phạm ghi nhãn. Soát nhãn luôn grep cùng số đó ở `content/products.json` để thấy lệch nhiều nơi.
+
 - 2026-12-19: Commit SEO có thể thay đổi cách cắt mô tả và alt ảnh mà không thay dữ liệu TCCS; khi soát phải tách metadata khỏi nội dung sản phẩm, đồng thời kiểm số có dấu chấm như `1.000 ppm` và `CuSO4.5H2O` không bị cắt sai.
 
 - 2026-11-30: Nội dung sản phẩm theo hồ sơ TCCS (từ 20/11/2026); sản phẩm kháng sinh/trị ký sinh trùng ẩn khỏi web.
