@@ -282,12 +282,12 @@
     "packaging": "Gói 227 g",
     "images": [
       {
-        "src": "/images/products/pro-alga-new-moi.webp",
-        "w": 755,
-        "h": 1009
+        "src": "/images/products/pro-alga-new-227g-moi.webp",
+        "w": 743,
+        "h": 1007
       },
       {
-        "src": "/images/products/pro-alga-new-nhan.webp",
+        "src": "/images/products/pro-alga-new-227g-nhan.webp",
         "w": 1100,
         "h": 1100
       }
@@ -299,11 +299,11 @@
       "shelfLife": "24 tháng kể từ ngày sản xuất"
     },
     "banner": {
-      "src": "/images/products/pro-alga-new-banner.webp",
+      "src": "/images/products/pro-alga-new-227g-banner.webp",
       "w": 1100,
       "h": 1100,
-      "mid": "/images/products/pro-alga-new-banner-680.webp",
-      "sm": "/images/products/sm/pro-alga-new-banner.webp"
+      "mid": "/images/products/pro-alga-new-227g-banner-680.webp",
+      "sm": "/images/products/sm/pro-alga-new-227g-banner.webp"
     },
     "isNew": true,
     "seoTitle": "PRO ALGA NEW – Bột cắt tảo sợi, tảo lam ao tôm"
