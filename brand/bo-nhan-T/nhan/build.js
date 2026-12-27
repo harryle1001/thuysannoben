@@ -623,8 +623,8 @@ Object.assign(ICON, {
 });
 const LOAI = {
   'vi-sinh': 'Vi sinh xử lý nước', 'sat-trung': 'Sát trùng nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất',
-  'xu-ly-tao': 'Xử lý tảo', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'dinh-duong': 'Đạm · acid amin', gan: 'Bổ gan',
-  'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin tổng hợp', men: 'Men tiêu hóa', acid: 'Acid hữu cơ',
+  'xu-ly-tao': 'Xử lý tảo', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'dinh-duong': 'Bổ sung protein', gan: 'Bổ gan',
+  'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin C · khoáng', men: 'Men tiêu hóa', acid: 'Acid hữu cơ',
 };
 // Tên loại chia theo cụm nghĩa: mỗi cụm một dòng, không bao giờ ngắt giữa cụm
 const LOAI_CUM = {

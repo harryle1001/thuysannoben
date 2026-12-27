@@ -120,7 +120,7 @@ function iconBlock(p, c) {
   return `<div class="icons">${items.map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('<b class="sep"></b>')}</div>`;
 }
 const icSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Đạm · acid amin', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'vi-sinh': 'Vi sinh xử lý nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất', 'xu-ly-tao': 'Xử lý tảo', 'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin tổng hợp', men: 'Men tiêu hóa', acid: 'Acid hữu cơ' };
+const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Bổ sung protein', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'vi-sinh': 'Vi sinh xử lý nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất', 'xu-ly-tao': 'Xử lý tảo', 'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin C · khoáng', men: 'Men tiêu hóa', acid: 'Acid hữu cơ' };
 const CACH = { 'tat-ao': 'Tạt ao', 'tron-an': 'Trộn ăn' };
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
