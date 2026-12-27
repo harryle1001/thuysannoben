@@ -262,21 +262,22 @@
       "sat-trung": 4
     },
     "uses": [
-      "Hỗ trợ cắt tảo, giảm tảo độc như: tảo sợi, tảo lam, tảo lục... trong nước ao nuôi thủy sản.",
-      "Ổn định màu nước, ổn định mật độ tảo, ổn định pH ao nuôi."
+      "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
+      "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
     ],
     "dose": [
-      "Cắt tảo: 227g/1.500m³ nước.",
-      "Giảm tảo: 227g/3.000m³ nước.",
-      "Ổn định tảo: 227g/3.000m³ nước.",
+      "Hỗ trợ cắt tảo: 100g/1.500m³ nước.",
+      "Giảm tảo: 100g/3.000m³ nước.",
+      "Ổn định tảo: 50g/3.000m³ nước.",
+      "Tảo lam, tảo sợi, tảo xanh quá dày: 500g/2.000m³ nước, 2 liều liên tục, cách nhau 2 ngày, dùng lúc trời nắng gắt.",
       "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ.",
-      "Không sử dụng khi trời mưa hoặc không có nắng.",
+      "Không sử dụng khi trời ít nắng hoặc mưa.",
       "Ngưng sử dụng trước thu hoạch 15 ngày.",
       "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
     ],
     "composition": [
-      "Cu (CuSO4.5H2O) (min): 1.000 ppm",
-      "Chất đệm (bột zeo lite) vừa đủ: 1 kg"
+      "Cu (CuSO4.5H2O) (min): 500 ppm",
+      "Chất đệm (bột zeolite) vừa đủ: 1 kg"
     ],
     "packaging": "Gói 227 g",
     "images": [
@@ -293,7 +294,7 @@
     ],
     "old_url": "",
     "registration": {
-      "code": "02-000889",
+      "code": "02-068760",
       "tccs": "09:2026/NOBEN",
       "shelfLife": "24 tháng kể từ ngày sản xuất"
     },

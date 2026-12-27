@@ -4,7 +4,8 @@
   "Chỗ [ĐIỀN] phải bổ sung trước khi in.",
   "03/12/2026: SP17 sửa thành HEPAPLUS theo CSDL (01-028282, TCCS 90:2021); PRO AQ TCCS 87:2021 theo CSDL; PROZYM quy cách Gói 500 g; thành phần KIA C TẠT, MEGA CID NEW, BEN IQ lấy theo sản phẩm Thủy Sản Tím cùng nguyên liệu (VITA C TAT NEW, DAVI CID LIQUID, VH-DIO 99) theo yêu cầu anh. Bản trước: san-pham-son-ha.before-tim.json",
   "08/12/2026: PRO ALGA NEW theo yêu cầu anh: mã số tiếp nhận 02-000889 (như SUPER CUT ALGA), gói 227 g, liều 227g như SUPER CUT ALGA, công dụng thêm tảo độc/tảo lam/tảo lục/màu nước/pH, bỏ dòng lắc đều (túi bột), thêm email. Bản trước: san-pham-son-ha.before-proalga-0812.json",
-  "24/12/2026: đồng sunfat Cu (CuSO4.5H2O) hạ 1.000 → 500 ppm theo lệnh anh (PRO ALGA NEW, DE-ZOO). Hồ sơ TCCS vẫn ghi min 1.000 ppm: phải cập nhật hồ sơ cho khớp. Sửa lỗi gõ zeo lite → zeolite."
+  "24/12/2026: đồng sunfat Cu (CuSO4.5H2O) hạ 1.000 → 500 ppm theo lệnh anh (PRO ALGA NEW, DE-ZOO). Hồ sơ TCCS vẫn ghi min 1.000 ppm: phải cập nhật hồ sơ cho khớp. Sửa lỗi gõ zeo lite → zeolite.",
+  "27/12/2026: PRO ALGA NEW đổi mã 02-000889 (của SUPER CUT ALGA) → 02-068760, liều và công dụng theo nhãn đã nộp Cục Thủy sản (anh chốt)."
  ],
  "phan_phoi": {
   "ten": "NOBEN",
@@ -170,26 +171,27 @@
    "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi",
    "nhan_phu": [],
    "cong_dung": [
-    "Hỗ trợ cắt tảo, giảm tảo độc như: tảo sợi, tảo lam, tảo lục... trong nước ao nuôi thủy sản.",
-    "Ổn định màu nước, ổn định mật độ tảo, ổn định pH ao nuôi."
+    "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
+    "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
    ],
    "thanh_phan": [
     "Cu (CuSO4.5H2O) (min): 500 ppm",
     "Chất đệm (bột zeolite) vừa đủ: 1 kg"
    ],
    "huong_dan": [
-    "Cắt tảo: 227g/1.500m³ nước.",
-    "Giảm tảo: 227g/3.000m³ nước.",
-    "Ổn định tảo: 227g/3.000m³ nước.",
+    "Hỗ trợ cắt tảo: 100g/1.500m³ nước.",
+    "Giảm tảo: 100g/3.000m³ nước.",
+    "Ổn định tảo: 50g/3.000m³ nước.",
+    "Tảo lam, tảo sợi, tảo xanh quá dày: 500g/2.000m³ nước, 2 liều liên tục, cách nhau 2 ngày, dùng lúc trời nắng gắt.",
     "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ.",
-    "Không sử dụng khi trời mưa hoặc không có nắng.",
+    "Không sử dụng khi trời ít nắng hoặc mưa.",
     "Ngưng sử dụng trước thu hoạch 15 ngày.",
     "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
    ],
    "quy_cach": "Gói 227 g",
    "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
    "tccs": "09:2026/NOBEN",
-   "ma_so": "02-000889",
+   "ma_so": "02-068760",
    "nhom": "moi-truong",
    "dang": "goi",
    "the_tich": "227 g",

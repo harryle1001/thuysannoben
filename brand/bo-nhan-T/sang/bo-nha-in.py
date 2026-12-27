@@ -206,7 +206,7 @@ for x in ds:
 bao += [f"Tổng: {len(ds)} file, {loi} file lỗi.",
         "Lưu ý chung: màu trong file là RGB → nhà in chuyển CMYK theo máy và gửi bản in thử (proof) trước khi chạy số lượng.",
         "Mã vạch EAN-13: chưa có trong dữ liệu sản phẩm (trống cả 19 SP) → nhãn chưa in mã vạch.",
-        "PRO ALGA NEW: dòng Mã số tiếp nhận ghi 09:2026/NOBEN (trùng số TCCS) theo yêu cầu công ty 08/12/2026; Danh mục 101 SP chưa có mã số Cục cấp (ghi chú KT CHẤT LƯỢNG)."]
+        "PRO ALGA NEW: mã số tiếp nhận 02-068760 (Cục Thủy sản và Kiểm ngư, tiếp nhận 25/12/2026); liều và công dụng theo nhãn đã nộp."]
 (OUT / "4-KIEM-TRA-FILE.txt").write_text("\n".join(bao), encoding="utf-8")
 
 # 00) đọc trước
