@@ -19,3 +19,10 @@
 - 20 commit: +6 bài kiến thức (sản phẩm gợi ý không dính HIDDEN), 62 bài bỏ SP ẩn, SORBEST sửa theo TCCS (web+EN+nhãn), EN bỏ "treat" cho bệnh, chlorine 30 ppm/7 ngày theo Cục TS&KN, tốc độ/CLS, nút gọi nổi → ĐẠT. Không thấy khóa bí mật.
 - Web chạy 1,2 s (01/12: 4,3 s).
 - Còn tồn: ảnh bìa tên `su-dung-prazi-s-...` ở `content/kien-thuc/benh-hoai-tu-gan-tuy-nhp-tren-tom.md:9`, `gan-tuy-tom-cau-tao-chuc-nang-cach-kiem-tra.md:9`; lệch năm TCCS 2020/2021 chờ anh.
+
+## 2026-12-04 — NGÀY
+- 6 commit tự lưu: chỉ `brand/bo-nhan-T/` (bộ nhãn 19 SP Sơn Hà, ~520 ảnh/PDF), không đụng src/content web → web ĐẠT, không thấy khóa bí mật.
+- CẦN SỬA (nhãn, chưa in): `brand/bo-nhan-T/nhan/san-pham-son-ha.json:92` BEN IQ, `:393` KIA C TẠT, `:680` MEGA CID NEW lấy thành phần theo SP Thủy Sản Tím; kho TCCS Noben chưa có tờ gốc (MEGA CID NEW đánh dấu lệch ở `38 TCCS-TA tccs/Doi chieu bao gia - TCCS.html:205`).
+- HEPAPLUS `:606` đổi tên + liều 3-5 ml/kg theo CSDL — cần tờ TCCS 90:2021 xác nhận.
+- Repo phình: ảnh gốc 3-4 MB/ảnh trong `brand/bo-nhan-T/sang/` — nên chuyển ra ngoài repo web.
+- Web chạy 1,6 s. Tồn: ảnh bìa tên prazi ở 2 bài; lệch năm TCCS 2020/2021.

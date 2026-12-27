@@ -17,13 +17,13 @@ Giám đốc cập nhật Thứ Hai (phương án doanh thu) và ngày 1 hằng 
 - Chưa có mục tiêu số → không chấm được. Đã làm trên web: sửa TCCS theo CSDL Cục, +15 bài kiến thức, PDF tuyển đại lý 6 trang. Doanh thu thật: chưa có số.
 
 ## Phương án doanh thu
-Xếp hạng 14/12/2026 (tuần 3). Giữ thứ tự 1-2, phương án 3 đổi thành sàn TMĐT (đã có link Shopee trên web + ~500 ảnh sàn). Lý do: tháng 12–1 là vụ nghịch/rét miền Nam, nhà nuôi giữ ao qua Tết → cần vi sinh, khoáng, xử lý nước; giá tôm 2026 thấp (Tuổi Trẻ 8/2026: giảm 10–25%) nên nhà nuôi siết chi phí; QCVN 97:2025 hiệu lực 25/5/2026 + TT 16/2026 (9/3/2026) → hàng có công bố hợp quy là lợi thế. Đối thủ: chưa thấy khuyến mãi đại lý công khai tháng 12 (tìm 14/12).
+Xếp hạng 28/12/2026 (tuần 5). Giữ thứ tự 1 đại lý · 2 OEM · 3 sàn. Lý do: vụ 2027 bắt đầu — khung lịch thả 1–10/2027, An Giang tôm-lúa thả từ 15/12/2026 (vietnam.vn, 11–12/2026); Vĩnh Long cảnh báo đốm trắng tăng, El Niño 98% → hạn mặn 11/2026–5/2027 (tintucnongnghiep 11/2026) → nhu cầu cải tạo ao, khoáng, vi sinh, EDTA tăng tháng 1. Giá tôm ao 15/12: thẻ cỡ 30 ~172.500, cỡ 100 ~93.000 đ/kg (tepbac, chưa kiểm chứng, nguồn khác lệch 10–30%). XK tôm 11T/2026 ~4,61 tỷ USD +8%, Mỹ 9T −15% (VASEP). Giá đối thủ: chưa tìm được bảng công khai (28/12). Rủi ro mới: nhãn #64 theo "nhãn nộp Cục" chưa khớp TCCS → không chào PRO ALGA NEW, DE-ZOO tới khi có hồ sơ.
 
 | # | Phương án | Ai trả | Giá/biên | Chi phí | Ước tính/tháng (giả định) | Rủi ro | Bước đầu tuần này | Trạng thái |
 |---|---|---|---|---|---|---|---|---|
-| 1 | "Giữ ao qua rét – vụ Tết" qua đại lý: vi sinh + khoáng + EDTA + men, báo giá thùng, PDF tuyển đại lý | Đại lý cấp 1/2 | giả thuyết: chiết khấu hiện hành | mẫu thử, công nợ | chưa ước tính — vẫn thiếu số đại lý + doanh số 12/2025 (hạn 15/12) | công nợ kéo dài khi giá tôm thấp | KD gửi PDF + báo giá thùng 3 SP cho 10 đại lý Cà Mau/Bạc Liêu/Sóc Trăng, đơn đầu trả ngay | ĐỀ XUẤT |
-| 2 | Gia công OEM bột/nước/viên | Doanh nghiệp, đại lý muốn hàng riêng | giả thuyết | sản xuất, hồ sơ | chưa ước tính | ít khách, khách tự lo mã số | chốt bảng giá 3 dạng (hạn 31/12) | ĐỀ XUẤT |
-| 3 | Sàn TMĐT (Shopee) + Zalo cho nhà nuôi nhỏ lẻ | Nhà nuôi | giả thuyết: giá lẻ, trừ phí sàn | phí sàn, giao hàng | chưa ước tính | SP chưa chốt TCCS (BEN IQ, HEPAPLUS, MEGA CID NEW, PRO ALGA NEW, KIA C TẠT) lên sàn → bị báo cáo/gỡ | chỉ đăng SP đã khớp TCCS; ghi số đơn/tuần | ĐỀ XUẤT |
+| 1 | "Chuẩn bị ao đầu vụ 2027" qua đại lý: EDTA + khoáng + vi sinh, báo giá thùng, PDF tuyển đại lý | Đại lý cấp 1/2 | giả thuyết: chiết khấu hiện hành | mẫu thử, công nợ | chưa ước tính — vẫn thiếu số đại lý + doanh số 12/2025 (trễ hạn 15/12) | công nợ khi giá tôm thấp; đốm trắng làm nhà nuôi hoãn thả | KD gọi 10 đại lý Cà Mau/Bạc Liêu/Sóc Trăng/An Giang, chào combo 3 SP đã khớp TCCS, đơn đầu trả ngay, ghi số đơn | ĐỀ XUẤT |
+| 2 | Gia công OEM bột/nước/viên | Doanh nghiệp, đại lý muốn hàng riêng | giả thuyết | sản xuất, hồ sơ | chưa ước tính | ít khách; khách phải tự có hồ sơ theo TT 16/2026 | chốt bảng giá 3 dạng (hạn 31/12, còn 3 ngày) | ĐỀ XUẤT |
+| 3 | Sàn TMĐT (Shopee) + Zalo cho nhà nuôi nhỏ lẻ | Nhà nuôi | giả thuyết: giá lẻ, trừ phí sàn | phí sàn, giao hàng | chưa ước tính | ảnh sàn có SP chưa chốt TCCS (PRO ALGA NEW, DE-ZOO, BEN IQ, HEPAPLUS…) → bị gỡ | tạm không đăng anh-san-11 PRO ALGA NEW tới khi có hồ sơ | ĐỀ XUẤT |
 
 ## Quyết định đang chờ chủ công ty
 - (1/12) Duyệt 3 mục tiêu quý ở trên (hoặc sửa số).
@@ -31,3 +31,4 @@ Xếp hạng 14/12/2026 (tuần 3). Giữ thứ tự 1-2, phương án 3 đổi 
 - (30/11) Số TCCS AQUALAC-FS / PRO AQ / BIOZYME: commit bfeb7d0 đổi 2020 → 2021 theo CSDL Cục Thủy sản; file đối chiếu TCCS ghi 86:2020. Theo bản nào? Cần xem tờ TCCS gốc.
 - (30/11) Cho giám đốc số liệu thật: số đại lý đang mua, doanh số tháng 11–12/2025, chiết khấu, công nợ quá hạn — để ước tính phương án 1.
 - (14/12) Chỉ cho đăng sàn/ảnh sàn các SP đã có tờ TCCS gốc? (anh-san-9 có BEN IQ, HEPAPLUS chưa chốt.)
+- (28/12) PRO ALGA NEW (02-068760) và DE-ZOO: theo nhãn nộp Cục hay TCCS cũ? Có giấy tiếp nhận chưa? DE-ZOO thêm công dụng ký sinh trùng → phải ẩn khỏi web/sàn.

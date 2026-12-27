@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2026-12-28 — TUẦN 5
+- 4 commit #61–64: PRO ALGA NEW đổi mã 02-068760, liều 100/50 g, Cu 500 ppm trên WEB (`content/products.json:262-297`) + ảnh sàn anh-san-11; #64 nhãn 18 SP theo "nhãn đang nộp Cục" (chỉ brand/, web/TCCS chưa đổi). Web 0,5 s, không khóa bí mật.
+- CẦN SỬA: web PRO ALGA NEW theo nhãn nộp Cục, không theo tờ TCCS — vault CONG-TY-NOBEN không có mã 02-068760; Cu web lệch nhau: :279 = 500, còn :219, 1496, 1542, 2441, 2618 = 1.000 ppm.
+- CẦN SỬA: nhãn DE-ZOO mới ghi "xử lý nội ngoại ký sinh trùng" (`brand/bo-nhan-T/nhan/san-pham-son-ha.json:134,138`). DE-ZOO mở lại trên web 21/11 chỉ vì TCCS 02:2020 ghi cắt tảo (`src/hidden.js:7`) → nếu công dụng mới được duyệt thì phải ẩn khỏi web/sàn.
+- Chiến lược: giữ hạng 1 đại lý · 2 OEM · 3 sàn. Số liệu nền (hạn 15/12) và bảng giá OEM (hạn 31/12) chưa có.
+
 ## 2026-12-26 — NGÀY
 - 1 commit #59: nhãn 4 dòng Cu (CuSO4.5H2O) 1.000 → 500 ppm (PRO ALGA NEW, DE-ZOO + 2 SP nhượng), zeolite viết liền, sửa rìa decal túi; file in PDF đã xuất lại. Chỉ `brand/`, không đụng web/HIDDEN, không khóa bí mật. Web 1,1 s.
 - CẦN SỬA: nhãn lệch TCCS — chính commit ghi "Hồ sơ TCCS vẫn ghi min 1.000 ppm". Dòng: `brand/bo-nhan-T/nhan/san-pham-son-ha.json:140,177`, `san-pham-nhuong.json:258,293` (bản origin).
@@ -53,10 +59,3 @@
 - CẦN SỬA trước khi đăng sàn: `brand/san-tmdt/listings.json:215` KIA C TẠT vẫn thành phần theo "VITA C TAT NEW" (Thủy Sản Tím, lệch nêu 04/12) + đã có banner `out/shopee/kia-c-tat-1200x1200.jpg`.
 - Banner `vh-liver-pro-*` dùng tên cũ (đã đổi HEPAPLUS) — chờ tờ TCCS 90:2021. `listings.json:478` BEN IQ và `:293` PROZYM có trong listing dù README ghi "không làm".
 - Repo phình thêm: PNG 4-7 MB/ảnh trong `sang/out-chuan/ANH-SAN-PHAM/`.
-
-## 2026-12-04 — NGÀY
-- 6 commit tự lưu: chỉ `brand/bo-nhan-T/` (bộ nhãn 19 SP Sơn Hà, ~520 ảnh/PDF), không đụng src/content web → web ĐẠT, không thấy khóa bí mật.
-- CẦN SỬA (nhãn, chưa in): `brand/bo-nhan-T/nhan/san-pham-son-ha.json:92` BEN IQ, `:393` KIA C TẠT, `:680` MEGA CID NEW lấy thành phần theo SP Thủy Sản Tím; kho TCCS Noben chưa có tờ gốc (MEGA CID NEW đánh dấu lệch ở `38 TCCS-TA tccs/Doi chieu bao gia - TCCS.html:205`).
-- HEPAPLUS `:606` đổi tên + liều 3-5 ml/kg theo CSDL — cần tờ TCCS 90:2021 xác nhận.
-- Repo phình: ảnh gốc 3-4 MB/ảnh trong `brand/bo-nhan-T/sang/` — nên chuyển ra ngoài repo web.
-- Web chạy 1,6 s. Tồn: ảnh bìa tên prazi ở 2 bài; lệch năm TCCS 2020/2021.
