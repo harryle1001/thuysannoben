@@ -131,28 +131,26 @@
    "stt": 4,
    "slug": "de-zoo",
    "ten": "DE-ZOO",
-   "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi",
+   "phu_de": "Hỗ trợ xử lý nấm bạt, ký sinh trùng trong ao nuôi",
    "nhan_phu": [],
    "cong_dung": [
-    "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-    "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+    "Hỗ trợ xử lý các loại nấm ký sinh trên bạt như: Nấm đồng tiền, nấm chân chó, nấm nhớt...",
+    "Hỗ trợ xử lý nội và ngoại ký sinh trùng gây bệnh cho vật nuôi trong ao nuôi như trùng bánh xe, trùng mỏ neo, giun đầu móc, sán lá..."
    ],
    "thanh_phan": [
     "Cu (CuSO4.5H2O) (min): 500 ppm",
-    "Dung môi (nước RO) vừa đủ: 1 lít"
+    "Dung môi (nước lọc RO) vừa đủ: 1 lít"
    ],
    "huong_dan": [
-    "Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.",
-    "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:",
-    "Sử dụng 500ml sản phẩm /1.500 – 2.000 m³ nước, định kỳ 7-10 ngày sử dụng 1 lần",
-    "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-    "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-    "Ngưng sử dụng trước thu hoạch 15 ngày.",
+    "Sử dụng định kỳ: 1 lít/3.000 - 5.000 m³ nước, 10-15 ngày sử dụng 1 lần.",
+    "Khi ao bị nhiễm khuẩn: 1 lít/1.500 - 2.000 m³ nước, dùng 2 ngày liên tiếp.",
+    "Hòa với nước sạch ao nuôi một lượng vừa đủ rồi tạt đều khắp ao, nên sử dụng vào lúc chiều mát.",
+    "Ngưng sử dụng trước thu hoạch 10-15 ngày.",
     "Lắc đều sản phẩm trước khi sử dụng",
     "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
    ],
    "quy_cach": "Chai 1 lít",
-   "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
+   "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh sáng trực tiếp.",
    "tccs": "02:2020/NOBEN",
    "ma_so": "02-014384",
    "nhom": "moi-truong",
@@ -161,7 +159,7 @@
    "hsd": "24 tháng kể từ ngày sản xuất",
    "ma_vach": "",
    "mau": "#0c2a63",
-   "loai": "xu-ly-tao",
+   "loai": "nam-ky-sinh",
    "cach_dung": "tat-ao"
   },
   {

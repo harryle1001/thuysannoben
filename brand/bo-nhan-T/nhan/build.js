@@ -612,6 +612,7 @@ const ICON = {
 Object.assign(ICON, {
   'vi-sinh': '<rect x="5" y="8.5" width="14" height="7" rx="3.5"/><path d="M5 12H2.6M19 12h2.4M9 8.5V6M15 8.5V6M9 15.5V18M15 15.5V18"/>',
   'sat-trung': '<path d="M12 2.8l7.5 2.8v5.6c0 4.6-3.1 8.2-7.5 10-4.4-1.8-7.5-5.4-7.5-10V5.6z"/><path d="M8.6 12l2.4 2.4 4.4-4.8"/>',
+  'nam-ky-sinh': '<path d="M12 2.8l7.5 2.8v5.6c0 4.6-3.1 8.2-7.5 10-4.4-1.8-7.5-5.4-7.5-10V5.6z"/><path d="M8.6 12l2.4 2.4 4.4-4.8"/>',
   'khi-doc': '<circle cx="8" cy="15.2" r="3.4"/><circle cx="15.6" cy="9.4" r="2.5"/><circle cx="16.6" cy="17.2" r="1.6"/><circle cx="8.4" cy="6.4" r="1.4"/>',
   khoang: '<path d="M12 2.8l7.6 4.4v9.6L12 21.2l-7.6-4.4V7.2z"/><path d="M12 7.4l4 4.6-4 4.6-4-4.6z"/>',
   'xu-ly-tao': '<path d="M12 21V9.5"/><path d="M12 15c-4.2 0-6.4-2.6-6.4-6.4 4.2 0 6.4 2.6 6.4 6.4z"/><path d="M12 11.4c0-3.8 2.2-6.4 6.4-6.4 0 3.8-2.2 6.4-6.4 6.4z"/>',
@@ -623,13 +624,13 @@ Object.assign(ICON, {
 });
 const LOAI = {
   'vi-sinh': 'Vi sinh xử lý nước', 'sat-trung': 'Sát trùng nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất',
-  'xu-ly-tao': 'Xử lý tảo', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'dinh-duong': 'Bổ sung protein', gan: 'Bổ gan',
+  'xu-ly-tao': 'Xử lý tảo', 'nam-ky-sinh': 'Nấm · ký sinh trùng', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'dinh-duong': 'Bổ sung protein', gan: 'Bổ gan',
   'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin C · khoáng', men: 'Men tiêu hóa', acid: 'Acid hữu cơ',
 };
 // Tên loại chia theo cụm nghĩa: mỗi cụm một dòng, không bao giờ ngắt giữa cụm
 const LOAI_CUM = {
   'vi-sinh': ['Vi sinh', 'xử lý nước'], 'sat-trung': ['Sát trùng', 'nước'], 'khi-doc': ['Hấp thu', 'khí độc'], khoang: ['Khoáng chất'],
-  'xu-ly-tao': ['Xử lý tảo'], 'loi-khuan': ['Lợi khuẩn', 'tiêu hóa'], 'dinh-duong': ['Đạm', 'acid amin'], gan: ['Bổ gan'],
+  'xu-ly-tao': ['Xử lý tảo'], 'nam-ky-sinh': ['Nấm bạt', 'ký sinh trùng'], 'loi-khuan': ['Lợi khuẩn', 'tiêu hóa'], 'dinh-duong': ['Đạm', 'acid amin'], gan: ['Bổ gan'],
   'kim-loai': ['Khử kim loại', 'nặng, phèn'], vitamin: ['Vitamin', 'tổng hợp'], men: ['Men', 'tiêu hóa'], acid: ['Acid', 'hữu cơ'],
 };
 const loaiCum = (k) => (LOAI_CUM[k] || [LOAI[k] || '']).map((t) => `<span class="g">${esc(t)}</span>`).join(' ');
@@ -644,6 +645,7 @@ const TI = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const TYPE_ICON = {
   'khi-doc': TI('<path d="M3 18c1.5-1.4 3-1.4 4.5 0s3 1.4 4.5 0 3-1.4 4.5 0 3 1.4 4.5 0"/><circle cx="8" cy="11" r="1.6"/><circle cx="13" cy="7.5" r="2.2"/><circle cx="17" cy="12" r="1.2"/>'),
   'sat-trung': TI('<path d="M12 3l7 3v5.5c0 4.4-3 7.9-7 9.5-4-1.6-7-5.1-7-9.5V6l7-3z"/><path d="M12 8.5v6.5M8.8 11.75h6.4"/>'),
+  'nam-ky-sinh': TI('<path d="M12 3l7 3v5.5c0 4.4-3 7.9-7 9.5-4-1.6-7-5.1-7-9.5V6l7-3z"/><path d="M12 8.5v6.5M8.8 11.75h6.4"/>'),
   'vi-sinh': TI('<rect x="3.5" y="8" width="9" height="4.4" rx="2.2" transform="rotate(-30 8 10.2)"/><rect x="11.5" y="12" width="9" height="4.4" rx="2.2" transform="rotate(20 16 14.2)"/><circle cx="7" cy="17.5" r="1.4"/><circle cx="17" cy="6.5" r="1.4"/>'),
   khoang: TI('<path d="M12 3l7.5 4.5v9L12 21l-7.5-4.5v-9L12 3z"/><path d="M4.5 7.5L12 12l7.5-4.5M12 12v9"/>'),
   'xu-ly-tao': TI('<path d="M12 21V11"/><path d="M12 13c-4 0-6-2.5-6-6 3.5 0 6 2 6 6z"/><path d="M12 11c0-3.8 2.2-6.5 6.5-7 0 4-2.5 7-6.5 7z"/><path d="M5 21h14"/>'),
@@ -890,7 +892,7 @@ function front(c, x) {
   }
   if (c === 't') {
     const ten = x.ten.replace(/\s*-\s*/g, '-');
-    const LOAI_T = { 'vi-sinh': ['Vi sinh', 'Xử lý nước, đáy ao'], 'sat-trung': ['Sát trùng', 'Diệt khuẩn nguồn nước'], 'khi-doc': ['Khí độc', 'Hấp thu NH3, H2S'], khoang: ['Khoáng', 'Lột xác, cứng vỏ'], 'xu-ly-tao': ['Xử lý tảo', 'Ổn định màu nước'], 'loi-khuan': ['Lợi khuẩn', 'Đường ruột, tiêu hóa'], 'dinh-duong': ['Dinh dưỡng', 'Đạm, acid amin'], gan: ['Bổ gan', 'Gan tụy khỏe'] };
+    const LOAI_T = { 'vi-sinh': ['Vi sinh', 'Xử lý nước, đáy ao'], 'sat-trung': ['Sát trùng', 'Diệt khuẩn nguồn nước'], 'khi-doc': ['Khí độc', 'Hấp thu NH3, H2S'], khoang: ['Khoáng', 'Lột xác, cứng vỏ'], 'xu-ly-tao': ['Xử lý tảo', 'Ổn định màu nước'], 'nam-ky-sinh': ['Nấm bạt', 'Ký sinh trùng'], 'loi-khuan': ['Lợi khuẩn', 'Đường ruột, tiêu hóa'], 'dinh-duong': ['Dinh dưỡng', 'Đạm, acid amin'], gan: ['Bổ gan', 'Gan tụy khỏe'] };
     const big = x.pl.loai; // cùng tên loại đã dùng trên gáy màu, không thêm câu công dụng ngoài hồ sơ TCCS
     const an = x.pl.cachKey === 'an';
     const fi = (k, t) => `<div><i>${iconN(k)}</i>${t}</div>`;
@@ -953,6 +955,7 @@ const MAU_LOAI = {
   'sat-trung': '#7d2e3c', // đỏ rượu vang: sát trùng
   'khi-doc': '#4a7c59',   // xanh rêu: hấp thu khí độc
   khoang: '#4a6fa5',      // xanh đá: khoáng
+  'nam-ky-sinh': '#7a7f3a',
   'xu-ly-tao': '#7a7f3a', // ô liu: xử lý tảo
   'loi-khuan': '#b07d2b', // vàng đất: lợi khuẩn
   'dinh-duong': '#a8553a',// đất nung: đạm, acid amin
