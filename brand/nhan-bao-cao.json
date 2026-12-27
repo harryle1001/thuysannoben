@@ -1,5 +1,5 @@
 {
- "tao_luc": "2026-12-27T09:59:57.428Z",
+ "tao_luc": "2026-12-27T10:06:51.353Z",
  "so_nhan": 77,
  "loi": 0,
  "nhan": [
@@ -143,13 +143,13 @@
   },
   {
    "nhan": "ben-copper-500@chai-lon",
-   "co_chu_pt": 6.1,
+   "co_chu_pt": 7.8,
    "duoi_toi_thieu": false,
    "loi": []
   },
   {
    "nhan": "ben-gold-rv@chai-lon",
-   "co_chu_pt": 6.1,
+   "co_chu_pt": 7.8,
    "duoi_toi_thieu": false,
    "loi": []
   },
@@ -227,7 +227,7 @@
   },
   {
    "nhan": "super-cut-algae@tui",
-   "co_chu_pt": 5.7,
+   "co_chu_pt": 7.5,
    "duoi_toi_thieu": false,
    "loi": []
   },
@@ -239,7 +239,7 @@
   },
   {
    "nhan": "super-vidal@tui",
-   "co_chu_pt": 5.7,
+   "co_chu_pt": 7,
    "duoi_toi_thieu": false,
    "loi": []
   },

@@ -5,14 +5,14 @@
     800,
     429
   ],
-  "_ghi_chu": "Toạ độ theo pixel ảnh gốc 800 × 429. Chữ sửa theo hồ sơ TCCS 16:2020/NOBEN (hàm lượng Cu, chất đệm, liều); hình, màu, bố cục giữ nguyên nhãn đăng ký. Địa chỉ giữ như nhãn cũ.",
+  "_ghi_chu": "Toạ độ theo pixel ảnh gốc 800 × 429. Chữ sửa theo hồ sơ TCCS 16:2020/NOBEN (hàm lượng Cu, chất đệm, liều); hình, màu, bố cục giữ nguyên nhãn đăng ký. Địa chỉ giữ như nhãn cũ. Từ 27/12/2026: công dụng, liều, thời hạn ngưng, chất đệm theo nhãn đang nộp Cục (02-020756); đồng giữ 500 ppm.",
   "khung": [
     {
       "x": 411,
       "y": 9,
       "w": 377,
       "h": 224,
-      "co": 9.5,
+      "co": 10.5,
       "dem": 3,
       "dong_cao": 1.3,
       "noi_dung": [
@@ -26,7 +26,7 @@
         },
         {
           "kieu": "dong",
-          "chu": "Chất đệm (bột zeolite) vừa đủ: 1 kg"
+          "chu": "Tá dược (CaCO₃) vừa đủ: 1 kg"
         },
         {
           "kieu": "dong",
@@ -38,7 +38,7 @@
         },
         {
           "kieu": "html",
-          "chu": "NGUYÊN LIỆU: CuSO<sub>4</sub>.5H<sub>2</sub>O, bột zeolite"
+          "chu": "NGUYÊN LIỆU: CuSO<sub>4</sub>.5H<sub>2</sub>O, CaCO<sub>3</sub>"
         },
         {
           "kieu": "html",
@@ -47,11 +47,11 @@
         },
         {
           "kieu": "gach",
-          "chu": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản."
+          "chu": "Bổ sung đồng hữu cơ vào môi trường giúp quản lý tảo và cải tạo môi trường nước ao nuôi."
         },
         {
           "kieu": "gach",
-          "chu": "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+          "chu": "Hỗ trợ tiêu diệt trứng nước, sứa nước, hến, chem chép, hai mảnh vỏ..."
         },
         {
           "kieu": "html",
@@ -60,27 +60,23 @@
         },
         {
           "kieu": "dong",
-          "chu": "Hỗ trợ cắt tảo: 100g/1.500m³ nước. Giảm tảo: 100g/3.000m³ nước. Ổn định tảo: 50g/3.000m³ nước."
+          "chu": "Sử dụng trước khi thả giống: 100g/500m³ nước."
         },
         {
           "kieu": "dong",
-          "chu": "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ. Không sử dụng khi có mưa."
+          "chu": "Sử dụng định kỳ trong quá trình nuôi: Dùng 100g/2.000m³ nước, định kỳ 7 ngày sử dụng 1 lần."
         },
         {
           "kieu": "dong",
-          "chu": "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500g sản phẩm/2.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt."
+          "chu": "Dùng quản lý tảo: Dùng 100g/1.000m³ nước."
         },
         {
           "kieu": "dong",
-          "chu": "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa. Lắc đều sản phẩm trước khi sử dụng."
+          "chu": "Hòa với nước một lượng vừa đủ rồi tạt đều khắp bề mặt ao, mở quạt nước để tăng hiệu quả sử dụng sản phẩm."
         },
         {
           "kieu": "gach",
-          "chu": "Ngưng sử dụng trước thu hoạch 15 ngày."
-        },
-        {
-          "kieu": "gach",
-          "chu": "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+          "chu": "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
         }
       ]
     },
@@ -99,7 +95,7 @@
         },
         {
           "kieu": "dong",
-          "chu": "Bảo quản nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em."
+          "chu": "Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp."
         }
       ]
     },
