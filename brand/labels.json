@@ -15,22 +15,20 @@
       "ten": "SUPER AQUA 80",
       "phu_de": "Sát trùng nguồn nước",
       "nhan_phu": [
-        "Màu nước",
-        "Sát trùng",
-        "Khí độc"
+        "Sát trùng"
       ],
       "cong_dung": [
-        "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
-        "Hỗ trợ trong việc xử lý hiện tượng đen mang, đốm đen, sâu đuôi, hoại tử phụ bộ, đen mình..."
+        "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước."
       ],
       "thanh_phan": [
-        "Benzalkonium Chloride (min): 50%",
-        "Dung môi (Nước RO) vừa đủ: 1 lít"
+        "Alkyl benzyl dimethyl ammonium chloride (min): 50%",
+        "Dung môi (nước RO) vừa đủ: 1 lít"
       ],
       "huong_dan": [
         "Trong thời gian chuẩn bị ao: 1,5 lít/1.000m³ nước để như vậy 2-3 ngày.",
         "Sát trùng nguồn nước trong quá trình nuôi: 0,5 - 1 lít/1.000m³ nước.",
         "Hòa tan với nước gấp 100 lần sau đó phun hoặc tạt đều khắp ao.",
+        "Ngưng sử dụng trước khi thu hoạch 7-10 ngày.",
         "Lắc đều sản phẩm trước khi sử dụng",
         "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
@@ -100,23 +98,22 @@
       "phu_de": "Sát trùng nguồn nước",
       "nhan_phu": [
         "Sát trùng",
-        "Mang, đốm đen",
-        "Gan ruột"
+        "Mang, đốm đen"
       ],
       "cong_dung": [
         "Sát trùng nguồn nước. Giúp làm giảm vi khuẩn, nấm, nguyên sinh động vật gây hại trong môi trường nước.",
-        "Xử lý môi trường ao nuôi, góp phần hạn chế các tác nhân gây hiện tượng cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang..."
+        "Hỗ trợ điều trị các bệnh cụt râu, sâu đuôi, hoại tử phụ bộ, phân trắng, đốm đen, đen mang, vàng mang…"
       ],
       "thanh_phan": [
-        "Iodine (min): 1%",
-        "Dung môi (Nước RO) vừa đủ: 1 lít"
+        "PVP Iodine (min): 100 g/lít",
+        "Tương đương I ốt: 1%",
+        "Dung môi (nước lọc RO) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Chuẩn bị ao nuôi: 1 lít/3.000 m³ nước.",
-        "Định kỳ: 1 lít/6.000 - 9.000 m³ nước. 10-15 ngày/lần.",
+        "Chuẩn bị ao nuôi: Dùng 1 lít/3.000 m³ nước.",
+        "Định kỳ: 1 lít/6.000 - 9.000 m³ nước, 10-15 ngày/lần.",
         "Tăng liều gấp đôi khi nước bị nhiễm khuẩn nặng.",
-        "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao, tạt vào lúc chiều mát.",
-        "Thời hạn sử dụng sản phẩm: Ngưng sử dụng trước thu hoạch 7-10 ngày",
+        "Ngưng sử dụng trước khi thu hoạch 7-10 ngày.",
         "Lắc đều sản phẩm trước khi sử dụng",
         "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
@@ -138,32 +135,29 @@
       "nhom": "sinh-hoc",
       "bao_bi": "tui",
       "ten": "DE ZOO",
-      "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản",
+      "phu_de": "Hỗ trợ xử lý nấm bạt, ký sinh trùng trong ao nuôi",
       "nhan_phu": [
-        "Mang, đốm đen",
-        "Gan ruột",
-        "Khí độc"
+        "Nấm bạt",
+        "Ký sinh trùng"
       ],
       "cong_dung": [
-        "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-        "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+        "Hỗ trợ xử lý các loại nấm ký sinh trên bạt như: Nấm đồng tiền, nấm chân chó, nấm nhớt...",
+        "Hỗ trợ xử lý nội và ngoại ký sinh trùng gây bệnh cho vật nuôi trong ao nuôi như trùng bánh xe, trùng mỏ neo, giun đầu móc, sán lá..."
       ],
       "thanh_phan": [
         "Cu (CuSO4.5H2O) (min): 500 ppm",
-        "Dung môi (nước RO) vừa đủ: 1 lít"
+        "Dung môi (nước lọc RO) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.",
-        "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:",
-        "Sử dụng 500ml sản phẩm /1.500 – 2.000 m³ nước, định kỳ 7-10 ngày sử dụng 1 lần",
-        "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-        "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-        "Ngưng sử dụng trước thu hoạch 15 ngày.",
+        "Sử dụng định kỳ: 1 lít/3.000 - 5.000 m³ nước, 10-15 ngày sử dụng 1 lần.",
+        "Khi ao bị nhiễm khuẩn: 1 lít/1.500 - 2.000 m³ nước, dùng 2 ngày liên tiếp.",
+        "Hòa với nước sạch ao nuôi một lượng vừa đủ rồi tạt đều khắp ao, nên sử dụng vào lúc chiều mát.",
+        "Ngưng sử dụng trước thu hoạch 10-15 ngày.",
         "Lắc đều sản phẩm trước khi sử dụng",
         "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "250ml, 500ml, 1 lít, 2 lít, 5 lít",
-      "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
+      "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh sáng trực tiếp. Tránh xa tầm tay trẻ em.",
       "luu_y": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
       "mau_nhan": null,
       "phap_ly": {
@@ -260,34 +254,24 @@
       "nhom": "sinh-hoc",
       "bao_bi": "tui-lon",
       "ten": "BACPOWER",
-      "phu_de": "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao",
+      "phu_de": "Làm sạch đáy và nước ao nuôi, giảm khí độc NH3, NO2",
       "nhan_phu": [
-        "Khí độc",
-        "Màu nước"
+        "Khí độc"
       ],
       "cong_dung": [
-        "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao.",
-        "Giảm khí độc NH3, H2S, cải thiện chất lượng môi trường ao nuôi, giảm mùi hôi",
-        "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi.",
-        "Hỗ trợ làm giảm tảo độc, hỗ trợ cắt tảo Lablab ao nuôi."
+        "Cung cấp vi sinh vật có lợi và enzyme cho môi trường ao nuôi.",
+        "Giảm khí độc NH3, NO2, làm sạch đáy và nước ao nuôi, cải thiện chất lượng môi trường ao nuôi."
       ],
       "thanh_phan": [
-        "Bacillus spp (min): 1 × 10⁹ CFU/kg",
-        "Bacillus licheniformis: định danh (+)",
-        "Bacillus megaterium: định danh (+)",
-        "Bacillus mesentericus: định danh (+)",
-        "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
+        "Bacillus subtilis (min): 1,5 x 10⁹ cfu/kg",
+        "Chất đệm (Dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
-        "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao với liều lượng như sau:",
-        "Chuẩn bị ao: Dùng 454g/2.000-2.500m³ nước",
-        "Dùng định kỳ: Dùng 454g/3.000 -5.000 m³ nước, định kỳ 5-7 ngày sử dụng 1 lần.",
-        "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m³ nước, dùng liên tục 2 ngày",
-        "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước, sử dụng 2 ngày liên tục với liều như trên.",
-        "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
-        "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
+        "Hòa sản phẩm với 20 lít nước sạch tạt đều khắp ao vào lúc trời có nắng.",
+        "Sử dụng định kỳ: 500 g/2.500 m³ nước. Định kỳ 5 - 7 ngày sử dụng 1 lần.",
+        "Khi ao ô nhiễm nặng: 500 g/1.500 m³ nước.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "Gói 227g; Gói 454g; 500g; gói 1kg; gói 2 kg; gói 5kg",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -307,34 +291,22 @@
       "nhom": "sinh-hoc",
       "bao_bi": "tui-lon",
       "ten": "PRAWNZYME",
-      "phu_de": "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao",
-      "nhan_phu": [
-        "Khí độc",
-        "Màu nước"
-      ],
+      "phu_de": "Phân hủy nhanh thức ăn dư thừa, xác tảo tàn, mùn bã hữu cơ ở đáy ao",
+      "nhan_phu": [],
       "cong_dung": [
-        "Giúp phân huỷ mùn bã hữu cơ, thức ăn thừa, xác tảo tàn, phân tôm tích tụ ở đáy ao.",
-        "Giảm khí độc NH3, H2S, cải thiện chất lượng môi trường ao nuôi, giảm mùi hôi",
-        "Hỗ trợ làm sạch nhớt bạt, nhớt nước ao nuôi.",
-        "Hỗ trợ làm giảm tảo độc, hỗ trợ cắt tảo Lablab ao nuôi."
+        "Làm sạch môi trường ao nuôi, phân hủy nhanh thức ăn dư thừa, xác tảo tàn, mùn bã hữu cơ tích tụ ở đáy ao."
       ],
       "thanh_phan": [
-        "Bacillus spp (min): 1 × 10⁹ CFU/kg",
-        "Bacillus licheniformis: định danh (+)",
-        "Bacillus megaterium: định danh (+)",
-        "Bacillus mesentericus: định danh (+)",
-        "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
+        "Bacillus subtilis (min): 1,5 x 10⁹ cfu/kg",
+        "Độ ẩm (max): 10%",
+        "Chất đệm (Dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
-        "Hòa với nước ao nuôi một lượng vừa đủ rồi tạt đều khắp ao với liều lượng như sau:",
-        "Chuẩn bị ao: Dùng 454g/2.000-2.500m³ nước",
-        "Dùng định kỳ: Dùng 454g/3.000 -5.000 m³ nước, định kỳ 5-7 ngày sử dụng 1 lần.",
-        "Trường hợp ao bị ô nhiễm nặng: Dùng 1kg/2.000 – 3.000m³ nước, dùng liên tục 2 ngày",
-        "Trường hợp làm giảm tảo, hỗ trợ cắt tảo Lablab: Dùng 1 kg/2.000m³ nước, sử dụng 2 ngày liên tục với liều như trên.",
-        "Lưu ý: Sử dụng cho cắt tảo, giảm tảo nên sử dụng vào lúc 10-12 giờ đêm.",
-        "Có thể ủ sục khí trước khi sử dụng từ trên 12 tiếng để tăng hiệu quả sử dụng của sản phẩm.",
+        "Hòa sản phẩm với nước ao nuôi, tạt đều khắp mặt ao với liều lượng như sau:",
+        "Tháng thứ 1 - 2: dùng 500 g/5.000 m³ nước, định kỳ 5 - 7 ngày/lần.",
+        "Tháng thứ 3 - 4: dùng 500 g/2.500 m³ nước, định kỳ 5 - 7 ngày/lần.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "Gói 227g; Gói 454g; 500g; gói 1kg; gói 2 kg; gói 5kg",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -356,23 +328,22 @@
       "ten": "SUPER YUCCA",
       "phu_de": "Hấp thu các khí độc NH3 trong ao nuôi thủy sản",
       "nhan_phu": [
-        "Khí độc",
-        "Oxy, sốc"
+        "Khí độc"
       ],
       "cong_dung": [
         "Hấp thu các khí độc NH3 trong ao nuôi thủy sản.",
-        "Hấp thụ khí độc, cấp cứu khi tôm nổi đầu do khí độc"
+        "Cải thiện chất lượng nước ao nuôi."
       ],
       "thanh_phan": [
         "Saponin (dịch chiết cây Yucca schidigera) (min): 2%",
-        "Nước RO vừa đủ: 1 lít"
+        "Dung môi (nước RO) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi",
-        "Định kỳ: Dùng 1 lít/4.000-6.000m³ nước, 7 ngày/lần",
-        "Khi ao nuôi có khí độc cao: Dùng 1 lít/3.000-4.000m³ nước",
+        "Pha loãng sản phẩm với 20 lít nước rồi tạt xuống ao nuôi.",
+        "Định kỳ: 500 ml/4.000 - 6.000 m³ nước, 7 ngày/lần.",
+        "Khi ao nuôi có khí độc cao: 500 ml/3.000 - 4.000 m³ nước.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng"
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -397,25 +368,28 @@
       "nhom": "khoang-chat",
       "bao_bi": "tui",
       "ten": "BIO PREMIX",
-      "phu_de": "Khoáng cứng vỏ dày, chuyên dùng cho ao nuôi bạt và ao nuôi truyền thống",
+      "phu_de": "Làm giàu khoáng chất cho ao nuôi, hỗ trợ tôm lột xác và tạo vỏ",
       "nhan_phu": [
         "Cứng vỏ"
       ],
       "cong_dung": [
-        "Bổ sung khoáng chất cần thiết vào môi trường ao nuôi, giúp cho quá trình lột xác và tạo vỏ của tôm nhanh hơn.",
-        "Giúp tôm lột xác đúng chu kỳ, vỏ cứng dày, thịt săn chắc."
+        "Làm giàu khoáng chất cho ao nuôi, hỗ trợ tôm lột xác và tạo vỏ nhanh chóng.",
+        "Hỗ trợ điều trị bệnh cong thân, đục cơ, mềm vỏ, khó lột.",
+        "Giúp tôm sinh trưởng, phát triển tốt, mang lại năng suất cao."
       ],
       "thanh_phan": [
-        "P (dạng CaHPO4) (min): 2.500 mg/kg",
-        "Mg (dạng MgO) (min): 1.200 mg/kg",
-        "Ca (dạng CaCO3) (min): 2.500 mg/kg",
+        "P (dạng CaHPO4) (min): 500 mg/kg",
+        "Mg (dạng MgO) (min): 1.500 mg/kg",
+        "Ca (dạng CaCO3) (min): 10.000 mg/kg",
         "Chất đệm (Dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
         "Trước khi thả giống: Sử dụng 5kg/3.000m³ nước.",
         "Định kỳ: Sử dụng 5kg/5.000m³ nước.",
-        "Hòa sản phẩm với nước sạch rồi tạt đều xuống ao nuôi.",
-        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi"
+        "Trường hợp tôm bị mềm vỏ, khó lột, cong thân, đục cơ: Nên sử dụng liều 5kg/2.000m³ nước, dùng liên tục 2-3 ngày.",
+        "Hòa sản phẩm với nước sạch rồi tạt đều xuống ao nuôi, nên tạt vào lúc chiều tối là tốt nhất.",
+        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "0,5 kg; 1 kg; 2 kg; 2,5 kg; 3 kg; 4 kg; 5 kg; 10 kg; 15 kg; 20 kg; 25 kg",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -435,20 +409,19 @@
       "nhom": "sinh-hoc",
       "bao_bi": "xo",
       "ten": "KIA C TAT",
-      "phu_de": "Vitaminc tạt xuống ao, chống sốc giảm stress cho tôm, cá",
+      "phu_de": "Bổ sung vitamin C và khoáng chất vào môi trường ao nuôi",
       "nhan_phu": [
-        "Oxy, sốc",
-        "Tiêu hóa",
-        "Cứng vỏ"
+        "Oxy, sốc"
       ],
       "cong_dung": [
-        "Bổ sung vitamin tổng hợp cho tôm, cá",
-        "Hỗ trợ giảm stress, giảm sốc, khi môi trường thay đổi"
+        "Bổ sung vitamin C và khoáng chất vào môi trường, giúp tôm khỏe và phát triển tốt.",
+        "Hỗ trợ giảm stress, giảm sốc, tăng cường sức đề kháng cho tôm.",
+        "Giúp tôm khỏe mạnh, lớn nhanh."
       ],
       "thanh_phan": [
-        "L-Ascorbate-2-Monophosphate (vitamin C 35%) (min): 250 mg/kg",
-        "Vitamin B3 (min): 150 mg/kg",
-        "Chất đệm Dextrose vừa đủ: 1 kg"
+        "Vitamin C (min): 215 mg/kg",
+        "Na (Na2SO4) (min): 6.800 mg/kg",
+        "Chất đệm (Dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
         "Sử dụng khi thời tiết thay đổi: Dùng 5kg/3.000m³ nước, tạt vào lúc sáng sớm hoặc chiều mát.",
@@ -474,31 +447,25 @@
       "nhom": "thuc-an-bo-sung",
       "bao_bi": "tui",
       "ten": "PRO AQ",
-      "phu_de": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
+      "phu_de": "Bổ sung vi sinh vật có lợi vào thức ăn cho tôm, cá",
       "nhan_phu": [
-        "Gan ruột",
-        "Cứng vỏ",
         "Tiêu hóa"
       ],
       "cong_dung": [
-        "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
-        "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
-        "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
+        "Bổ sung vi sinh vật có lợi vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn.",
+        "Hỗ trợ phòng ngừa các bệnh đường ruột cho tôm như: phân trắng, phân lỏng, trống đường ruột, tắc ruột, nhũn ruột.",
+        "Hỗ trợ kích thích tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
       ],
       "thanh_phan": [
-        "Bacillus spp (min): 1 × 10⁹ CFU/kg",
-        "Bacillus licheniformis: định danh (+)",
-        "Bacillus megaterium: định danh (+)",
-        "Bacillus mesentericus: định danh (+)",
-        "Bacillus subtilis: định danh (+)",
-        "Chất đệm (dextrose monohydrate) vừa đủ: 1 kg"
+        "Bacillus subtilis (min): 1,7 x 10⁹ cfu/kg",
+        "Chất đệm (Dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
-        "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
-        "Trộn vào thức ăn hằng ngày: 5g/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
-        "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+        "Trộn đều vào thức ăn: 3-5 g/kg thức ăn, 2 lần/ngày.",
+        "Liều dùng gấp đôi đối với tôm cá bị bệnh đường ruột, tiêu chảy.",
+        "Hòa sản phẩm với nước rồi trộn đều với thức ăn, để ráo trước khi cho ăn.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "454g, 500g, 1kg, 2kg, 5 kg, 10kg",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -518,28 +485,26 @@
       "nhom": "thuc-an-bo-sung",
       "bao_bi": "tui",
       "ten": "PROZYM",
-      "phu_de": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
+      "phu_de": "Bổ sung enzyme tiêu hóa vào thức ăn cho tôm, cá",
       "nhan_phu": [
-        "Gan ruột",
-        "Tiêu hóa",
-        "Cứng vỏ"
+        "Tiêu hóa"
       ],
       "cong_dung": [
-        "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
-        "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
-        "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
+        "Bổ sung enzyme tiêu hóa vào thức ăn cho tôm, cá, giúp tôm cá tiêu hóa tốt thức ăn.",
+        "Hỗ trợ phòng ngừa các bệnh đường ruột cho tôm như: phân trắng, phân lỏng, trống đường ruột, tắc ruột, nhũn ruột.",
+        "Hỗ trợ kích thích tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
       ],
       "thanh_phan": [
-        "Amylase (min): 30.000 IU/kg",
-        "Protease (min): 35.000 IU/kg",
-        "Chất đệm (dextrose) vừa đủ: 1.000 g"
+        "Amylase (min): 30.000 UI/kg",
+        "Protease (min): 35.000 UI/kg",
+        "Chất đệm (Dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
-        "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
-        "Trộn vào thức ăn hằng ngày: 5g/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
-        "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+        "Trộn đều vào thức ăn: 2-4 g/kg thức ăn, 2 lần/ngày.",
+        "Liều dùng gấp đôi đối với tôm cá bị bệnh đường ruột, tiêu chảy.",
+        "Hòa sản phẩm với nước rồi trộn đều với thức ăn, để ráo trước khi cho ăn.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "454g, 500g, 1kg, 2kg, 5 kg, 10kg",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -561,25 +526,23 @@
       "ten": "AQUA BIOTIC",
       "phu_de": "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
       "nhan_phu": [
-        "Gan ruột",
-        "Tiêu hóa",
-        "Cứng vỏ"
+        "Tiêu hóa"
       ],
       "cong_dung": [
-        "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn",
-        "Giúp cải thiện đường ruột, cải thiện nhanh hiện tượng phân lỏng, hiện tượng phân trắng, hiện tượng tắc ruột, phân nát, đứt khúc.",
-        "Hỗ trợ tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
+        "Bổ sung lợi khuẩn vào thức ăn, giúp tôm cá tiêu hóa và hấp thụ tốt thức ăn.",
+        "Hỗ trợ phòng ngừa các bệnh đường ruột cho tôm như: phân trắng, phân lỏng, trống đường ruột, tắc ruột, nhũn ruột.",
+        "Hỗ trợ kích thích tiêu hóa và hấp thụ thức ăn nhanh, giảm hệ số FCR."
       ],
       "thanh_phan": [
-        "Bacillus spp (min): 2 × 10⁹ CFU/lít",
-        "Dung môi (nước) vừa đủ: 1 lít"
+        "Bacillus subtilis (min): 2 x 10⁹ cfu/lít",
+        "Dung môi (nước cất) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Hòa với nước sạch một lượng vừa đủ rồi trộn đều lên thức ăn với liều như sau",
-        "Trộn vào thức ăn hằng ngày: 5ml/kg thức ăn, 2 lần/ngày và cho ăn liên tục suốt vụ nuôi.",
-        "Liều dùng gấp đôi đối với tôm cá bị hiện tượng tiêu chảy, phân trắng, đường ruột đứt khúc, phân tôm đứt khúc. Trộn cho ăn đến khi đường ruột tôm trở lại bình thường.",
+        "Trộn đều vào thức ăn: 4-6 ml/kg thức ăn, 2 lần/ngày.",
+        "Liều dùng gấp đôi đối với tôm cá bị bệnh đường ruột, tiêu chảy.",
+        "Hòa sản phẩm với nước rồi trộn đều với thức ăn, để ráo trước khi cho ăn.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -599,26 +562,24 @@
       "nhom": "thuc-an-bo-sung",
       "bao_bi": "chai",
       "ten": "AMINOVIT",
-      "phu_de": "Bổ sung đạm cá, acid amin thiết yếu cho tôm, cá",
+      "phu_de": "Bổ sung protein cần thiết vào thức ăn cho tôm, cá",
       "nhan_phu": [
-        "Cứng vỏ",
-        "Gan ruột",
         "Tiêu hóa"
       ],
       "cong_dung": [
-        "Bổ sung đạm cá, acid amin thiết yếu cho tôm, cá. Giúp tôm, cá ham ăn, chóng lớn. Giúp tôm, cá bắt mồi nhanh do có mùi tanh hấp dẫn.",
-        "Hỗ trợ tăng đề kháng, tăng cường hấp thụ chất dinh dưỡng, hạn chế mềm vỏ, chậm lớn, bắt mồi kém"
+        "Bổ sung protein cần thiết vào thức ăn cho tôm, cá. Giúp tôm, cá ăn nhiều phát triển tốt.",
+        "Hỗ trợ tăng đề kháng, tăng cường hấp thụ chất dinh dưỡng, hạn chế mềm vỏ, chậm lớn, bắt mồi kém."
       ],
       "thanh_phan": [
-        "Protein (đạm cá) (min): 25%",
-        "Dung môi (nước) vừa đủ: 1 lít"
+        "Protein (min): 15%",
+        "Nguyên liệu: Đạm dịch cá thủy phân"
       ],
       "huong_dan": [
         "Trộn 3-5 ml/kg thức ăn, sử dụng 3 lần/ngày trong suốt vụ nuôi.",
-        "Trường hợp tôm bị bệnh, bắt mồi kém, chậm lớn: Trộn tăng liều gấp đôi, cho ăn 3-5 ngày sau đó cho ăn với liều lượng bình thường.",
-        "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn",
+        "Trường hợp tôm bắt mồi kém, chậm lớn, màu sắc nhợt nhạt: Trộn tăng liều gấp đôi, cho ăn 3-5 ngày sau đó cho ăn với liều lượng bình thường.",
+        "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -638,29 +599,28 @@
       "nhom": "thuc-an-bo-sung",
       "bao_bi": "chai-lon",
       "ten": "HEPALIVER FS",
-      "phu_de": "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá",
+      "phu_de": "Hỗ trợ bồi bổ gan, giải độc gan",
       "nhan_phu": [
         "Gan ruột",
-        "Oxy, sốc",
         "Tiêu hóa"
       ],
       "cong_dung": [
-        "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
-        "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm",
-        "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+        "Bổ sung sorbitol, methionine, betaine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
+        "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm."
       ],
       "thanh_phan": [
-        "Sorbitol (min): 10.000 mg/lít",
-        "Methionine (min): 1.500 mg/lít",
-        "Betain (min): 3.000 mg/lít",
+        "Sorbitol (min): 250.000 mg/lít",
+        "Methionine (min): 1.000 mg/lít",
+        "Betaine (min): 3.000 mg/lít",
         "Dung môi (nước) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Trộn 7-10 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
-        "Trường hợp tôm bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.",
+        "Trộn 3-5 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
+        "Trường hợp tôm bị hiện tượng bệnh gan, gan có dấu hiệu bất thường: Trộn 10 ml/kg thức ăn.",
         "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
         "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
-        "Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Lắc kỹ trước khi sử dụng",
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "250ml, 500 ml, 1 lít, 2 lít, 5 lít, 10 lít, 20 lít, 25 lít, 200 lít",
       "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
@@ -683,25 +643,25 @@
       "phu_de": "Hỗ trợ bồi bổ gan, giải độc gan",
       "nhan_phu": [
         "Gan ruột",
-        "Oxy, sốc",
         "Tiêu hóa"
       ],
       "cong_dung": [
-        "Bổ sung sorbitol, methionine, Lysine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
-        "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm",
-        "Giúp phục hồi và chuyển màu gan nhanh chóng, giúp hỗ trợ cải thiện các hiện tượng về gan."
+        "Bổ sung sorbitol, methionine, betaine… vào thức ăn hằng ngày cho tôm, cá. Giúp tôm cá bồi bổ gan, tiêu hóa tốt, hấp thụ thức ăn nhanh chóng.",
+        "Hỗ trợ bồi bổ gan, giải độc gan, tái tạo chức năng gan cho tôm."
       ],
       "thanh_phan": [
-        "Sorbitol (min): 10.000 mg/lít",
+        "Sorbitol (min): 250.000 mg/lít",
         "Methionine (min): 1.500 mg/lít",
-        "Betain (min): 3.000 mg/lít",
+        "Betaine (min): 10.000 mg/lít",
         "Dung môi (nước) vừa đủ: 1 lít"
       ],
       "huong_dan": [
         "Trộn 3-5 ml/kg thức ăn, sử dụng 3 - 4 lần/ngày và trộn cho ăn trong suốt vụ nuôi.",
-        "Trường hợp tôm bị bệnh gan, gan có dấu hiệu bất thường: Trộn 10ml/kg thức ăn.",
+        "Trường hợp gan tôm có hiện tượng đỏ gan, sưng gan, ăn yếu: Trộn 10 ml/kg thức ăn và kết hợp tạt 1 lít/500 - 1.000 m³ nước để giúp gan tôm hồi phục nhanh hơn.",
         "Hòa sản phẩm với lượng nước vừa đủ rồi trộn đều vào thức ăn, để ráo trước khi cho ăn.",
-        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
+        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi.",
+        "Lắc đều sản phẩm trước khi sử dụng",
+        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
       ],
       "quy_cach": "Chai 1 lít",
       "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
@@ -974,31 +934,24 @@
       "nhom": "sinh-hoc",
       "bao_bi": "chai-lon",
       "ten": "BEN COPPER 500",
-      "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản",
+      "phu_de": "Diệt tảo trong nước ao nuôi thủy sản",
       "nhan_phu": [
-        "Màu nước",
-        "Sát trùng"
+        "Diệt tảo"
       ],
       "cong_dung": [
-        "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-        "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+        "Diệt tảo trong nước ao nuôi thủy sản."
       ],
       "thanh_phan": [
         "Cu (CuSO4.5H2O) (min): 500 ppm",
         "Dung môi (nước RO) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.",
-        "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:",
-        "Sử dụng 500ml sản phẩm /1.500 – 2.000 m³ nước, định kỳ 7-10 ngày sử dụng 1 lần",
-        "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-        "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-        "Ngưng sử dụng trước thu hoạch 15 ngày.",
-        "Lắc đều sản phẩm trước khi sử dụng",
-        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Khi tảo trong ao nuôi dày, phát triển quá mức hoặc độ trong dưới 30 cm: Sử dụng 500 ml/2.000 m³ nước.",
+        "Hòa sản phẩm với 20 lít nước tạt đều xuống ao vào lúc 8 - 9 giờ sáng. Cho máy quạt nước chạy để phân tán đều.",
+        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
       ],
       "quy_cach": "250ml, 500ml, 1 lít, 2 lít, 5 lít",
-      "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
+      "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
       "luu_y": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
       "mau_nhan": null,
       "phap_ly": {
@@ -1020,31 +973,24 @@
       "nhom": "sinh-hoc",
       "bao_bi": "chai-lon",
       "ten": "BEN GOLD RV",
-      "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản",
+      "phu_de": "Diệt tảo trong nước ao nuôi thủy sản",
       "nhan_phu": [
-        "Màu nước",
-        "Sát trùng"
+        "Diệt tảo"
       ],
       "cong_dung": [
-        "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-        "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+        "Diệt tảo trong nước ao nuôi thủy sản."
       ],
       "thanh_phan": [
         "Cu (CuSO4.5H2O) (min): 500 ppm",
         "Dung môi (nước RO) vừa đủ: 1 lít"
       ],
       "huong_dan": [
-        "Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.",
-        "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:",
-        "Sử dụng 500ml sản phẩm /1.500 – 2.000 m³ nước, định kỳ 7-10 ngày sử dụng 1 lần",
-        "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-        "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-        "Ngưng sử dụng trước thu hoạch 15 ngày.",
-        "Lắc đều sản phẩm trước khi sử dụng",
-        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Khi tảo trong ao nuôi dày, phát triển quá mức hoặc độ trong dưới 30 cm: Sử dụng 500 ml/2.000 m³ nước.",
+        "Hòa sản phẩm với 20 lít nước tạt đều xuống ao vào lúc 8 - 9 giờ sáng. Cho máy quạt nước chạy để phân tán đều.",
+        "Ngưng sử dụng trước khi thu hoạch 7-10 ngày."
       ],
       "quy_cach": "250ml, 500ml, 1 lít, 2 lít, 5 lít",
-      "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
+      "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
       "luu_y": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
       "mau_nhan": null,
       "phap_ly": {
@@ -1601,33 +1547,28 @@
       "nhom": "sinh-hoc",
       "bao_bi": "tui",
       "ten": "SUPER CUT ALGA",
-      "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản",
+      "phu_de": "Diệt nhanh tảo độc, ổn định màu nước",
       "nhan_phu": [
-        "Màu nước",
-        "Sát trùng"
+        "Diệt tảo",
+        "Màu nước"
       ],
       "cong_dung": [
-        "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-        "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+        "Diệt nhanh các loại tảo độc như: Tảo sợi, tảo lam, tảo lục... trong nước ao nuôi.",
+        "Ổn định màu nước, ổn định mật độ tảo ao nuôi."
       ],
       "thanh_phan": [
         "Cu (CuSO4.5H2O) (min): 500 ppm",
-        "Chất đệm (bột zeolite) vừa đủ: 1 kg"
+        "Chất đệm (dextrose) vừa đủ: 1 kg"
       ],
       "huong_dan": [
-        "Hỗ trợ cắt tảo: 100g/1.500m³ nước",
+        "Cắt tảo: 100g/1.500m³ nước.",
         "Giảm tảo: 100g/3.000m³ nước.",
         "Ổn định tảo: 50g/3.000m³ nước.",
-        "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ.",
-        "Không sử dụng khi có mưa.",
-        "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500g sản phẩm/2.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-        "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-        "Ngưng sử dụng trước thu hoạch 15 ngày.",
-        "Lắc đều sản phẩm trước khi sử dụng",
-        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ. Không sử dụng khi có mưa.",
+        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
       ],
       "quy_cach": "100 g; 200 g; 250 g; 300 g; 400 g; 500 g; 1 kg; 2 kg; 2,5 kg; 3 kg; 4 kg; 5 kg; 10 kg; 15 kg; 20 kg; 25 kg",
-      "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
+      "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
       "luu_y": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
       "mau_nhan": null,
       "phap_ly": {
@@ -1677,33 +1618,27 @@
       "nhom": "sinh-hoc",
       "bao_bi": "tui",
       "ten": "SUPER VIDAL",
-      "phu_de": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản",
+      "phu_de": "Quản lý tảo, cải tạo môi trường nước ao nuôi",
       "nhan_phu": [
-        "Mang, đốm đen",
-        "Sát trùng"
+        "Quản lý tảo"
       ],
       "cong_dung": [
-        "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.",
-        "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+        "Bổ sung đồng hữu cơ vào môi trường giúp quản lý tảo và cải tạo môi trường nước ao nuôi.",
+        "Hỗ trợ tiêu diệt trứng nước, sứa nước, hến, chem chép, hai mảnh vỏ..."
       ],
       "thanh_phan": [
         "Cu (CuSO4.5H2O) (min): 500 ppm",
-        "Chất đệm (bột zeolite) vừa đủ: 1 kg"
+        "Tá dược (CaCO3) vừa đủ: 1 kg"
       ],
       "huong_dan": [
-        "Hỗ trợ cắt tảo: 100g/1.500m³ nước",
-        "Giảm tảo: 100g/3.000m³ nước.",
-        "Ổn định tảo: 50g/3.000m³ nước.",
-        "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ.",
-        "Không sử dụng khi có mưa.",
-        "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500g sản phẩm/2.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.",
-        "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa.",
-        "Ngưng sử dụng trước thu hoạch 15 ngày.",
-        "Lắc đều sản phẩm trước khi sử dụng",
-        "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
+        "Sử dụng trước khi thả giống: 100g/500m³ nước.",
+        "Sử dụng định kỳ trong quá trình nuôi: Dùng 100g/2.000m³ nước, định kỳ 7 ngày sử dụng 1 lần.",
+        "Dùng quản lý tảo: Dùng 100g/1.000m³ nước.",
+        "Hòa với nước một lượng vừa đủ rồi tạt đều khắp bề mặt ao, mở quạt nước để tăng hiệu quả sử dụng sản phẩm.",
+        "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
       ],
       "quy_cach": "100 g; 200 g; 250 g; 300 g; 400 g; 500 g; 1 kg; 2 kg; 2,5 kg; 3 kg; 4 kg; 5 kg; 10 kg; 15 kg; 20 kg; 25 kg",
-      "bao_quan": "Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
+      "bao_quan": "Nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
       "luu_y": "Đọc kỹ hướng dẫn sử dụng trước khi dùng.",
       "mau_nhan": null,
       "phap_ly": {

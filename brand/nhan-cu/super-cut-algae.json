@@ -5,7 +5,7 @@
   1600,
   849
  ],
- "_ghi_chu": "Chữ sửa theo hồ sơ TCCS 23:2020/NOBEN (SUPER CUT ALGA); hình, màu, bố cục giữ nguyên nhãn đăng ký. Hướng dẫn sử dụng theo TCCS dài hơn nhãn cũ nên cỡ chữ cột phải nhỏ hơn.",
+ "_ghi_chu": "Chữ sửa theo hồ sơ TCCS 23:2020/NOBEN (SUPER CUT ALGA); hình, màu, bố cục giữ nguyên nhãn đăng ký. Hướng dẫn sử dụng theo TCCS dài hơn nhãn cũ nên cỡ chữ cột phải nhỏ hơn. Từ 27/12/2026: công dụng, liều, thời hạn ngưng, chất đệm theo nhãn đang nộp Cục (02-000889); đồng giữ 500 ppm.",
  "khung": [
   {
    "x": 838,
@@ -31,7 +31,7 @@
     },
     {
      "kieu": "dong",
-     "chu": "Chất đệm (bột zeolite) vừa đủ: 1kg"
+     "chu": "Chất đệm (dextrose) vừa đủ: 1kg"
     },
     {
      "kieu": "dong",
@@ -47,7 +47,7 @@
     },
     {
      "kieu": "html",
-     "chu": "CuSO<sub>4</sub>.5H<sub>2</sub>O, bột zeolite"
+     "chu": "CuSO<sub>4</sub>.5H<sub>2</sub>O, dextrose"
     },
     {
      "kieu": "trong"
@@ -58,18 +58,18 @@
     },
     {
      "kieu": "gach",
-     "chu": "Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản."
+     "chu": "Diệt nhanh các loại tảo độc như: Tảo sợi, tảo lam, tảo lục... trong nước ao nuôi."
     },
     {
      "kieu": "gach",
-     "chu": "Giúp ổn định mật độ tảo, ổn định pH ao nuôi."
+     "chu": "Ổn định màu nước, ổn định mật độ tảo ao nuôi."
     },
     {
      "kieu": "trong"
     },
     {
      "kieu": "dong",
-     "chu": " Bảo quản nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.",
+     "chu": " Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp.",
      "dam": "Hướng dẫn bảo quản:"
     }
    ]
@@ -80,7 +80,7 @@
    "w": 364,
    "h": 285,
    "phong": "serif",
-   "co": 19.5,
+   "co": 23,
    "dong_cao": 1.3,
    "dem": 4,
    "noi_dung": [
@@ -90,7 +90,7 @@
     },
     {
      "kieu": "html",
-     "chu": "* Hỗ trợ cắt tảo: 100g/1.500m³ nước"
+     "chu": "* Cắt tảo: 100g/1.500m³ nước"
     },
     {
      "kieu": "html",
@@ -105,20 +105,8 @@
      "chu": "Hòa tan với nước sạch một lượng vừa đủ rồi tạt đều khắp ao vào lúc trời có nắng gắt từ 9-10 giờ. Không sử dụng khi có mưa."
     },
     {
-     "kieu": "dong",
-     "chu": "Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500g sản phẩm/2.000m³ nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt."
-    },
-    {
-     "kieu": "dong",
-     "chu": "Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa. Ngưng sử dụng trước thu hoạch 15 ngày. Lắc đều sản phẩm trước khi sử dụng."
-    },
-    {
      "kieu": "gach",
      "chu": "Thời hạn sử dụng: Sử dụng trong suốt quá trình nuôi."
-    },
-    {
-     "kieu": "dong",
-     "chu": "Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng."
     }
    ]
   },

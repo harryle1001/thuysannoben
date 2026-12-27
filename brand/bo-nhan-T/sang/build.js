@@ -85,7 +85,7 @@ const PAL = {
   'man-chin': gp('Mận Chín', '#7d3f5e', '#9a5878', '#5a2a42', '#5a2a42', '#f6eef0'),
 };
 const PAL_SP = { 'super-aqua-80': 's1', 'hepaliver-fs': 's2', 'aminovit': 's3', 'aqua-biotic': 's4', 'ben-iq': 's5' };
-const PAL_LOAI = { 'sat-trung': 's5', gan: 's2', 'dinh-duong': 's3', 'loi-khuan': 's4', 'xu-ly-tao': 'ao-sen', 'kim-loai': 'da-nui', 'vi-sinh': 'suong-som', 'khi-doc': 'co-lau', khoang: 'dat-nau', vitamin: 'cam-chin', men: 'lua-chin', acid: 'man-chin' };
+const PAL_LOAI = { 'sat-trung': 's5', gan: 's2', 'dinh-duong': 's3', 'loi-khuan': 's4', 'xu-ly-tao': 'ao-sen', 'nam-ky-sinh': 'ao-sen', 'kim-loai': 'da-nui', 'vi-sinh': 'suong-som', 'khi-doc': 'co-lau', khoang: 'dat-nau', vitamin: 'cam-chin', men: 'lua-chin', acid: 'man-chin' };
 const palOf = (p) => PAL[PAL_SP[p.slug] || PAL_LOAI[p.loai] || 's5'];
 const SET = KIEU === 'chuan' ? Object.fromEntries(Object.entries(GHIBLI).map(([k, v]) => [k, { ...v, ic: 'tem', serif: true }])) : KIEU.startsWith('ghibli') ? GHIBLI : CONCEPTS;
 // Biểu tượng nét mảnh (khung 24), cùng bộ với nhãn mẫu T.
@@ -120,7 +120,7 @@ function iconBlock(p, c) {
   return `<div class="icons">${items.map(([k, t]) => `<div class="ic"><i>${icSvg(k)}</i><span>${esc(t)}</span></div>`).join('<b class="sep"></b>')}</div>`;
 }
 const icSvg = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
-const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Đạm · acid amin', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'vi-sinh': 'Vi sinh xử lý nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất', 'xu-ly-tao': 'Xử lý tảo', 'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin tổng hợp', men: 'Men tiêu hóa', acid: 'Acid hữu cơ' };
+const LOAI = { 'sat-trung': 'Sát trùng nước', gan: 'Chức năng gan', 'dinh-duong': 'Bổ sung protein', 'loi-khuan': 'Lợi khuẩn tiêu hóa', 'vi-sinh': 'Vi sinh xử lý nước', 'khi-doc': 'Hấp thu khí độc', khoang: 'Khoáng chất', 'xu-ly-tao': 'Xử lý tảo', 'nam-ky-sinh': 'Nấm · ký sinh trùng', 'kim-loai': 'Khử kim loại nặng', vitamin: 'Vitamin C · khoáng', men: 'Men tiêu hóa', acid: 'Acid hữu cơ' };
 const CACH = { 'tat-ao': 'Tạt ao', 'tron-an': 'Trộn ăn' };
 
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

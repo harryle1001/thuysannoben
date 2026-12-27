@@ -1,0 +1,3 @@
+27/12/2026: 14 nhãn trong thư mục này CHƯA dựng lại, còn thành phần và liều cũ. KHÔNG dùng để in:
+SUPER AQUA 80, BEN IQ, DE-ZOO, BACPOWER, PRAWNZYME, SUPER YUCCA, BIO PREMIX, KIA C TẠT, PRO AQ, PROZYM, AQUA BIOTIC, AMINOVIT, HEPALIVER-FS, HEPAPLUS.
+File in đúng: bộ decal dựng bằng sang/lam-decal.sh từ nhan/san-pham-son-ha.json.

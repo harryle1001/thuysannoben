@@ -7,7 +7,7 @@ Mọi thứ dựng từ dữ liệu, nên khi đổi thông tin chỉ sửa dữ
 
 | Muốn đổi | Sửa ở |
 |---|---|
-| Tên, thành phần, công dụng, liều dùng, quy cách, mã số, TCCS, hạn dùng | `nhan/san-pham-son-ha.json` (lấy đúng theo hồ sơ TCCS) |
+| Tên, thành phần, công dụng, liều dùng, quy cách, mã số, TCCS, hạn dùng | `nhan/san-pham-son-ha.json` (theo hồ sơ TCCS; 13 SP theo nhãn đang nộp Cục từ 27/12, xem `_ghi_chu`) |
 | Thêm hoặc bớt sản phẩm | thêm hoặc xóa một mục trong `nhan/san-pham-son-ha.json` |
 | Màu, tên loại, biểu tượng loại | `MAU_LOAI`, `LOAI`, `LOAI_CUM`, `TYPE_ICON` trong `nhan/build.js` |
 | Mã VinaCert dưới dấu hợp quy | `VINACERT_CODE` trong `nhan/build.js` |

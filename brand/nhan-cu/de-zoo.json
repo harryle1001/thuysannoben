@@ -11,7 +11,7 @@
     1460,
     812
   ],
-  "_ghi_chu": "Ảnh gốc 02-014384_1 (1600 × 1028) cắt bỏ dòng ghi kích thước 'Cao 14.5 cm x ngang 26.5 cm' và lề trắng (cat); toạ độ theo ảnh đã cắt 1460 × 812. Chữ sửa theo hồ sơ TCCS 02:2020/NOBEN (content/tccs.json, khớp labels.json/website): Cu (CuSO4.5H2O) 1.000 ppm, dung môi 1 lít, công dụng cắt tảo/ổn định pH, hướng dẫn xử lý tảo, ngưng trước thu hoạch 15 ngày, bảo quản. LƯU Ý: nhãn cũ và CSDL data.json (bản khai Tổng cục) ghi Cu 1.500 mg/lít, công dụng xử lý nấm/ký sinh trùng, liều 1 lít/3.000 m³ — khác TCCS, cần chủ sản phẩm xác nhận bản nào đúng. Asen, Chì KPH, Nguyên liệu, Hình dạng, Màu sắc (TCCS không ghi) giữ như nhãn cũ. Thể tích thực để trống (nhãn cũ ghi 1 lít). Dòng 'Sản xuất tại Việt Nam' sẵn có ở góc phải dưới đổi thành SẢN XUẤT TẠI VIỆT NAM đậm đỏ (khối công ty giữa nền tím đã kín chỗ). Chữ trên nền tím nhạt chuyển sắc: khung trong suốt + xóa chữ cũ theo độ tối.",
+  "_ghi_chu": "Ảnh gốc 02-014384_1 (1600 × 1028) cắt bỏ dòng ghi kích thước 'Cao 14.5 cm x ngang 26.5 cm' và lề trắng (cat); toạ độ theo ảnh đã cắt 1460 × 812. Chữ sửa theo hồ sơ TCCS 02:2020/NOBEN (content/tccs.json, khớp labels.json/website): Cu (CuSO4.5H2O) 1.000 ppm, dung môi 1 lít, công dụng cắt tảo/ổn định pH, hướng dẫn xử lý tảo, ngưng trước thu hoạch 15 ngày, bảo quản. LƯU Ý: nhãn cũ và CSDL data.json (bản khai Tổng cục) ghi Cu 1.500 mg/lít, công dụng xử lý nấm/ký sinh trùng, liều 1 lít/3.000 m³ — khác TCCS, cần chủ sản phẩm xác nhận bản nào đúng. Asen, Chì KPH, Nguyên liệu, Hình dạng, Màu sắc (TCCS không ghi) giữ như nhãn cũ. Thể tích thực để trống (nhãn cũ ghi 1 lít). Dòng 'Sản xuất tại Việt Nam' sẵn có ở góc phải dưới đổi thành SẢN XUẤT TẠI VIỆT NAM đậm đỏ (khối công ty giữa nền tím đã kín chỗ). Chữ trên nền tím nhạt chuyển sắc: khung trong suốt + xóa chữ cũ theo độ tối. Từ 27/12/2026: công dụng, liều, thời hạn ngưng theo nhãn đang nộp Cục (02-014384); đồng giữ 500 ppm; dung môi ghi 1 lít (nhãn nộp ghi nhầm 1 kg).",
   "bao_bi": "chai",
   "kich_thuoc_mm": [
     265,
@@ -47,7 +47,7 @@
         },
         {
           "kieu": "dong",
-          "chu": "Dung môi (nước RO) vừa đủ: 1 lít"
+          "chu": "Dung môi (nước lọc RO) vừa đủ: 1 lít"
         },
         {
           "kieu": "dong",
@@ -83,11 +83,11 @@
         },
         {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">- Hỗ trợ cắt tảo, giảm tảo trong nước ao nuôi thủy sản.</span>"
+          "chu": "<span style=\"display:block;text-align:justify\">- Hỗ trợ xử lý các loại nấm ký sinh trên bạt như: Nấm đồng tiền, nấm chân chó, nấm nhớt...</span>"
         },
         {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">- Giúp ổn định mật độ tảo, ổn định pH ao nuôi.</span>"
+          "chu": "<span style=\"display:block;text-align:justify\">- Hỗ trợ xử lý nội và ngoại ký sinh trùng gây bệnh cho vật nuôi trong ao nuôi như trùng bánh xe, trùng mỏ neo, giun đầu móc, sán lá...</span>"
         }
       ]
     },
@@ -109,35 +109,27 @@
         },
         {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">Hòa với nước sạch một lượng vừa đủ rồi tạt đều khắp ao, mở máy quạt nước để sản phẩm phân tán đều và tăng hiệu quả sử dụng.</span>"
-        },
-        {
-          "kieu": "dong",
-          "chu": "Dùng để xử lý các loại tảo độc trong ao nuôi thủy sản:"
+          "chu": "<span style=\"display:block;text-align:justify\">+ Sử dụng định kỳ: 1 lít/3.000 - 5.000 m<sup style=\"line-height:0\">3</sup> nước, 10-15 ngày sử dụng 1 lần.</span>"
         },
         {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">+ Sử dụng 500ml sản phẩm/1.500 - 2.000m<sup style=\"line-height:0\">3</sup> nước, định kỳ 7-10 ngày sử dụng 1 lần.</span>"
+          "chu": "<span style=\"display:block;text-align:justify\">+ Khi ao bị nhiễm khuẩn: 1 lít/1.500 - 2.000 m<sup style=\"line-height:0\">3</sup> nước, dùng 2 ngày liên tiếp.</span>"
         },
         {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">+ Trường hợp để xử lý tảo lam, tảo sợi, tảo xanh quá dày: Sử dụng 500ml sản phẩm/1.000m<sup style=\"line-height:0\">3</sup> nước, sử dụng 2 liều liên tục và cách nhau 2 ngày, sử dụng vào lúc trời nắng gắt.</span>"
-        },
-        {
-          "kieu": "dong",
-          "chu": "* Lưu ý: Không sử dụng sản phẩm khi trời ít nắng hoặc mưa."
-        },
-        {
-          "kieu": "dong",
-          "chu": "* Ngưng sử dụng trước thu hoạch 15 ngày."
+          "chu": "<span style=\"display:block;text-align:justify\">Hòa với nước sạch ao nuôi một lượng vừa đủ rồi tạt đều khắp ao, nên sử dụng vào lúc chiều mát.</span>"
         },
         {
           "kieu": "dong",
           "chu": "* Lắc đều sản phẩm trước khi sử dụng."
         },
         {
+          "kieu": "dong",
+          "chu": "* Thời hạn sử dụng: Ngưng sử dụng trước thu hoạch 10-15 ngày."
+        },
+        {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">* Cảnh báo: Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng.</span>"
+          "chu": "<span style=\"display:block;text-align:justify\">* Tránh xa trẻ em, đậy kín sản phẩm sau khi sử dụng.</span>"
         },
         {
           "kieu": "dam",
@@ -145,7 +137,7 @@
         },
         {
           "kieu": "html",
-          "chu": "<span style=\"display:block;text-align:justify\">Nơi khô, thoáng, tránh ánh nắng trực tiếp. Để xa tầm tay trẻ em.</span>"
+          "chu": "<span style=\"display:block;text-align:justify\">Nơi khô ráo, thoáng mát, tránh ánh sáng trực tiếp. Tránh xa tầm tay trẻ em.</span>"
         },
         {
           "kieu": "html",
