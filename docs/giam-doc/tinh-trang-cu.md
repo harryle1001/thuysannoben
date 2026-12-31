@@ -26,3 +26,9 @@
 - HEPAPLUS `:606` đổi tên + liều 3-5 ml/kg theo CSDL — cần tờ TCCS 90:2021 xác nhận.
 - Repo phình: ảnh gốc 3-4 MB/ảnh trong `brand/bo-nhan-T/sang/` — nên chuyển ra ngoài repo web.
 - Web chạy 1,6 s. Tồn: ảnh bìa tên prazi ở 2 bài; lệch năm TCCS 2020/2021.
+
+## 2026-12-05 — NGÀY
+- 5 commit chỉ `brand/` (370 file, +163k dòng): ảnh 3D/JPG 18 SP, SVG chỉnh sửa, gói nhà in, banner Shopee/TikTok 12 SP (`brand/san-tmdt/`). Không đụng src/content → web ĐẠT, 0,6 s; không thấy khóa bí mật.
+- CẦN SỬA trước khi đăng sàn: `brand/san-tmdt/listings.json:215` KIA C TẠT vẫn thành phần theo "VITA C TAT NEW" (Thủy Sản Tím, lệch nêu 04/12) + đã có banner `out/shopee/kia-c-tat-1200x1200.jpg`.
+- Banner `vh-liver-pro-*` dùng tên cũ (đã đổi HEPAPLUS) — chờ tờ TCCS 90:2021. `listings.json:478` BEN IQ và `:293` PROZYM có trong listing dù README ghi "không làm".
+- Repo phình thêm: PNG 4-7 MB/ảnh trong `sang/out-chuan/ANH-SAN-PHAM/`.

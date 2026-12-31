@@ -2,6 +2,12 @@
 
 (Mục mới lên trên cùng. Script giữ 10 mục, phần cũ ở tinh-trang-cu.md.)
 
+## 2027-01-01 — THÁNG
+- 0 commit mới; 1 tệp ZIP chưa commit của anh (giữ). Web 0,4 s. HIDDEN còn nguyên (`src/content.js:16-21`).
+- Tồn CẦN SỬA (28/12, chưa xử lý): PRO ALGA NEW theo nhãn nộp Cục, Cu lệch 500/1.000 ppm (`content/products.json:279` vs :219,1496,1542,2441,2618); DE-ZOO nhãn mới có công dụng ký sinh trùng.
+- Tháng 12: 0/3 mục tiêu quý đạt (số liệu nền, bảng giá OEM trễ hạn). Viết lại định hướng 2027 + 3 mục tiêu Q1/2027 trong chien-luoc.md.
+- Mới: TT 89/2026/TT-BNNMT thuốc thú y hiệu lực 15/2/2027 (pbgdpl.cantho.gov.vn) — cần rà phạm vi.
+
 ## 2026-12-28 — TUẦN 5
 - 4 commit #61–64: PRO ALGA NEW đổi mã 02-068760, liều 100/50 g, Cu 500 ppm trên WEB (`content/products.json:262-297`) + ảnh sàn anh-san-11; #64 nhãn 18 SP theo "nhãn đang nộp Cục" (chỉ brand/, web/TCCS chưa đổi). Web 0,5 s, không khóa bí mật.
 - CẦN SỬA: web PRO ALGA NEW theo nhãn nộp Cục, không theo tờ TCCS — vault CONG-TY-NOBEN không có mã 02-068760; Cu web lệch nhau: :279 = 500, còn :219, 1496, 1542, 2441, 2618 = 1.000 ppm.
@@ -53,9 +59,4 @@
 - CẦN SỬA (nhãn, chưa in): PRO ALGA NEW `brand/bo-nhan-T/nhan/san-pham-son-ha.json` lấy liều/công dụng "như SUPER CUT ALGA"; kho TCCS không có tờ PRO ALGA NEW/02-000889 → cần tờ gốc trước khi in.
 - Báo giá `brand/bao-gia/men-vi-sinh.js:29` THUNG chai 20, gói 30 cố định: chai 500 ml (30/thùng), gói 227 g loại 50 gói chưa tách.
 - Tồn: ảnh bìa tên prazi 2 bài; lệch năm TCCS 2020/2021; KIA C TẠT listing.
-
-## 2026-12-05 — NGÀY
-- 5 commit chỉ `brand/` (370 file, +163k dòng): ảnh 3D/JPG 18 SP, SVG chỉnh sửa, gói nhà in, banner Shopee/TikTok 12 SP (`brand/san-tmdt/`). Không đụng src/content → web ĐẠT, 0,6 s; không thấy khóa bí mật.
-- CẦN SỬA trước khi đăng sàn: `brand/san-tmdt/listings.json:215` KIA C TẠT vẫn thành phần theo "VITA C TAT NEW" (Thủy Sản Tím, lệch nêu 04/12) + đã có banner `out/shopee/kia-c-tat-1200x1200.jpg`.
-- Banner `vh-liver-pro-*` dùng tên cũ (đã đổi HEPAPLUS) — chờ tờ TCCS 90:2021. `listings.json:478` BEN IQ và `:293` PROZYM có trong listing dù README ghi "không làm".
-- Repo phình thêm: PNG 4-7 MB/ảnh trong `sang/out-chuan/ANH-SAN-PHAM/`.
+

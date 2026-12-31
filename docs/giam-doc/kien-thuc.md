@@ -37,3 +37,5 @@
 - 2026-12-13: Lỗi TCCS không nằm yên ở một chỗ — sửa web chưa xong thì nhãn sai đã lan sang ảnh sàn (MEGA CID NEW "Propionic acid 10%" trên ảnh v8). Ảnh có in nhãn cũng là nội dung sản phẩm: chốt tờ TCCS + nhãn gốc TRƯỚC, rồi mới làm ảnh/banner hàng loạt; SP chưa chốt thì không đưa vào đợt ảnh.
 
 - 2026-12-14: Tìm web tin ngành theo tuần gần như không ra giá tôm/dịch bệnh mới (báo đăng chậm, tóm tắt cũ dễ lẫn năm). Số giá tôm tuần phải lấy từ đại lý/thương lái mình — biến đại lý thành nguồn tin hằng tuần, vừa giữ quan hệ.
+
+- 2027-01-01: Mục tiêu quý dựa vào số liệu chủ công ty phải tự cung cấp thì trượt cả 3 (12/2026). Mục tiêu đầu tiên phải là thói quen ghi số tối thiểu (sổ đơn tuần 5 cột), hạn ngắn 1–2 tuần; web/ảnh/SEO không thay được số bán hàng.
